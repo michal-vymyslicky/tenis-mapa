@@ -678,11 +678,11 @@
    "vklad": "800 Kč",
    "poradatel": "TENIS-CENTRUM DTJ HK",
    "kod_m": "106031",
-   "obs_m": "*/*",
+   "obs_m": "4/4",
    "kod_z": "",
    "obs_z": "ZRUŠENO",
    "mix": false,
-   "radek": "28.-29. 11. 2026 C 800 Kč TENIS-CENTRUM DTJ HK */* ZRUŠENO"
+   "radek": "28.-29. 11. 2026 C 800 Kč TENIS-CENTRUM DTJ HK 4/4 ZRUŠENO"
   },
   {
    "datum": "28.-30. 11. 2026",
@@ -2504,11 +2504,11 @@
    "vklad": "800 Kč",
    "poradatel": "LTC Vysoké Mýto",
    "kod_m": "306003",
-   "obs_m": "*/*",
+   "obs_m": "6/6",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "28.-29. 11. 2026 C 800 Kč LTC Vysoké Mýto */* -/-"
+   "radek": "28.-29. 11. 2026 C 800 Kč LTC Vysoké Mýto 6/6 -/-"
   },
   {
    "datum": "28.-30. 11. 2026",
@@ -2566,9 +2566,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "406005",
-   "obs_z": "*/*",
+   "obs_z": "2/2",
    "mix": false,
-   "radek": "28.-29. 11. 2026 D 800 Kč TO SK Mělník -/- */*"
+   "radek": "28.-29. 11. 2026 D 800 Kč TO SK Mělník -/- 2/2"
   },
   {
    "datum": "28.-29. 11. 2026",
@@ -2588,11 +2588,11 @@
    "vklad": "800 Kč",
    "poradatel": "TC Brno.",
    "kod_m": "306004",
-   "obs_m": "*/*",
+   "obs_m": "5/5",
    "kod_z": "406003",
    "obs_z": "*/*",
    "mix": false,
-   "radek": "28. 11.-1. 12. 2026 C 800 Kč TC Brno. */* */*"
+   "radek": "28. 11.-1. 12. 2026 C 800 Kč TC Brno. 5/5 */*"
   },
   {
    "datum": "28.-30. 11. 2026",
@@ -5830,11 +5830,11 @@
    "vklad": "900 Kč",
    "poradatel": "TC VITALITY Březnice",
    "kod_m": "506006",
-   "obs_m": "*/*",
+   "obs_m": "11/11",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "28. 11.-1. 12. 2026 B 900 Kč TC VITALITY Březnice */* -/-"
+   "radek": "28. 11.-1. 12. 2026 B 900 Kč TC VITALITY Březnice 11/11 -/-"
   },
   {
    "datum": "28.-30. 11. 2026",
@@ -5844,9 +5844,9 @@
    "kod_m": "506000",
    "obs_m": "*/*",
    "kod_z": "606000",
-   "obs_z": "*/*",
+   "obs_z": "7/7",
    "mix": false,
-   "radek": "28.-30. 11. 2026 C 800 Kč BLTC Brno */* */*"
+   "radek": "28.-30. 11. 2026 C 800 Kč BLTC Brno */* 7/7"
   },
   {
    "datum": "28.-30. 11. 2026",
@@ -5868,9 +5868,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "606005",
-   "obs_z": "*/*",
+   "obs_z": "2/2",
    "mix": false,
-   "radek": "28.-30. 11. 2026 D 800 Kč CTA Rudná -/- */*"
+   "radek": "28.-30. 11. 2026 D 800 Kč CTA Rudná -/- 2/2"
   },
   {
    "datum": "28.-30. 11. 2026",
@@ -5880,9 +5880,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "606001",
-   "obs_z": "*/*",
+   "obs_z": "6/5",
    "mix": false,
-   "radek": "28.-30. 11. 2026 C 800 Kč TK Sokolov -/- */*"
+   "radek": "28.-30. 11. 2026 C 800 Kč TK Sokolov -/- 6/5"
   },
   {
    "datum": "28.-29. 11. 2026",
@@ -5938,11 +5938,11 @@
    "vklad": "800 Kč",
    "poradatel": "TC SANITINO Academy, z.s.",
    "kod_m": "506001",
-   "obs_m": "*/*",
+   "obs_m": "6/6",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "28.-30. 11. 2026 C 800 Kč TC SANITINO Academy, z.s. */* -/-"
+   "radek": "28.-30. 11. 2026 C 800 Kč TC SANITINO Academy, z.s. 6/6 -/-"
   },
   {
    "datum": "28.-30. 11. 2026",
@@ -5974,11 +5974,11 @@
    "vklad": "800 Kč",
    "poradatel": "Tenis Jesenice z.s.",
    "kod_m": "506168",
-   "obs_m": "*/*",
+   "obs_m": "7/7",
    "kod_z": "606178",
-   "obs_z": "*/*",
+   "obs_z": "7/7",
    "mix": false,
-   "radek": "28.-30. 11. 2026 C 800 Kč Tenis Jesenice z.s. */* */*"
+   "radek": "28.-30. 11. 2026 C 800 Kč Tenis Jesenice z.s. 7/7 7/7"
   },
   {
    "datum": "28. 11.-1. 12. 2026",
@@ -9168,11 +9168,11 @@
    "vklad": "800 Kč",
    "poradatel": "TK Horní Měcholupy",
    "kod_m": "706007",
-   "obs_m": "*/*",
+   "obs_m": "5/5",
    "kod_z": "806006",
    "obs_z": "*/*",
    "mix": false,
-   "radek": "28.-30. 11. 2026 C 800 Kč TK Horní Měcholupy */* */*"
+   "radek": "28.-30. 11. 2026 C 800 Kč TK Horní Měcholupy 5/5 */*"
   },
   {
    "datum": "28.-30. 11. 2026",
@@ -9180,11 +9180,11 @@
    "vklad": "800 Kč",
    "poradatel": "TK SPORTCENTRUM Mladá Boleslav",
    "kod_m": "706010",
-   "obs_m": "*/*",
+   "obs_m": "6/5",
    "kod_z": "806009",
    "obs_z": "*/*",
    "mix": false,
-   "radek": "28.-30. 11. 2026 C 800 Kč TK SPORTCENTRUM Mladá Boleslav */* */*"
+   "radek": "28.-30. 11. 2026 C 800 Kč TK SPORTCENTRUM Mladá Boleslav 6/5 */*"
   },
   {
    "datum": "28.-30. 11. 2026",
@@ -9216,11 +9216,11 @@
    "vklad": "800 Kč",
    "poradatel": "HTK Třebíč",
    "kod_m": "706004",
-   "obs_m": "*/*",
+   "obs_m": "6/6",
    "kod_z": "806003",
-   "obs_z": "*/*",
+   "obs_z": "6/6",
    "mix": false,
-   "radek": "28.-29. 11. 2026 C 800 Kč HTK Třebíč */* */*"
+   "radek": "28.-29. 11. 2026 C 800 Kč HTK Třebíč 6/6 6/6"
   },
   {
    "datum": "28.-30. 11. 2026",
@@ -9230,9 +9230,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806010",
-   "obs_z": "*/*",
+   "obs_z": "3/*",
    "mix": false,
-   "radek": "28.-30. 11. 2026 C 600 Kč TO SK Žamberk -/- */*"
+   "radek": "28.-30. 11. 2026 C 600 Kč TO SK Žamberk -/- 3/*"
   },
   {
    "datum": "28.-30. 11. 2026",
@@ -9266,9 +9266,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806008",
-   "obs_z": "*/*",
+   "obs_z": "6/6",
    "mix": false,
-   "radek": "28.-30. 11. 2026 C 800 Kč Pliskova Tennis Academy-Říčany -/- */*"
+   "radek": "28.-30. 11. 2026 C 800 Kč Pliskova Tennis Academy-Říčany -/- 6/6"
   },
   {
    "datum": "28.-29. 11. 2026",
@@ -9288,11 +9288,11 @@
    "vklad": "900 Kč",
    "poradatel": "jihomoravský",
    "kod_m": "706941",
-   "obs_m": "*/*",
+   "obs_m": "3/3",
    "kod_z": "806941",
-   "obs_z": "*/*",
+   "obs_z": "3/3",
    "mix": false,
-   "radek": "28.-30. 11. 2026 P 900 Kč jihomoravský */* */*"
+   "radek": "28.-30. 11. 2026 P 900 Kč jihomoravský 3/3 3/3"
   },
   {
    "datum": "28. 11.-2. 12. 2026",
@@ -9300,11 +9300,11 @@
    "vklad": "500 Kč",
    "poradatel": "Praha",
    "kod_m": "706815",
-   "obs_m": "*/*",
+   "obs_m": "3/3",
    "kod_z": "806815",
    "obs_z": "*/*",
    "mix": false,
-   "radek": "28. 11.-2. 12. 2026 P 500 Kč Praha */* */*"
+   "radek": "28. 11.-2. 12. 2026 P 500 Kč Praha 3/3 */*"
   },
   {
    "datum": "28.-30. 11. 2026",
@@ -9336,11 +9336,11 @@
    "vklad": "600 Kč",
    "poradatel": "Tenisový klub Havlíčkův Brod,z.s.",
    "kod_m": "706008",
-   "obs_m": "*/*",
+   "obs_m": "6/*",
    "kod_z": "806007",
-   "obs_z": "*/*",
+   "obs_z": "5/5",
    "mix": false,
-   "radek": "28.-29. 11. 2026 C 600 Kč Tenisový klub Havlíčkův Brod,z.s. */* */*"
+   "radek": "28.-29. 11. 2026 C 600 Kč Tenisový klub Havlíčkův Brod,z.s. 6/* 5/5"
   },
   {
    "datum": "28.-30. 11. 2026",
@@ -9348,11 +9348,11 @@
    "vklad": "800 Kč",
    "poradatel": "Tenis Újezd nad Lesy, z.s.",
    "kod_m": "706014",
-   "obs_m": "*/*",
+   "obs_m": "5/5",
    "kod_z": "806015",
-   "obs_z": "*/*",
+   "obs_z": "6/6",
    "mix": false,
-   "radek": "28.-30. 11. 2026 C 800 Kč Tenis Újezd nad Lesy, z.s. */* */*"
+   "radek": "28.-30. 11. 2026 C 800 Kč Tenis Újezd nad Lesy, z.s. 5/5 6/6"
   },
   {
    "datum": "28.-30. 11. 2026",
@@ -9360,11 +9360,11 @@
    "vklad": "800 Kč",
    "poradatel": "Tenisový klub Eden HK",
    "kod_m": "706005",
-   "obs_m": "*/*",
+   "obs_m": "6/6",
    "kod_z": "806004",
-   "obs_z": "*/*",
+   "obs_z": "6/5",
    "mix": false,
-   "radek": "28.-30. 11. 2026 C 800 Kč Tenisový klub Eden HK */* */*"
+   "radek": "28.-30. 11. 2026 C 800 Kč Tenisový klub Eden HK 6/6 6/5"
   },
   {
    "datum": "28.-29. 11. 2026",
@@ -9386,9 +9386,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806002",
-   "obs_z": "*/*",
+   "obs_z": "7/7",
    "mix": false,
-   "radek": "28.-30. 11. 2026 C 800 Kč Tenisklub7 -/- */*"
+   "radek": "28.-30. 11. 2026 C 800 Kč Tenisklub7 -/- 7/7"
   },
   {
    "datum": "28.-30. 11. 2026",
@@ -9396,11 +9396,11 @@
    "vklad": "800 Kč",
    "poradatel": "SK Véska",
    "kod_m": "706000",
-   "obs_m": "*/*",
+   "obs_m": "6/6",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "28.-30. 11. 2026 C 800 Kč SK Véska */* -/-"
+   "radek": "28.-30. 11. 2026 C 800 Kč SK Véska 6/6 -/-"
   },
   {
    "datum": "28.-30. 11. 2026",
@@ -9408,11 +9408,11 @@
    "vklad": "900 Kč",
    "poradatel": "Rožnovský tenisový klub",
    "kod_m": "706971",
-   "obs_m": "*/*",
+   "obs_m": "3/3",
    "kod_z": "806971",
-   "obs_z": "*/*",
+   "obs_z": "3/3",
    "mix": false,
-   "radek": "28.-30. 11. 2026 P 900 Kč Rožnovský tenisový klub */* */*"
+   "radek": "28.-30. 11. 2026 P 900 Kč Rožnovský tenisový klub 3/3 3/3"
   },
   {
    "datum": "28.-30. 11. 2026",
@@ -9434,9 +9434,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806219",
-   "obs_z": "*/-",
+   "obs_z": "5/-",
    "mix": false,
-   "radek": "28.-30. 11. 2026 C 800 Kč Tenisová škola Lucie Hradecké z.s. -/- */-"
+   "radek": "28.-30. 11. 2026 C 800 Kč Tenisová škola Lucie Hradecké z.s. -/- 5/-"
   },
   {
    "datum": "28.-30. 11. 2026",
@@ -9458,9 +9458,9 @@
    "kod_m": "",
    "obs_m": "ZRUŠENO",
    "kod_z": "806865",
-   "obs_z": "*/*",
+   "obs_z": "3/3",
    "mix": false,
-   "radek": "28.-29. 11. 2026 P 400 Kč TK Písek ZRUŠENO */*"
+   "radek": "28.-29. 11. 2026 P 400 Kč TK Písek ZRUŠENO 3/3"
   },
   {
    "datum": "5.-8. 12. 2026",

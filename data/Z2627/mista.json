@@ -1214,19 +1214,6 @@
   "osm_vzdalenost_km": 0.07,
   "geokod": "RÚIAN: Břehnická 2499/5, 35002 Cheb"
  },
- "klub:tenisklub7|jiraskova 457 cesky tesin": {
-  "klic": "klub:tenisklub7|jiraskova 457 cesky tesin",
-  "poradatel": "Tenisklub7",
-  "adresa": "Jiráskova 457, Český Těšín",
-  "zdroj": "detail",
-  "region": "Severomoravský",
-  "lat": 50.787188,
-  "lon": 15.050993,
-  "presnost": "adresa",
-  "nazev_mista": "",
-  "osm_vzdalenost_km": null,
-  "geokod": "OSM: 457/82, Jiráskova, Staré Pavlovice-východ, Staré Pavlovice, Nové Pavlovice, nečleněný Liberec, Liberec, okres Liberec, Liberecký kraj, 460 01, Česko"
- },
  "klub:tenisklub7|olbrachtova 3540 frydek mistek": {
   "klic": "klub:tenisklub7|olbrachtova 3540 frydek mistek",
   "poradatel": "Tenisklub7",
