@@ -245,3 +245,4 @@ Otevřené: zda mohou hráči ČTS startovat na národních turnajích sousedů 
 
 ## v3.12 – odkazy do map v detailu místa (30. 11. 2026)
 - Detail místa: tři řádky Mapy.com / Google Maps / Waze, každý „Mapa“ (ukázat místo) a „Navigovat“ (trasa autem). Waze přes `waze.com/ul` (ll + z = místo, navigate=yes = navigace); Google `maps/search` a `maps/dir`; Mapy.com `fnc/v1/showmap` a `fnc/v1/route` (start = GPS, je-li známá). CZ/EN. Ověřeno renderem (mobil, desktop).
+- v3.12.1 (30. 11. 2026): na přání uživatele jen zobrazení místa – tři tlačítka Mapy.com / Google Maps / Waze vedle sebe, tlačítka „Navigovat“ odstraněna.
