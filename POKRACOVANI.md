@@ -242,3 +242,6 @@ Otevřené: zda mohou hráči ČTS startovat na národních turnajích sousedů 
 - `pipeline/vysledky.py` v `aktualizace.yml` po aktualizaci mapy: výsledky soutěží ČTS 2 dny po dohrání, znovu neoficiální (2 dny / max. 60 dní) a bez dat (3 dny / max. 21 dní), 4 s pauza, max. 300 stránek/noc, `data/vysledky/<S>/<kód>.html.xz` + `stav.json`.
 - HTTP 429/503 → konec + `data/omezeni.json` (Retry-After, min. 1 h), respektuje i `update.py` (common.Http, Retry-After ≥ 600 s uloží a skončí); kontrola_behu hlásí e-mailem.
 - Převzetí do databáze na Macu: Tenis Data `skripty/prevzit_vysledky.py` (METODIKA kap. 9.9). Commit 34ae239 – čeká na Push.
+
+## v3.12 – odkazy do map v detailu místa (30. 11. 2026)
+- Detail místa: tři řádky Mapy.com / Google Maps / Waze, každý „Mapa“ (ukázat místo) a „Navigovat“ (trasa autem). Waze přes `waze.com/ul` (ll + z = místo, navigate=yes = navigace); Google `maps/search` a `maps/dir`; Mapy.com `fnc/v1/showmap` a `fnc/v1/route` (start = GPS, je-li známá). CZ/EN. Ověřeno renderem (mobil, desktop).

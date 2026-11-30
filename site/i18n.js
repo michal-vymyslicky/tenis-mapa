@@ -135,7 +135,7 @@ window.I18N = (() => {
     "Turnaj je v listině označen jako zrušený – ověřte na webu ČTS.": "The tournament is marked as cancelled in the calendar – please check the ČTS website.",
     "Nahlásit chybu u tohoto turnaje": "Report an error in this tournament",
     "Výsledky": "Results", "Hráči": "Players", "Přihlášky": "Entries", "Hrací plány / výsledky": "Draws / results",
-    "Navigovat · Mapy.com": "Navigate · Mapy.com", "Ukázat v Mapy.com": "Show in Mapy.com",
+    "Navigovat · Mapy.com": "Navigate · Mapy.com", "Ukázat v Mapy.com": "Show in Mapy.com", "Mapa": "Map", "Navigovat": "Navigate",
     "Pořadatel: {p} oblastní svaz": "Organiser: {p} regional association", "Pořadatel: {p}": "Organiser: {p}",
     "Nahlásit špatné místo nebo údaje": "Report a wrong location or details",
     "Žádný turnaj tohoto místa neodpovídá filtrům.": "No tournament at this venue matches the filters.",

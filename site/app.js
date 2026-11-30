@@ -3,7 +3,7 @@
 "use strict";
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const CTS = "https://cesky-tenis.cz/turnaj/";
-const APP_VERSION = "v3.11.4";
+const APP_VERSION = "v3.12";
 const TEURL = "https://te.tournamentsoftware.com/sport/tournament?id=";
 const T = window.I18N ? I18N.t : (s, v) => v ? s.replace(/\{(\w+)\}/g, (m, k) => v[k] ?? m) : s;
 const EN = !!(window.I18N && I18N.en);
@@ -701,12 +701,19 @@ function openVenue(vi, opt = {}) {
   if (v.presnost === "adresa") [pc, pt] = v.zdroj === "detail" ? ["ok", T("Adresa místa konání podle ČTS")] : ["mid", T("Adresa klubu (místo konání zatím neuvedeno)")];
   if (v.presnost === "areal" && v.zdroj === "detail") pt = T("Adresa podle ČTS, ověřeno v mapě");
   if (v.zdroj === "te") [pc, pt] = v.presnost === "areal" ? ["ok", T("Areál dohledán v mapě (OpenStreetMap)")] : v.presnost === "obec" ? ["mid", T("Jen obec – areál v mapě nedohledán")] : ["bad", T("Místo neznámé")];
-  // Mapy.com URL API: souřadnice v pořadí lon,lat (developer.mapy.com – Mapy.cz URL); start = poloha z GPS, jinak ho doplní aplikace
+  // Odkazy do map (v3.12): Mapy.com URL API – souřadnice lon,lat (developer.mapy.com), start = poloha z GPS, jinak ho doplní aplikace;
+  // Google Maps URLs (api=1); Waze deep link waze.com/ul – ll + z = ukázat místo, navigate=yes = navigace
   const start = MYPOS ? `start=${MYPOS[1]},${MYPOS[0]}&` : "";
-  const nav = v.lat != null ? `<div class="links">
-    <a class="pri" href="https://mapy.com/fnc/v1/route?${start}end=${v.lon},${v.lat}&routeType=car_fast_traffic&navigate=true" target="_blank" rel="noopener">${T("Navigovat · Mapy.com")}</a>
-    <a href="https://www.google.com/maps/dir/?api=1&destination=${v.lat},${v.lon}&travelmode=driving" target="_blank" rel="noopener">Google Maps</a>
-    <a href="https://mapy.com/fnc/v1/showmap?center=${v.lon},${v.lat}&zoom=17&marker=true" target="_blank" rel="noopener">${T("Ukázat v Mapy.com")}</a></div>` : "";
+  const mapLinks = (name, mapa, navi) => `<div class="maprow"><span class="mapname">${name}</span>
+      <a href="${mapa}" target="_blank" rel="noopener">${T("Mapa")}</a>
+      <a class="pri" href="${navi}" target="_blank" rel="noopener">${T("Navigovat")}</a></div>`;
+  const nav = v.lat != null ? `<div class="maplinks">
+    ${mapLinks("Mapy.com", `https://mapy.com/fnc/v1/showmap?center=${v.lon},${v.lat}&zoom=17&marker=true`,
+      `https://mapy.com/fnc/v1/route?${start}end=${v.lon},${v.lat}&routeType=car_fast_traffic&navigate=true`)}
+    ${mapLinks("Google Maps", `https://www.google.com/maps/search/?api=1&query=${v.lat},${v.lon}`,
+      `https://www.google.com/maps/dir/?api=1&destination=${v.lat},${v.lon}&travelmode=driving`)}
+    ${mapLinks("Waze", `https://waze.com/ul?ll=${v.lat},${v.lon}&z=17`,
+      `https://waze.com/ul?ll=${v.lat},${v.lon}&navigate=yes`)}</div>` : "";
   let html = `<div class="venue"><h2>${esc(venueTitle(v))}</h2>
     <div class="addr">${v.zdroj === "te" ? `${flag(v.zeme)} ${esc(v.adresa)} · Tennis Europe` : SVAZY.test((v.poradatel || "").trim()) ? T(v.poradatel === "ČTS" ? "Pořadatel: {p}" : "Pořadatel: {p} oblastní svaz", {p: esc(v.poradatel)}) : esc(v.poradatel) + (v.adresa ? " · " + esc(v.adresa) : "") + (v.region ? " · " + esc(v.region) : "")}</div>
     ${locWarn(v, all)}<span class="prec ${pc}">${esc(pt)}</span>${v.poznamka ? `<div class="muted">${esc(noteText(v.poznamka))}</div>` : ""}${nav}
