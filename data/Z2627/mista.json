@@ -181,6 +181,19 @@
   "osm_vzdalenost_km": 0.27,
   "geokod": "OSM: Bukolská, Čimice, Praha 8, obvod Praha 8, Praha, 181 06, Česko"
  },
+ "klub:lob s a bohnice z s|bukolska 843 2a praha 8": {
+  "klic": "klub:lob s a bohnice z s|bukolska 843 2a praha 8",
+  "poradatel": "LOB S.A. Bohnice, z.s.",
+  "adresa": "Bukolská 843/2a, Praha 8",
+  "zdroj": "detail",
+  "region": "Praha",
+  "lat": 50.130854,
+  "lon": 14.436892,
+  "presnost": "areal",
+  "nazev_mista": "Slovan Bohnice",
+  "osm_vzdalenost_km": 0.06,
+  "geokod": "RÚIAN: Bukolská 843/2a, Bohnice, 18100 Praha 8"
+ },
  "klub:lokomotiva nymburk|boleslavska 319 nymburk": {
   "klic": "klub:lokomotiva nymburk|boleslavska 319 nymburk",
   "poradatel": "Lokomotiva Nymburk",
@@ -740,6 +753,21 @@
   "nazev_mista": "",
   "osm_vzdalenost_km": 0.1,
   "geokod": "RÚIAN: Na průhonu 229/20, Čimice, 18100 Praha 8"
+ },
+ "klub:sokol dolni pocernice z s": {
+  "klic": "klub:sokol dolni pocernice z s",
+  "poradatel": "Sokol Dolní Počernice z.s.",
+  "adresa": "V Raji 905, Praha 9-Dolní Počernice ,Narodních hrdinů 290",
+  "zdroj": "adresar",
+  "region": "Praha",
+  "lat": 50.088378,
+  "lon": 14.57603,
+  "presnost": "areal",
+  "nazev_mista": "Tenisové kurty Sokol Dolní Počernice",
+  "osm_vzdalenost_km": 1.82,
+  "geokod": "OSM: Na Kempu, 290, Národních hrdinů, Praha-Dolní Počernice, obvod Praha 9, Praha, 190 12, Česko",
+  "pamet": "Z2627",
+  "poznamka": "místo podle ověřeného areálu klubu"
  },
  "klub:sokol dolni pocernice z s|v raji 905 praha 9 dolni pocernice narodnich hrdinu 290": {
   "klic": "klub:sokol dolni pocernice z s|v raji 905 praha 9 dolni pocernice narodnich hrdinu 290",
@@ -1584,6 +1612,19 @@
   "osm_vzdalenost_km": 0.04,
   "geokod": "RÚIAN: Sportovní 5027/10a, Mšeno nad Nisou, 46604 Jablonec nad Nisou"
  },
+ "klub:tk ceska trebova z s": {
+  "klic": "klub:tk ceska trebova z s",
+  "poradatel": "TK Česká Třebová, z.s.",
+  "adresa": "Husova 22, Česká Třebová",
+  "zdroj": "adresar",
+  "region": "Východočeský",
+  "lat": 49.913996,
+  "lon": 16.441424,
+  "presnost": "areal",
+  "nazev_mista": "tenis",
+  "osm_vzdalenost_km": 0.04,
+  "geokod": "RÚIAN: Husova 22, Parník, 56002 Česká Třebová"
+ },
  "klub:tk ceska trebova z s|husova 22 ceska trebova": {
   "klic": "klub:tk ceska trebova z s|husova 22 ceska trebova",
   "poradatel": "TK Česká Třebová, z.s.",
@@ -1753,6 +1794,19 @@
   "nazev_mista": "",
   "osm_vzdalenost_km": 0.05,
   "geokod": "RÚIAN: Hornoměcholupská 564/105, Horní Měcholupy, 10900 Praha 10"
+ },
+ "klub:tk kadan|u stadionu 1860 kadan": {
+  "klic": "klub:tk kadan|u stadionu 1860 kadan",
+  "poradatel": "TK Kadaň",
+  "adresa": "U stadionu 1860, Kadaň",
+  "zdroj": "detail",
+  "region": "Severočeský",
+  "lat": 50.387374,
+  "lon": 13.275783,
+  "presnost": "areal_obec",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": 0.37,
+  "geokod": "OSM: U Stadionu, Kadaň, okres Chomutov, Ústecký kraj, 432 01, Česko"
  },
  "klub:tk krasne brezno|nestemicka tenisove kurty vyhlidka usti nad labem krasne brezno vyhlidka": {
   "klic": "klub:tk krasne brezno|nestemicka tenisove kurty vyhlidka usti nad labem krasne brezno vyhlidka",
@@ -2490,7 +2544,7 @@
   "klic": "klub:zazit repy z s|vondrousova 1217 32 praha",
   "poradatel": "Zažít Řepy, z.s.",
   "adresa": "Vondroušova 1217/32, Praha",
-  "zdroj": "detail",
+  "zdroj": "adresar",
   "region": "Praha",
   "lat": 50.06723,
   "lon": 14.296811,
