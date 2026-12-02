@@ -2453,22 +2453,6 @@
   "entry": false
  },
  {
-  "id": "E7C98E06-359D-4388-99B2-3907559DFA84",
-  "nz": "Versowood Cup - Main Draw RR to Elimination",
-  "venue": "Vierumäki",
-  "city": "Vierumäki",
-  "country": "Finland",
-  "iso3": "FIN",
-  "od": "2027-01-11",
-  "do": "2027-01-17",
-  "pov": "Acryllic",
-  "tags": [
-   "Category 3",
-   "16&U"
-  ],
-  "entry": false
- },
- {
   "id": "C48CE978-E0B1-451E-BBFD-2B2ABCC22117",
   "nz": "Breclav Open 2027",
   "venue": "TC Bors Club",
@@ -2481,6 +2465,22 @@
   "tags": [
    "Category 2",
    "14&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "E7C98E06-359D-4388-99B2-3907559DFA84",
+  "nz": "Versowood Cup - Main Draw RR to Elimination",
+  "venue": "Vierumäki",
+  "city": "Vierumäki",
+  "country": "Finland",
+  "iso3": "FIN",
+  "od": "2027-01-12",
+  "do": "2027-01-17",
+  "pov": "Acryllic",
+  "tags": [
+   "Category 3",
+   "16&U"
   ],
   "entry": false
  },
@@ -4971,6 +4971,22 @@
   "entry": false
  },
  {
+  "id": "762AD38D-FAE7-4B36-A6E6-21E658270C1F",
+  "nz": "TEJT 1 U16 \" SNV Cup U16 2027 \"",
+  "venue": "TK 1901 Spisska Nova Ves",
+  "city": "Spisska Nova Ves",
+  "country": "Slovakia",
+  "iso3": "SVK",
+  "od": "2027-05-31",
+  "do": "2027-06-06",
+  "pov": "Clay",
+  "tags": [
+   "Category 1",
+   "16&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "C8D83DF0-3284-406A-8B14-02E15CCC0D05",
   "nz": "Torneo U14 - Milano",
   "venue": "Tennis Club Ambrosiano",
@@ -5951,6 +5967,22 @@
   "entry": false
  },
  {
+  "id": "B51C18BE-59D5-4BC3-95CD-048E8ED0E949",
+  "nz": "Internationale Deutsche Tennismeisterschaften U14",
+  "venue": "Tennisgesellschaft Rot-Weiss Düren e.V.",
+  "city": "Dueren",
+  "country": "Germany",
+  "iso3": "GER",
+  "od": "2027-07-26",
+  "do": "2027-08-01",
+  "pov": "Clay",
+  "tags": [
+   "Super Category",
+   "14&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "EE00DF78-900B-4E4F-9D31-83650E0B33A6",
   "nz": "Agno U14",
   "venue": "GoAcademy",
@@ -5979,6 +6011,22 @@
   "tags": [
    "Category 1",
    "12&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "FD035FA2-56F3-438E-95A9-F2A410067188",
+  "nz": "EMINENT OPEN 2027",
+  "venue": "Tennis club Eminent",
+  "city": "Podgorica",
+  "country": "Montenegro",
+  "iso3": "MGO",
+  "od": "2027-07-26",
+  "do": "2027-08-01",
+  "pov": "Clay",
+  "tags": [
+   "Category 2",
+   "14&U"
   ],
   "entry": false
  },

@@ -3781,5 +3781,33 @@
   "v2": 1,
   "osm3": 1,
   "poznamka": "areál podle OpenStreetMap: Pustolovski park Otočec"
+ },
+ "SVK|tk 1901 spisska nova ves|spisska nova ves": {
+  "poradatel": "TK 1901 Spisska Nova Ves",
+  "adresa": "Spisska Nova Ves, Slovakia",
+  "zdroj": "te",
+  "region": "Slovakia",
+  "lat": 48.937898,
+  "lon": 20.566484,
+  "presnost": "areal",
+  "nazev_mista": "TK 1901 Spisska Nova Ves",
+  "zeme": "sk",
+  "v2": 1,
+  "osm3": 1,
+  "poznamka": "areál podle OpenStreetMap: Letné kúpalisko Spišská Nová Ves"
+ },
+ "GER|tennisgesellschaft rot weiss duren e v|dueren": {
+  "poradatel": "Tennisgesellschaft Rot-Weiss Düren e.V.",
+  "adresa": "Dueren, Germany",
+  "zdroj": "te",
+  "region": "Germany",
+  "lat": 50.783907,
+  "lon": 6.48371,
+  "presnost": "areal",
+  "nazev_mista": "Tennisgesellschaft Rot-Weiss Düren e.V.",
+  "zeme": "de",
+  "v2": 1,
+  "osm3": 1,
+  "poznamka": "areál podle OpenStreetMap: Rot-Weiss Düren e.V."
  }
 }

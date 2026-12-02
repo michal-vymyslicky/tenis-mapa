@@ -33473,5 +33473,43 @@
    "lon": 14.437293,
    "s": 100
   }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=sk&format=jsonv2&limit=1&q=TK+1901+Spisska+Nova+Ves%2C+Spisska+Nova+Ves": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=sk&format=jsonv2&limit=1&q=TK+1901+Spisska+Nova+Ves": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=sk&format=jsonv2&limit=1&q=Spisska+Nova+Ves": [
+  {
+   "name": "Spišská Nová Ves",
+   "display_name": "Spišská Nová Ves, okres Spišská Nová Ves, Košický kraj, Slovensko",
+   "lat": "48.9435344",
+   "lon": "20.5629640",
+   "category": "boundary",
+   "type": "administrative",
+   "addresstype": "town"
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=sk&format=jsonv2&limit=1&q=tennis+Spisska+Nova+Ves": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=de&format=jsonv2&limit=1&q=Tennisgesellschaft+Rot-Weiss+D%C3%BCren+e.V.%2C+Dueren": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=de&format=jsonv2&limit=1&q=Tennisgesellschaft+Rot-Weiss+D%C3%BCren+e.V.": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=de&format=jsonv2&limit=1&q=Dueren": [
+  {
+   "name": "Düren",
+   "display_name": "Düren, Kreis Düren, Severní Porýní-Vestfálsko, Německo",
+   "lat": "50.8031684",
+   "lon": "6.4820806",
+   "category": "boundary",
+   "type": "administrative",
+   "addresstype": "town"
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=de&format=jsonv2&limit=1&q=tennis+Dueren": [
+  {
+   "name": "Tennisplatz",
+   "display_name": "Tennisplatz, Buschacker, Wolfshoven, Stetternich, Jülich, Kreis Düren, Severní Porýní-Vestfálsko, 52428, Německo",
+   "lat": "50.9222235",
+   "lon": "6.3993496",
+   "category": "leisure",
+   "type": "pitch",
+   "addresstype": "leisure"
+  }
  ]
 }

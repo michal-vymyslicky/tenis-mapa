@@ -395,7 +395,7 @@
   "adresa": "28.rijna 2236, Frydek-Mistek",
   "zdroj": "detail",
   "region": "Severomoravský",
-  "lat": 49.673164,
+  "lat": 49.673165,
   "lon": 18.350479,
   "presnost": "areal",
   "nazev_mista": "Prestige tennis park",
@@ -643,7 +643,7 @@
   "zdroj": "detail",
   "region": "Praha",
   "lat": 50.010855,
-  "lon": 14.54426,
+  "lon": 14.544259,
   "presnost": "areal",
   "nazev_mista": "",
   "osm_vzdalenost_km": 0.07,
@@ -810,6 +810,19 @@
   "geokod": "OSM: U Mrázovky, Malvazinky, Praha 5, obvod Praha 5, Praha, 150 00, Česko",
   "poznamka": "ručně ověřeno 26. 11. 2026 – kurty areálu Mrázovka (Sport Mrázovka, U Mrázovky 1566)"
  },
+ "klub:sportcentrum hruskova z s": {
+  "klic": "klub:sportcentrum hruskova z s",
+  "poradatel": "Sportcentrum Hrušková z.s.",
+  "adresa": "Hrušková 2194, Sokolov",
+  "zdroj": "adresar",
+  "region": "Západočeský",
+  "lat": 50.155391,
+  "lon": 12.711499,
+  "presnost": "adresa",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": null,
+  "geokod": "RÚIAN: Hrušková 2194, 35601 Sokolov"
+ },
  "klub:sportcentrum hruskova z s|hruskova 2194 sokolov": {
   "klic": "klub:sportcentrum hruskova z s|hruskova 2194 sokolov",
   "poradatel": "Sportcentrum Hrušková z.s.",
@@ -823,6 +836,19 @@
   "osm_vzdalenost_km": null,
   "geokod": "RÚIAN: Hrušková 2194, 35601 Sokolov"
  },
+ "klub:sportclub revnice z s": {
+  "klic": "klub:sportclub revnice z s",
+  "poradatel": "Sportclub Řevnice, z.s.",
+  "adresa": "Růžová 1256, Řevnice",
+  "zdroj": "adresar",
+  "region": "Středočeský",
+  "lat": 49.91795,
+  "lon": 14.227831,
+  "presnost": "adresa",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": null,
+  "geokod": "RÚIAN: Růžová 1256, 25230 Řevnice"
+ },
  "klub:sportclub revnice z s|ruzova 1256 revnice": {
   "klic": "klub:sportclub revnice z s|ruzova 1256 revnice",
   "poradatel": "Sportclub Řevnice, z.s.",
@@ -835,6 +861,19 @@
   "nazev_mista": "",
   "osm_vzdalenost_km": null,
   "geokod": "RÚIAN: Růžová 1256, 25230 Řevnice"
+ },
+ "klub:sportovni klub ltc modrany 2005 z s": {
+  "klic": "klub:sportovni klub ltc modrany 2005 z s",
+  "poradatel": "Sportovní klub LTC Modřany 2005 z.s.",
+  "adresa": "Přechodní 1594/1 , Praha 4",
+  "zdroj": "adresar",
+  "region": "Praha",
+  "lat": 50.037942,
+  "lon": 14.44856,
+  "presnost": "areal",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": 0.35,
+  "geokod": "RÚIAN: Přechodní 1594/1, Krč, 14000 Praha 4"
  },
  "klub:sportovni klub ltc modrany 2005 z s|prechodni 1594 1 praha 4": {
   "klic": "klub:sportovni klub ltc modrany 2005 z s|prechodni 1594 1 praha 4",
@@ -1138,6 +1177,19 @@
   "geokod": "OSM: K Sportovnímu areálu, Zdiměřice, Jesenice, okres Praha-západ, Středočeský kraj, 252 50, Česko",
   "poznamka": "ručně ověřeno 26. 11. 2026 – Sportovní areál Jesenice"
  },
+ "klub:tenis klub jindrichuv hradec z s": {
+  "klic": "klub:tenis klub jindrichuv hradec z s",
+  "poradatel": "Tenis klub Jindřichův Hradec z.s.",
+  "adresa": "Röschova 1304, Jindřichův Hradec II",
+  "zdroj": "adresar",
+  "region": "Jihočeský",
+  "lat": 49.148277,
+  "lon": 14.997231,
+  "presnost": "areal",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": 0.02,
+  "geokod": "RÚIAN: Röschova 1304, Jindřichův Hradec II, 37701 Jindřichův Hradec"
+ },
  "klub:tenis klub jindrichuv hradec z s|roschova 1304 jindrichuv hradec ii": {
   "klic": "klub:tenis klub jindrichuv hradec z s|roschova 1304 jindrichuv hradec ii",
   "poradatel": "Tenis klub Jindřichův Hradec z.s.",
@@ -1267,6 +1319,19 @@
   "nazev_mista": "",
   "osm_vzdalenost_km": 0.05,
   "geokod": "RÚIAN: Manželů Dostálových 1722, Kyje, 19800 Praha 9"
+ },
+ "klub:tenisovy klub cerveny kostelec z s": {
+  "klic": "klub:tenisovy klub cerveny kostelec z s",
+  "poradatel": "Tenisový klub Červený Kostelec, z.s.",
+  "adresa": "Palackého 1316, Červený Kostelec",
+  "zdroj": "adresar",
+  "region": "Východočeský",
+  "lat": 50.474606,
+  "lon": 16.082878,
+  "presnost": "areal",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": 0.04,
+  "geokod": "RÚIAN: Palackého 1316, 54941 Červený Kostelec"
  },
  "klub:tenisovy klub cerveny kostelec z s|palackeho 1316 cerveny kostelec": {
   "klic": "klub:tenisovy klub cerveny kostelec z s|palackeho 1316 cerveny kostelec",
@@ -1430,8 +1495,8 @@
   "adresa": "Radlická 298/105, Praha 5",
   "zdroj": "detail",
   "region": "Praha",
-  "lat": 50.057598,
-  "lon": 14.393913,
+  "lat": 50.057535,
+  "lon": 14.393941,
   "presnost": "areal",
   "nazev_mista": "Sportcentrum Radlice",
   "osm_vzdalenost_km": 0.24,
@@ -1918,8 +1983,8 @@
   "adresa": "Na střelnici 37, Olomouc",
   "zdroj": "adresar",
   "region": "Severomoravský",
-  "lat": 49.599767,
-  "lon": 17.249365,
+  "lat": 49.599757,
+  "lon": 17.249319,
   "presnost": "areal",
   "nazev_mista": "",
   "osm_vzdalenost_km": 0.07,
@@ -1931,8 +1996,8 @@
   "adresa": "Na střelnici 37, Olomouc",
   "zdroj": "detail",
   "region": "Severomoravský",
-  "lat": 49.599767,
-  "lon": 17.249365,
+  "lat": 49.599757,
+  "lon": 17.249319,
   "presnost": "areal",
   "nazev_mista": "",
   "osm_vzdalenost_km": 0.07,
@@ -2057,6 +2122,19 @@
   "osm_vzdalenost_km": 0.06,
   "geokod": "RÚIAN: Kosmákova 3364/55, Přerov I-Město, 75002 Přerov"
  },
+ "klub:tk roudnice n l": {
+  "klic": "klub:tk roudnice n l",
+  "poradatel": "TK Roudnice n.L.",
+  "adresa": "Alej 17.listopadu 265, Roudnice nad Labem",
+  "zdroj": "adresar",
+  "region": "Severočeský",
+  "lat": 50.423998,
+  "lon": 14.248406,
+  "presnost": "areal",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": 0.05,
+  "geokod": "RÚIAN: Alej 17. listopadu 265, 41301 Roudnice nad Labem"
+ },
  "klub:tk roudnice n l|alej 17 listopadu 265 roudnice nad labem": {
   "klic": "klub:tk roudnice n l|alej 17 listopadu 265 roudnice nad labem",
   "poradatel": "TK Roudnice n.L.",
@@ -2122,6 +2200,19 @@
   "nazev_mista": "",
   "osm_vzdalenost_km": null,
   "geokod": "RÚIAN: V Lánech 405, Skorotice, 40340 Ústí nad Labem"
+ },
+ "klub:tk sk kladno z s": {
+  "klic": "klub:tk sk kladno z s",
+  "poradatel": "TK SK Kladno, z.s.",
+  "adresa": "F.Kloze 294, Kladno",
+  "zdroj": "adresar",
+  "region": "Středočeský",
+  "lat": 50.137447,
+  "lon": 14.09045,
+  "presnost": "areal",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": 0.05,
+  "geokod": "RÚIAN: Fr. Kloze 294, 27201 Kladno"
  },
  "klub:tk sk kladno z s|f kloze 294 kladno": {
   "klic": "klub:tk sk kladno z s|f kloze 294 kladno",
@@ -2397,6 +2488,19 @@
   "osm_vzdalenost_km": 0.21,
   "geokod": "OSM: Dům dětí a mládeže Mělník, příspěvková organizace, sady Na Polabí, Mělník, okres Mělník, Středočeský kraj, 276 01, Česko"
  },
+ "klub:to sk zamberk": {
+  "klic": "klub:to sk zamberk",
+  "poradatel": "TO SK Žamberk",
+  "adresa": "U koupaliště 1362, Žamberk",
+  "zdroj": "adresar",
+  "region": "Východočeský",
+  "lat": 50.085701,
+  "lon": 16.475259,
+  "presnost": "areal",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": 0.02,
+  "geokod": "RÚIAN: U Koupaliště 1362, 56401 Žamberk"
+ },
  "klub:to sk zamberk|u koupaliste 1362 zamberk": {
   "klic": "klub:to sk zamberk|u koupaliste 1362 zamberk",
   "poradatel": "TO SK Žamberk",
@@ -2508,7 +2612,7 @@
   "zdroj": "detail",
   "region": "Středočeský",
   "lat": 49.974497,
-  "lon": 14.595438,
+  "lon": 14.595439,
   "presnost": "areal",
   "nazev_mista": "Tenisové kurty",
   "osm_vzdalenost_km": 0.11,
@@ -2570,15 +2674,14 @@
   "klic": "svaz:cts:106700",
   "poradatel": "ČTS",
   "adresa": "Padlých hrdinů 401/10a, Havířov - Životice",
-  "zdroj": "svaz_rozpis",
-  "region": "Severomoravský",
+  "zdroj": "detail",
+  "region": "ČTS",
   "lat": 49.764717,
   "lon": 18.470503,
-  "presnost": "odhad",
+  "presnost": "areal",
   "nazev_mista": "",
   "osm_vzdalenost_km": 0.02,
-  "geokod": "RÚIAN: Padlých hrdinů 401/10a, Životice, 73601 Havířov",
-  "poznamka": "odhad podle kontaktní osoby turnaje: Tennis Hill Havířov o.s."
+  "geokod": "RÚIAN: Padlých hrdinů 401/10a, Životice, 73601 Havířov"
  },
  "svaz:cts:306700": {
   "klic": "svaz:cts:306700",
