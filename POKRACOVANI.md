@@ -246,3 +246,11 @@ Otevřené: zda mohou hráči ČTS startovat na národních turnajích sousedů 
 ## v3.12 – odkazy do map v detailu místa (30. 11. 2026)
 - Detail místa: tři řádky Mapy.com / Google Maps / Waze, každý „Mapa“ (ukázat místo) a „Navigovat“ (trasa autem). Waze přes `waze.com/ul` (ll + z = místo, navigate=yes = navigace); Google `maps/search` a `maps/dir`; Mapy.com `fnc/v1/showmap` a `fnc/v1/route` (start = GPS, je-li známá). CZ/EN. Ověřeno renderem (mobil, desktop).
 - v3.12.1 (30. 11. 2026): na přání uživatele jen zobrazení místa – tři tlačítka Mapy.com / Google Maps / Waze vedle sebe, tlačítka „Navigovat“ odstraněna.
+
+## Zpožděné plánované běhy GitHubu (3. 12. 2026)
+- Noční běh plánovaný na 2. 12. 0:23 UTC odstartoval až 2. 12. 21:43 UTC (data z 2. 12. 23:29) a běh na 3. 12. GitHub vynechal.
+  Ranní kontrola (kontrola.yml) porovnávala jen datum („data nejsou z dneška“) → chyba, i když data byla stará 9 h.
+- `kontrola_behu.py`: místo data porovnává stáří – v pořádku do 20 h (LIMIT_H).
+- `aktualizace.yml`: záložní cron 3:23 UTC; stahuje jen když poslední běh (data/posledni_beh.json) je starší než 14 h,
+  jinak nic nedělá (žádná zátěž webu ČTS navíc).
+- E-mailové upozornění z kontroly se neposílá, dokud v GitHubu není secret NOTIFY_EMAIL (Settings → Secrets and variables → Actions).

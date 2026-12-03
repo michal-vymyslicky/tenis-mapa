@@ -22,6 +22,21 @@ def dnes():
         return dt.date.today()
 
 
+LIMIT_H = 20   # data jsou v pořádku, když jsou mladší než 20 h (noční běh může GitHub o hodiny posunout – 2./3. 12. 2026)
+
+
+def vek_h(cas):
+    """Stáří časového údaje v hodinách (ISO, bez zóny = Europe/Prague); None když nejde přečíst."""
+    try:
+        t = dt.datetime.fromisoformat(cas)
+        if t.tzinfo is None:
+            from zoneinfo import ZoneInfo
+            t = t.replace(tzinfo=ZoneInfo("Europe/Prague"))
+        return (dt.datetime.now(dt.timezone.utc) - t).total_seconds() / 3600
+    except Exception:  # noqa: BLE001
+        return None
+
+
 def posli(predmet, text):
     to = os.environ.get("NOTIFY_EMAIL", "").strip()
     if not to:
@@ -52,19 +67,22 @@ def main():
             sez = json.loads(r.read().decode())
         akt = [x for x in sez.get("sezony", []) if not x.get("archiv") and x.get("od", "") <= d.isoformat()]
         posl = max((x.get("aktualizace", "") for x in akt), default="")
-        if posl[:10] != d.isoformat():
-            problemy.append(f"Web ukazuje data z {posl or '?'} – dnešní noční aktualizace se na web nedostala (neproběhla, selhala, nebo selhalo nasazení).")
+        v = vek_h(posl)
+        if v is None or v > LIMIT_H:
+            problemy.append(f"Web ukazuje data z {posl or '?'} (stáří {v:.0f} h) – poslední noční aktualizace se na web nedostala "
+                            f"(neproběhla, selhala, nebo selhalo nasazení)." if v is not None else
+                            f"Web neuvádí čitelný čas aktualizace ({posl or '?'}).")
     except Exception as e:  # noqa: BLE001
         problemy.append(f"Web turnajovamapa.cz se nepodařilo načíst: {e}")
     try:
         beh = json.load(open(os.path.join(ROOT, "data", "posledni_beh.json"), encoding="utf-8"))
-        if beh.get("cas", "")[:10] == d.isoformat():
+        if (vek_h(beh.get("cas", "")) or 999) <= LIMIT_H:
             if beh.get("chyby"):
                 problemy.append("Noční běh doběhl s upozorněními:\n- " + "\n- ".join(beh["chyby"]))
             if beh.get("omezeni"):
                 problemy.append(f"Servery omezovaly požadavky (HTTP 429/503): {beh['omezeni']}")
         v = beh.get("vysledky") or {}
-        if v.get("cas", "")[:10] == d.isoformat() and (v.get("souhrn", {}).get("omezeno") or v.get("souhrn", {}).get("chyba")):
+        if (vek_h(v.get("cas", "")) or 999) <= LIMIT_H and (v.get("souhrn", {}).get("omezeno") or v.get("souhrn", {}).get("chyba")):
             problemy.append(f"Sběr výsledků turnajů (vysledky.py) skončil s omezením/chybou: {v.get('souhrn')} – "
                             f"web požádal o pauzu, další pokus až po jejím vypršení (data/omezeni.json).")
     except FileNotFoundError:

@@ -3,6 +3,8 @@ name: Denní aktualizace turnajů
 on:
   schedule:
     - cron: "23 0 * * *"   # denně 0:23 UTC (1:23 v zimě / 2:23 v létě v ČR) – noc = nejmenší zátěž webu ČTS
+    - cron: "23 3 * * *"   # záloha 3:23 UTC: GitHub plánované běhy někdy o hodiny zpozdí nebo vynechá (3. 12. 2026);
+                           # záloha stahuje jen tehdy, když poslední běh není z posledních 14 h (jinak nic nedělá)
   workflow_dispatch: {}      # ruční spuštění z karty Actions
   push:                      # nahrání nové verze webu = rychlé nasazení bez stahování dat
     branches: [main]
@@ -32,20 +34,34 @@ jobs:
           mkdir -p site/vendor/images
           [ -f site/vendor/leaflet.js ] || for f in leaflet.js leaflet.css images/marker-icon.png; do curl -sfL "https://unpkg.com/leaflet@1.9.4/dist/$f" -o "site/vendor/$f"; done
           [ -f site/vendor/leaflet.markercluster.js ] || for f in leaflet.markercluster.js MarkerCluster.css MarkerCluster.Default.css; do curl -sfL "https://unpkg.com/leaflet.markercluster@1.5.3/dist/$f" -o "site/vendor/$f"; done
+      - name: Záložní běh – je potřeba?
+        id: plan
+        if: github.event_name == 'schedule' && github.event.schedule == '23 3 * * *'
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import datetime as dt, json
+          try:
+              cas = dt.datetime.fromisoformat(json.load(open("data/posledni_beh.json", encoding="utf-8"))["cas"])
+              vek = (dt.datetime.now(dt.timezone.utc) - cas).total_seconds() / 3600
+          except Exception:
+              vek = 999
+          print("skip=" + ("true" if vek < 14 else "false"))
+          import sys; print(f"poslední běh před {vek:.1f} h", file=sys.stderr)
+          PY
       - name: Stažení listin ČTS (aktuální a nadcházející sezóna) a přepočet dat
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && steps.plan.outputs.skip != 'true'
         env:
           TZ: Europe/Prague
         run: |
           if [ -f data/clubs.json ]; then python3 pipeline/update.py --auto; else python3 pipeline/update.py --auto --kluby; fi
           python3 pipeline/kontrola_mist.py || true
       - name: Sběr výsledků turnajů pro Tenis Data (2 dny po dohrání, max. 300 stránek, 4 s pauza, stop při 429)
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && steps.plan.outputs.skip != 'true'
         env:
           TZ: Europe/Prague
         run: python3 pipeline/vysledky.py --auto --max 300 --pauza 4 || true
       - name: Uložení změn dat do repozitáře
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && steps.plan.outputs.skip != 'true'
         run: |
           git config user.name "tenismapa-bot"
           git config user.email "actions@users.noreply.github.com"
