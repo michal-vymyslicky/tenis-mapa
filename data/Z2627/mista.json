@@ -1019,6 +1019,19 @@
   "geokod": "OSM: Novolíšeňská, Líšeň, Brno-Líšeň, Brno, okres Brno-město, Jihomoravský kraj, 628 00, Česko",
   "poznamka": "ručně ověřeno 26. 11. 2026 – kurty u Novolíšeňská 2411/10 (tenisová škola M. Juda)"
  },
+ "klub:tc sanitino academy z s": {
+  "klic": "klub:tc sanitino academy z s",
+  "poradatel": "TC SANITINO Academy, z.s.",
+  "adresa": "Smetanovo náměstí 106, Litomyšl",
+  "zdroj": "adresar",
+  "region": "Východočeský",
+  "lat": 49.870357,
+  "lon": 16.311774,
+  "presnost": "adresa",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": null,
+  "geokod": "RÚIAN: Smetanovo náměstí 106, Litomyšl-Město, 57001 Litomyšl"
+ },
  "klub:tc sanitino academy z s|smetanovo namesti 106 litomysl": {
   "klic": "klub:tc sanitino academy z s|smetanovo namesti 106 litomysl",
   "poradatel": "TC SANITINO Academy, z.s.",
@@ -3039,15 +3052,14 @@
  "svaz:praha:106800": {
   "klic": "svaz:praha:106800",
   "poradatel": "Praha",
-  "adresa": "Hornoměcholupská 564, Praha 15, Horní Měcholupy",
-  "zdroj": "detail",
+  "adresa": "",
+  "zdroj": "loni",
   "region": "Praha",
-  "lat": 50.047494,
-  "lon": 14.548074,
-  "presnost": "areal",
+  "lat": null,
+  "lon": null,
+  "presnost": "nezname",
   "nazev_mista": "",
-  "osm_vzdalenost_km": 0.05,
-  "geokod": "RÚIAN: Hornoměcholupská 564/105, Horní Měcholupy, 10900 Praha 10"
+  "osm_vzdalenost_km": null
  },
  "svaz:praha:206800": {
   "klic": "svaz:praha:206800",
@@ -3068,8 +3080,8 @@
   "adresa": "Radlická 298/105, Praha 5",
   "zdroj": "svaz_rozpis",
   "region": "Praha",
-  "lat": 50.057598,
-  "lon": 14.393913,
+  "lat": 50.057535,
+  "lon": 14.393941,
   "presnost": "odhad",
   "nazev_mista": "Sportcentrum Radlice",
   "osm_vzdalenost_km": 0.24,

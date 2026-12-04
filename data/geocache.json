@@ -33511,5 +33511,51 @@
    "type": "pitch",
    "addresstype": "leisure"
   }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=ie&format=jsonv2&limit=1&q=Limerick+Lawn+Tennis+Club%2C+Limerick": [
+  {
+   "name": "Limerick Lawn Tennis Club",
+   "display_name": "Limerick Lawn Tennis Club, Ennis Road, Farranshone, The Metropolitan District of Limerick City, Limerick, Hrabství Limerick, Munster, Irsko",
+   "lat": "52.6675515",
+   "lon": "-8.6438222",
+   "category": "leisure",
+   "type": "sports_centre",
+   "addresstype": "leisure"
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=nl&format=jsonv2&limit=1&q=Amsterdam+Racketclub%2C+AMSTERDAM": [
+  {
+   "name": "Amsterdam Racketclub",
+   "display_name": "Amsterdam Racketclub, Rupelmonde, Buitenveldert-West, Buitenveldert, Zuid, Amsterodam, Amsterdam, Noord-Holland, Nizozemsko, 1081 GP, Nizozemsko",
+   "lat": "52.3290573",
+   "lon": "4.8599216",
+   "category": "leisure",
+   "type": "sports_centre",
+   "addresstype": "leisure"
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&format=jsonv2&limit=1&q=TENIS+CLUB+STANICA+CRAIOVA%2C+Craiova": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&format=jsonv2&limit=1&q=TENIS+CLUB+STANICA+CRAIOVA": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&format=jsonv2&limit=1&q=Craiova": [
+  {
+   "name": "Craiova",
+   "display_name": "Craiova, Zona Metropolitană Craiova, Dolj, Rumunsko",
+   "lat": "44.3190159",
+   "lon": "23.7965614",
+   "category": "boundary",
+   "type": "administrative",
+   "addresstype": "city"
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&format=jsonv2&limit=1&q=tennis+Craiova": [
+  {
+   "name": "Tennis Club Stănică",
+   "display_name": "Tennis Club Stănică, Strada Aeroportului, Cârcea, Zona Metropolitană Craiova, Dolj, 207206, Rumunsko",
+   "lat": "44.3023150",
+   "lon": "23.8998512",
+   "category": "leisure",
+   "type": "sports_centre",
+   "addresstype": "leisure"
+  }
  ]
 }

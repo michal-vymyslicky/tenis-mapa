@@ -2582,7 +2582,7 @@
  },
  {
   "id": "C694D9F4-430E-4B97-B3C0-95BBA717AD8D",
-  "nz": "45ème PETITS AS Le Mondial WILSON",
+  "nz": "45e PETITS AS - Le Mondial Wilson",
   "venue": "Tarbes Expo Pyrénées Congrès",
   "city": "Tarbes",
   "country": "France",
@@ -2661,18 +2661,18 @@
   "entry": false
  },
  {
-  "id": "7B7D467D-C340-43DD-A241-05268B8548C6",
-  "nz": "TE - 14 Ireland 1",
-  "venue": "National Tennis Centre",
-  "city": "Dublin 9",
+  "id": "8D509A32-BD77-4BBC-95B5-40B2C5012251",
+  "nz": "TE - 12 Ireland 1",
+  "venue": "Limerick Lawn Tennis Club",
+  "city": "Limerick",
   "country": "Ireland",
   "iso3": "IRL",
   "od": "2027-02-08",
   "do": "2027-02-14",
-  "pov": "Acryllic",
+  "pov": "Carpet",
   "tags": [
-   "Category 3",
-   "14&U"
+   "Category 2",
+   "12&U"
   ],
   "entry": false
  },
@@ -2805,8 +2805,8 @@
   "entry": false
  },
  {
-  "id": "8D509A32-BD77-4BBC-95B5-40B2C5012251",
-  "nz": "TE - 12 Ireland 1",
+  "id": "7B7D467D-C340-43DD-A241-05268B8548C6",
+  "nz": "TE - 14 Ireland 1",
   "venue": "National Tennis Centre",
   "city": "Dublin 9",
   "country": "Ireland",
@@ -2815,8 +2815,8 @@
   "do": "2027-02-21",
   "pov": "Acryllic",
   "tags": [
-   "Category 2",
-   "12&U"
+   "Category 3",
+   "14&U"
   ],
   "entry": false
  },
@@ -4035,6 +4035,23 @@
   "tags": [
    "Category 2",
    "14&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "0C6CC1FD-ED1A-4005-9C79-8CF99E446808",
+  "nz": "Hugo Ekker Tennis Academy Cup 2027",
+  "venue": "Amsterdam Racketclub",
+  "city": "AMSTERDAM",
+  "country": "Netherlands",
+  "iso3": "NED",
+  "od": "2027-04-26",
+  "do": "2027-05-02",
+  "pov": "Clay",
+  "tags": [
+   "Category 3",
+   "14&U",
+   "16&U"
   ],
   "entry": false
  },
@@ -5353,6 +5370,22 @@
   "pov": "Clay",
   "tags": [
    "Category 2",
+   "14&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "143F53B8-9F02-47FF-B9EB-D3B2D079E14C",
+  "nz": "Team Montage International Championship",
+  "venue": "TENIS CLUB STANICA CRAIOVA",
+  "city": "Craiova",
+  "country": "Romania",
+  "iso3": "ROM",
+  "od": "2027-06-14",
+  "do": "2027-06-20",
+  "pov": "Clay",
+  "tags": [
+   "Category 3",
    "14&U"
   ],
   "entry": false

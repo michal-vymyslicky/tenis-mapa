@@ -3809,5 +3809,43 @@
   "v2": 1,
   "osm3": 1,
   "poznamka": "areál podle OpenStreetMap: Rot-Weiss Düren e.V."
+ },
+ "IRL|limerick lawn tennis club|limerick": {
+  "poradatel": "Limerick Lawn Tennis Club",
+  "adresa": "Limerick, Ireland",
+  "zdroj": "te",
+  "region": "Ireland",
+  "lat": 52.667552,
+  "lon": -8.643822,
+  "presnost": "areal",
+  "nazev_mista": "Limerick Lawn Tennis Club",
+  "zeme": "ie",
+  "v2": 1
+ },
+ "NED|amsterdam racketclub|amsterdam": {
+  "poradatel": "Amsterdam Racketclub",
+  "adresa": "AMSTERDAM, Netherlands",
+  "zdroj": "te",
+  "region": "Netherlands",
+  "lat": 52.329057,
+  "lon": 4.859922,
+  "presnost": "areal",
+  "nazev_mista": "Amsterdam Racketclub",
+  "zeme": "nl",
+  "v2": 1
+ },
+ "ROM|tenis club stanica craiova|craiova": {
+  "poradatel": "TENIS CLUB STANICA CRAIOVA",
+  "adresa": "Craiova, Romania",
+  "zdroj": "te",
+  "region": "Romania",
+  "lat": 44.302329,
+  "lon": 23.899778,
+  "presnost": "areal",
+  "nazev_mista": "TENIS CLUB STANICA CRAIOVA",
+  "zeme": "",
+  "poznamka": "areál podle OpenStreetMap: Tennis Club Stănică",
+  "v2": 1,
+  "osm3": 1
  }
 }
