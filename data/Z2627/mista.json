@@ -168,19 +168,6 @@
   "osm_vzdalenost_km": null,
   "geokod": "RÚIAN: Čekanice 245, 39002 Tábor"
  },
- "klub:lob s a bohnice z s|bukolska 838 2a praha 8": {
-  "klic": "klub:lob s a bohnice z s|bukolska 838 2a praha 8",
-  "poradatel": "LOB S.A. Bohnice, z.s.",
-  "adresa": "Bukolská 838/2a, Praha 8",
-  "zdroj": "detail",
-  "region": "Praha",
-  "lat": 50.130854,
-  "lon": 14.436892,
-  "presnost": "areal",
-  "nazev_mista": "Slovan Bohnice",
-  "osm_vzdalenost_km": 0.27,
-  "geokod": "OSM: Bukolská, Čimice, Praha 8, obvod Praha 8, Praha, 181 06, Česko"
- },
  "klub:lob s a bohnice z s|bukolska 843 2a praha 8": {
   "klic": "klub:lob s a bohnice z s|bukolska 843 2a praha 8",
   "poradatel": "LOB S.A. Bohnice, z.s.",
@@ -2356,6 +2343,19 @@
   "nazev_mista": "",
   "osm_vzdalenost_km": 0.21,
   "geokod": "RÚIAN: Bezděčín 90, 29301 Mladá Boleslav"
+ },
+ "klub:tk start praha topolka|na topolce 1 praha 4": {
+  "klic": "klub:tk start praha topolka|na topolce 1 praha 4",
+  "poradatel": "TK Start Praha-Topolka",
+  "adresa": "Na Topolce 1, Praha 4",
+  "zdroj": "detail",
+  "region": "Praha",
+  "lat": 50.060791,
+  "lon": 14.423097,
+  "presnost": "areal",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": 0.07,
+  "geokod": "RÚIAN: Na Topolce 1350/1, Nusle, 14000 Praha 4"
  },
  "klub:tk tilia brno": {
   "klic": "klub:tk tilia brno",

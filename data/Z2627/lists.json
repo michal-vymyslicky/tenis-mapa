@@ -834,11 +834,11 @@
    "vklad": "",
    "poradatel": "ČTS",
    "kod_m": "106700",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "206700",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "5.-10. 12. 2026 ČTS -/- -/-"
+   "radek": "5.-10. 12. 2026 ČTS */- */-"
   },
   {
    "datum": "5.-7. 12. 2026",
@@ -2722,9 +2722,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "406014",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "5.-7. 12. 2026 C 800 Kč Pliskova Tennis Academy-Říčany -/- -/-"
+   "radek": "5.-7. 12. 2026 C 800 Kč Pliskova Tennis Academy-Říčany -/- */-"
   },
   {
    "datum": "5.-7. 12. 2026",
@@ -2732,11 +2732,11 @@
    "vklad": "800 Kč",
    "poradatel": "TJ Kraví Hora Brno",
    "kod_m": "306010",
-   "obs_m": "*/-",
+   "obs_m": "*/*",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "5.-7. 12. 2026 C 800 Kč TJ Kraví Hora Brno */- -/-"
+   "radek": "5.-7. 12. 2026 C 800 Kč TJ Kraví Hora Brno */* -/-"
   },
   {
    "datum": "5.-8. 12. 2026",
@@ -2779,12 +2779,12 @@
    "trida": "P",
    "vklad": "800 Kč",
    "poradatel": "TK Severní Terasa",
-   "kod_m": "306906",
-   "obs_m": "*/-",
+   "kod_m": "",
+   "obs_m": "ZRUŠENO",
    "kod_z": "",
    "obs_z": "ZRUŠENO",
    "mix": false,
-   "radek": "5.-6. 12. 2026 P 800 Kč TK Severní Terasa */- ZRUŠENO"
+   "radek": "5.-6. 12. 2026 P 800 Kč TK Severní Terasa ZRUŠENO ZRUŠENO"
   },
   {
    "datum": "5.-8. 12. 2026",
@@ -2816,11 +2816,11 @@
    "vklad": "800 Kč",
    "poradatel": "TC ESO Praha z.s.",
    "kod_m": "306012",
-   "obs_m": "*/-",
+   "obs_m": "*/*",
    "kod_z": "406013",
    "obs_z": "*/-",
    "mix": false,
-   "radek": "5.-7. 12. 2026 C 800 Kč TC ESO Praha z.s. */- */-"
+   "radek": "5.-7. 12. 2026 C 800 Kč TC ESO Praha z.s. */* */-"
   },
   {
    "datum": "5.-7. 12. 2026",
@@ -3121,6 +3121,18 @@
    "obs_z": "-/-",
    "mix": false,
    "radek": "19.-21. 12. 2026 C 800 Kč TJ LTC Poděbrady -/- -/-"
+  },
+  {
+   "datum": "19.-21. 12. 2026",
+   "trida": "C",
+   "vklad": "800 Kč",
+   "poradatel": "TK Start Praha-Topolka",
+   "kod_m": "306189",
+   "obs_m": "-/-",
+   "kod_z": "406183",
+   "obs_z": "-/-",
+   "mix": false,
+   "radek": "19.-21. 12. 2026 C 800 Kč TK Start Praha-Topolka -/- -/-"
   },
   {
    "datum": "19.-21. 12. 2026",
@@ -6082,11 +6094,11 @@
    "vklad": "800 Kč",
    "poradatel": "Tenis Cibulka",
    "kod_m": "506015",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "606015",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "5.-7. 12. 2026 C 800 Kč Tenis Cibulka -/- -/-"
+   "radek": "5.-7. 12. 2026 C 800 Kč Tenis Cibulka */- */-"
   },
   {
    "datum": "5.-7. 12. 2026",
@@ -9504,11 +9516,11 @@
    "vklad": "800 Kč",
    "poradatel": "TK DEZA Valašské Meziříčí",
    "kod_m": "706017",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "5.-7. 12. 2026 C 800 Kč TK DEZA Valašské Meziříčí -/- -/-"
+   "radek": "5.-7. 12. 2026 C 800 Kč TK DEZA Valašské Meziříčí */- -/-"
   },
   {
    "datum": "5.-8. 12. 2026",
@@ -9542,9 +9554,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806023",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "5.-7. 12. 2026 C 800 Kč Pliskova Tennis Academy-Říčany -/- -/-"
+   "radek": "5.-7. 12. 2026 C 800 Kč Pliskova Tennis Academy-Říčany -/- */-"
   },
   {
    "datum": "5.-7. 12. 2026",
@@ -9638,9 +9650,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806029",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "5.-7. 12. 2026 D 700 Kč SK JC Sport Opava -/- -/-"
+   "radek": "5.-7. 12. 2026 D 700 Kč SK JC Sport Opava -/- */-"
   },
   {
    "datum": "5.-7. 12. 2026",
@@ -9698,9 +9710,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806021",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "5.-7. 12. 2026 C 800 Kč Tenisklub Cheb -/- -/-"
+   "radek": "5.-7. 12. 2026 C 800 Kč Tenisklub Cheb -/- */-"
   },
   {
    "datum": "5.-7. 12. 2026",
@@ -10221,6 +10233,18 @@
   {
    "datum": "19.-21. 12. 2026",
    "trida": "D",
+   "vklad": "800 Kč",
+   "poradatel": "TK Start Praha-Topolka",
+   "kod_m": "706241",
+   "obs_m": "-/-",
+   "kod_z": "",
+   "obs_z": "-/-",
+   "mix": false,
+   "radek": "19.-21. 12. 2026 D 800 Kč TK Start Praha-Topolka -/- -/-"
+  },
+  {
+   "datum": "19.-21. 12. 2026",
+   "trida": "D",
    "vklad": "700 Kč",
    "poradatel": "Tenis Nový Jičín,z.s.",
    "kod_m": "",
@@ -10342,18 +10366,6 @@
    "datum": "19.-21. 12. 2026",
    "trida": "C",
    "vklad": "800 Kč",
-   "poradatel": "TK DOMYNO P4, z.s.",
-   "kod_m": "706047",
-   "obs_m": "-/-",
-   "kod_z": "806050",
-   "obs_z": "-/-",
-   "mix": false,
-   "radek": "19.-21. 12. 2026 C 800 Kč TK DOMYNO P4, z.s. -/- -/-"
-  },
-  {
-   "datum": "19.-21. 12. 2026",
-   "trida": "C",
-   "vklad": "800 Kč",
    "poradatel": "RAPID PLZEŇ TENIS z.s.",
    "kod_m": "706053",
    "obs_m": "-/-",
@@ -10361,6 +10373,18 @@
    "obs_z": "-/-",
    "mix": false,
    "radek": "19.-21. 12. 2026 C 800 Kč RAPID PLZEŇ TENIS z.s. -/- -/-"
+  },
+  {
+   "datum": "19.-21. 12. 2026",
+   "trida": "C",
+   "vklad": "800 Kč",
+   "poradatel": "TK DOMYNO P4, z.s.",
+   "kod_m": "706047",
+   "obs_m": "-/-",
+   "kod_z": "806050",
+   "obs_z": "-/-",
+   "mix": false,
+   "radek": "19.-21. 12. 2026 C 800 Kč TK DOMYNO P4, z.s. -/- -/-"
   },
   {
    "datum": "19.-21. 12. 2026",
@@ -14592,18 +14616,6 @@
    "datum": "16. 1. 2027",
    "trida": "",
    "vklad": "500 Kč",
-   "poradatel": "TK Meziboří, z.s.",
-   "kod_m": "906771",
-   "obs_m": "-/-",
-   "kod_z": "",
-   "obs_z": "",
-   "mix": true,
-   "radek": "16. 1. 2027 500 Kč TK Meziboří, z.s. -/-"
-  },
-  {
-   "datum": "16. 1. 2027",
-   "trida": "",
-   "vklad": "500 Kč",
    "poradatel": "Sportclub Řevnice, z.s.",
    "kod_m": "906590",
    "obs_m": "-/-",
@@ -15223,18 +15235,6 @@
    "obs_z": "",
    "mix": true,
    "radek": "13. 2. 2027 500 Kč TK Letohrad -/-"
-  },
-  {
-   "datum": "13. 2. 2027",
-   "trida": "",
-   "vklad": "500 Kč",
-   "poradatel": "TK Meziboří, z.s.",
-   "kod_m": "906772",
-   "obs_m": "-/-",
-   "kod_z": "",
-   "obs_z": "",
-   "mix": true,
-   "radek": "13. 2. 2027 500 Kč TK Meziboří, z.s. -/-"
   },
   {
    "datum": "13. 2. 2027",
@@ -16571,6 +16571,18 @@
    "radek": "16. 1. 2027 500 Kč Renáta Voráčová akademie, z.s. -/-"
   },
   {
+   "datum": "16. 1. 2027",
+   "trida": "",
+   "vklad": "500 Kč",
+   "poradatel": "TK Meziboří, z.s.",
+   "kod_m": "906771",
+   "obs_m": "-/-",
+   "kod_z": "",
+   "obs_z": "",
+   "mix": true,
+   "radek": "16. 1. 2027 500 Kč TK Meziboří, z.s. -/-"
+  },
+  {
    "datum": "17. 1. 2027",
    "trida": "",
    "vklad": "500 Kč",
@@ -16677,6 +16689,18 @@
    "obs_z": "",
    "mix": true,
    "radek": "13. 2. 2027 500 Kč Renáta Voráčová akademie, z.s. -/-"
+  },
+  {
+   "datum": "13. 2. 2027",
+   "trida": "",
+   "vklad": "500 Kč",
+   "poradatel": "TK Meziboří, z.s.",
+   "kod_m": "906772",
+   "obs_m": "-/-",
+   "kod_z": "",
+   "obs_z": "",
+   "mix": true,
+   "radek": "13. 2. 2027 500 Kč TK Meziboří, z.s. -/-"
   },
   {
    "datum": "14. 2. 2027",
@@ -17339,6 +17363,18 @@
    "obs_z": "",
    "mix": true,
    "radek": "9. 1. 2027 400 Kč TJ Spartak Polička -/-"
+  },
+  {
+   "datum": "9. 1. 2027",
+   "trida": "",
+   "vklad": "400 Kč",
+   "poradatel": "TKB Hrušovany z.s.",
+   "kod_m": "906118",
+   "obs_m": "-/-",
+   "kod_z": "",
+   "obs_z": "",
+   "mix": true,
+   "radek": "9. 1. 2027 400 Kč TKB Hrušovany z.s. -/-"
   },
   {
    "datum": "9. 1. 2027",

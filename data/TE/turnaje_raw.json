@@ -2213,13 +2213,29 @@
   "entry": false
  },
  {
+  "id": "E3F72CE2-CE23-47DC-B38F-93BAC21782D3",
+  "nz": "TENNIS EUROPE PLATJA D'ARO 365",
+  "venue": "Club Tennis D'Aro",
+  "city": "Platja d'Aro - Girona",
+  "country": "Spain",
+  "iso3": "ESP",
+  "od": "2026-12-05",
+  "do": "2026-12-12",
+  "pov": "Clay",
+  "tags": [
+   "Category 3",
+   "14&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "EDB1B2BE-D146-44EE-9B06-36EE5AF3F6C4",
   "nz": "15º Memorial Antonio Luzio Vaz",
   "venue": "Associaçao Academica Coimbra",
   "city": "Coimbra",
   "country": "Portugal",
   "iso3": "POR",
-  "od": "2026-12-07",
+  "od": "2026-12-05",
   "do": "2026-12-13",
   "pov": "Acryllic",
   "tags": [
@@ -2235,28 +2251,12 @@
   "city": "Targu Mures",
   "country": "Romania",
   "iso3": "ROM",
-  "od": "2026-12-07",
+  "od": "2026-12-05",
   "do": "2026-12-13",
-  "pov": "Clay",
+  "pov": "Acryllic, Clay",
   "tags": [
    "Category 3",
    "16&U"
-  ],
-  "entry": false
- },
- {
-  "id": "E3F72CE2-CE23-47DC-B38F-93BAC21782D3",
-  "nz": "TENNIS EUROPE PLATJA D'ARO 365",
-  "venue": "Club Tennis D'Aro",
-  "city": "Platja d'Aro - Girona",
-  "country": "Spain",
-  "iso3": "ESP",
-  "od": "2026-12-07",
-  "do": "2026-12-13",
-  "pov": "Clay",
-  "tags": [
-   "Category 3",
-   "14&U"
   ],
   "entry": false
  },
