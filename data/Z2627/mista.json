@@ -901,6 +901,19 @@
   "osm_vzdalenost_km": null,
   "geokod": "RÚIAN: Masarykova 699/9, Liberec I-Staré Město, 46001 Liberec"
  },
+ "klub:ta l n zlin mladcova z s": {
+  "klic": "klub:ta l n zlin mladcova z s",
+  "poradatel": "TA L&N Zlín-Mladcová,z.s.",
+  "adresa": "Slunečná 4548, Zlín",
+  "zdroj": "adresar",
+  "region": "Jihomoravský",
+  "lat": 49.231779,
+  "lon": 17.659164,
+  "presnost": "adresa",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": null,
+  "geokod": "RÚIAN: Slunečná 4548, 76005 Zlín"
+ },
  "klub:ta l n zlin mladcova z s|slunecna 4548 zlin": {
   "klic": "klub:ta l n zlin mladcova z s|slunecna 4548 zlin",
   "poradatel": "TA L&N Zlín-Mladcová,z.s.",
