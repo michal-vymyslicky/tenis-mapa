@@ -3847,5 +3847,42 @@
   "poznamka": "areál podle OpenStreetMap: Tennis Club Stănică",
   "v2": 1,
   "osm3": 1
+ },
+ "FRA|racing tennis club roubaix|roubaix": {
+  "poradatel": "Racing Tennis Club Roubaix",
+  "adresa": "Roubaix, France",
+  "zdroj": "te",
+  "region": "France",
+  "lat": 50.691589,
+  "lon": 3.174173,
+  "presnost": "obec",
+  "nazev_mista": "Racing Tennis Club Roubaix",
+  "zeme": "fr",
+  "v2": 1,
+  "osm3": 1
+ },
+ "ROM|tenis con|slobozia": {
+  "poradatel": "Tenis Con",
+  "adresa": "Slobozia, Romania",
+  "zdroj": "te",
+  "region": "Romania",
+  "lat": 44.557499,
+  "lon": 27.357565,
+  "presnost": "areal",
+  "nazev_mista": "Tenis Con",
+  "zeme": "",
+  "v2": 1
+ },
+ "NED|tc amstelpark|amsterdam": {
+  "poradatel": "TC Amstelpark",
+  "adresa": "Amsterdam, Netherlands",
+  "zdroj": "te",
+  "region": "Netherlands",
+  "lat": 52.332075,
+  "lon": 4.892462,
+  "presnost": "areal",
+  "nazev_mista": "TC Amstelpark",
+  "zeme": "nl",
+  "v2": 1
  }
 }

@@ -2261,22 +2261,6 @@
   "entry": false
  },
  {
-  "id": "8613AAAF-4984-453F-AA7C-F96AA7A88A54",
-  "nz": "LESZNO CUP 2026",
-  "venue": "Hala Tenisowa Akwawit",
-  "city": "Leszno",
-  "country": "Poland",
-  "iso3": "POL",
-  "od": "2026-12-06",
-  "do": "2026-12-13",
-  "pov": "Acryllic",
-  "tags": [
-   "Category 2",
-   "12&U"
-  ],
-  "entry": false
- },
- {
   "id": "C335112C-D17E-4B09-B35B-E8632826413B",
   "nz": "Malling TE14 Oslo",
   "venue": "Clarksons Tennis Arena",
@@ -2645,6 +2629,22 @@
   "entry": false
  },
  {
+  "id": "8D509A32-BD77-4BBC-95B5-40B2C5012251",
+  "nz": "TE - 12 Ireland 1",
+  "venue": "Limerick Lawn Tennis Club",
+  "city": "Limerick",
+  "country": "Ireland",
+  "iso3": "IRL",
+  "od": "2027-02-08",
+  "do": "2027-02-13",
+  "pov": "Carpet",
+  "tags": [
+   "Category 2",
+   "12&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "CE77AE3A-A2BF-41A5-8449-04408A254FE7",
   "nz": "Siauliai Open by Toyota U16",
   "venue": "Siauliai Tennis Academy",
@@ -2657,22 +2657,6 @@
   "tags": [
    "Category 2",
    "16&U"
-  ],
-  "entry": false
- },
- {
-  "id": "8D509A32-BD77-4BBC-95B5-40B2C5012251",
-  "nz": "TE - 12 Ireland 1",
-  "venue": "Limerick Lawn Tennis Club",
-  "city": "Limerick",
-  "country": "Ireland",
-  "iso3": "IRL",
-  "od": "2027-02-08",
-  "do": "2027-02-14",
-  "pov": "Carpet",
-  "tags": [
-   "Category 2",
-   "12&U"
   ],
   "entry": false
  },
@@ -2701,6 +2685,22 @@
   "iso3": "GBR",
   "od": "2027-02-09",
   "do": "2027-02-14",
+  "pov": "Acryllic",
+  "tags": [
+   "Category 3",
+   "14&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "7B7D467D-C340-43DD-A241-05268B8548C6",
+  "nz": "TE - 14 Ireland 1",
+  "venue": "National Tennis Centre",
+  "city": "Dublin 9",
+  "country": "Ireland",
+  "iso3": "IRL",
+  "od": "2027-02-15",
+  "do": "2027-02-19",
   "pov": "Acryllic",
   "tags": [
    "Category 3",
@@ -2800,22 +2800,6 @@
   "pov": "Acryllic",
   "tags": [
    "Category 2",
-   "14&U"
-  ],
-  "entry": false
- },
- {
-  "id": "7B7D467D-C340-43DD-A241-05268B8548C6",
-  "nz": "TE - 14 Ireland 1",
-  "venue": "National Tennis Centre",
-  "city": "Dublin 9",
-  "country": "Ireland",
-  "iso3": "IRL",
-  "od": "2027-02-15",
-  "do": "2027-02-21",
-  "pov": "Acryllic",
-  "tags": [
-   "Category 3",
    "14&U"
   ],
   "entry": false
@@ -3142,10 +3126,26 @@
   "entry": false
  },
  {
+  "id": "ED4171FC-4685-4226-8E59-BE434EBB5EE1",
+  "nz": "TE - 14 Ireland 2",
+  "venue": "St Anne's Waterford Tennis Club",
+  "city": "Waterford",
+  "country": "Ireland",
+  "iso3": "IRL",
+  "od": "2027-03-08",
+  "do": "2027-03-13",
+  "pov": "Carpet",
+  "tags": [
+   "Category 3",
+   "14&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "37AEC340-9CA3-42FC-AEB8-9CCFF81480F3",
-  "nz": "Brick Cup U12 Roubaix",
-  "venue": "Racing Tennis Club de Roubaix",
-  "city": "ROUBAIX",
+  "nz": "Lexus Brick Cup U12",
+  "venue": "Racing Tennis Club Roubaix",
+  "city": "Roubaix",
   "country": "France",
   "iso3": "FRA",
   "od": "2027-03-08",
@@ -3170,22 +3170,6 @@
   "tags": [
    "Category 2",
    "16&U"
-  ],
-  "entry": false
- },
- {
-  "id": "ED4171FC-4685-4226-8E59-BE434EBB5EE1",
-  "nz": "TE - 14 Ireland 2",
-  "venue": "St Anne's Waterford Tennis Club",
-  "city": "Waterford",
-  "country": "Ireland",
-  "iso3": "IRL",
-  "od": "2027-03-08",
-  "do": "2027-03-14",
-  "pov": "Carpet",
-  "tags": [
-   "Category 3",
-   "14&U"
   ],
   "entry": false
  },
@@ -3222,17 +3206,17 @@
   "entry": false
  },
  {
-  "id": "1E1E2A89-59F3-4F68-B32D-0CE08B6F5978",
-  "nz": "42. Memorijal Slavoj Greblo",
-  "venue": "Tennis Center Petalon",
-  "city": "Vrsar",
-  "country": "Croatia",
-  "iso3": "CRO",
-  "od": "2027-03-15",
-  "do": "2027-03-21",
-  "pov": "Clay",
+  "id": "8613AAAF-4984-453F-AA7C-F96AA7A88A54",
+  "nz": "LESZNO CUP 2026",
+  "venue": "Hala Tenisowa Akwawit",
+  "city": "Leszno",
+  "country": "Poland",
+  "iso3": "POL",
+  "od": "2026-12-06",
+  "do": "2026-12-13",
+  "pov": "Acryllic",
   "tags": [
-   "Category 1",
+   "Category 2",
    "12&U"
   ],
   "entry": false
@@ -3245,11 +3229,27 @@
   "country": "Ireland",
   "iso3": "IRL",
   "od": "2027-03-15",
-  "do": "2027-03-21",
+  "do": "2027-03-19",
   "pov": "Artificial Clay",
   "tags": [
    "Category 3",
    "14&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "1E1E2A89-59F3-4F68-B32D-0CE08B6F5978",
+  "nz": "42. Memorijal Slavoj Greblo",
+  "venue": "Tennis Center Petalon",
+  "city": "Vrsar",
+  "country": "Croatia",
+  "iso3": "CRO",
+  "od": "2027-03-15",
+  "do": "2027-03-21",
+  "pov": "Clay",
+  "tags": [
+   "Category 1",
+   "12&U"
   ],
   "entry": false
  },
@@ -3885,6 +3885,22 @@
   "city": "Ulcinj",
   "country": "Montenegro",
   "iso3": "MGO",
+  "od": "2027-04-19",
+  "do": "2027-04-25",
+  "pov": "Clay",
+  "tags": [
+   "Category 2",
+   "12&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "A2A72C95-55AD-4C44-ADCC-D49A6AB80B98",
+  "nz": "Foundation Cristiana Malama Trophy by Tenis Con",
+  "venue": "Tenis Con",
+  "city": "Slobozia",
+  "country": "Romania",
+  "iso3": "ROM",
   "od": "2027-04-19",
   "do": "2027-04-25",
   "pov": "Clay",
@@ -5584,6 +5600,22 @@
   "entry": false
  },
  {
+  "id": "234F4768-58CD-4919-8C36-2D00CAFB088D",
+  "nz": "Amstelpark Tennis Academy Trophy 2027",
+  "venue": "TC Amstelpark",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "iso3": "NED",
+  "od": "2027-06-28",
+  "do": "2027-07-04",
+  "pov": "Clay",
+  "tags": [
+   "Category 2",
+   "12&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "138C6B56-0478-4A81-B7CA-A62A49A19DD4",
   "nz": "Apple Bowl",
   "venue": "REAL CLUB DE TENIS AVILES",
@@ -5872,6 +5904,22 @@
   "entry": false
  },
  {
+  "id": "C0CF53CA-2F84-4261-A9C4-718C7EEAC090",
+  "nz": "Tennis Europe Icelandic Open U14",
+  "venue": "Viking Tennis Club",
+  "city": "Reykjavik",
+  "country": "Iceland",
+  "iso3": "ISL",
+  "od": "2027-07-12",
+  "do": "2027-07-18",
+  "pov": "Artificial Grass",
+  "tags": [
+   "Category 3",
+   "14&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "E550810D-3BC1-4B39-90AA-E53E460B51E0",
   "nz": "Torneo U12 - Forlì",
   "venue": "Tennis Villa Carpena",
@@ -5963,22 +6011,6 @@
   "pov": "Other",
   "tags": [
    "Category 2",
-   "14&U"
-  ],
-  "entry": false
- },
- {
-  "id": "C0CF53CA-2F84-4261-A9C4-718C7EEAC090",
-  "nz": "Tennis Europe Icelandic Open U14",
-  "venue": "Viking Tennis Club",
-  "city": "Reykjavik",
-  "country": "Iceland",
-  "iso3": "ISL",
-  "od": "2027-07-19",
-  "do": "2027-07-25",
-  "pov": "Artificial Grass",
-  "tags": [
-   "Category 3",
    "14&U"
   ],
   "entry": false

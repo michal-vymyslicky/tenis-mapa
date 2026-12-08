@@ -33557,5 +33557,41 @@
    "type": "sports_centre",
    "addresstype": "leisure"
   }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=fr&format=jsonv2&limit=1&q=Racing+Tennis+Club+Roubaix%2C+Roubaix": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=fr&format=jsonv2&limit=1&q=Racing+Tennis+Club+Roubaix": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=fr&format=jsonv2&limit=1&q=Roubaix": [
+  {
+   "name": "Roubaix",
+   "display_name": "Roubaix, Lille, Nord, Hauts-de-France, Metropolitní Francie, 59100, Francie",
+   "lat": "50.6915893",
+   "lon": "3.1741734",
+   "category": "boundary",
+   "type": "administrative",
+   "addresstype": "town"
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=fr&format=jsonv2&limit=1&q=tennis+Roubaix": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&format=jsonv2&limit=1&q=Tenis+Con%2C+Slobozia": [
+  {
+   "name": "Tenis Con",
+   "display_name": "Tenis Con, Aleea Parcului, Slobozia, Ialomița, 920034, Rumunsko",
+   "lat": "44.5574993",
+   "lon": "27.3575646",
+   "category": "leisure",
+   "type": "pitch",
+   "addresstype": "leisure"
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=nl&format=jsonv2&limit=1&q=TC+Amstelpark%2C+Amsterdam": [
+  {
+   "name": "Amstelpark",
+   "display_name": "Amstelpark, Buitenveldert, Zuid, Amsterodam, Amsterdam, Noord-Holland, Nizozemsko, 1083 HZ, Nizozemsko",
+   "lat": "52.3320754",
+   "lon": "4.8924618",
+   "category": "highway",
+   "type": "pedestrian",
+   "addresstype": "pedestrian"
+  }
  ]
 }
