@@ -2213,6 +2213,22 @@
   "entry": false
  },
  {
+  "id": "EDB1B2BE-D146-44EE-9B06-36EE5AF3F6C4",
+  "nz": "15º Memorial Antonio Luzio Vaz",
+  "venue": "Associaçao Academica Coimbra",
+  "city": "Coimbra",
+  "country": "Portugal",
+  "iso3": "POR",
+  "od": "2026-12-05",
+  "do": "2026-12-12",
+  "pov": "Acryllic",
+  "tags": [
+   "Category 1",
+   "12&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "E3F72CE2-CE23-47DC-B38F-93BAC21782D3",
   "nz": "TENNIS EUROPE PLATJA D'ARO 365",
   "venue": "Club Tennis D'Aro",
@@ -2229,22 +2245,6 @@
   "entry": false
  },
  {
-  "id": "EDB1B2BE-D146-44EE-9B06-36EE5AF3F6C4",
-  "nz": "15º Memorial Antonio Luzio Vaz",
-  "venue": "Associaçao Academica Coimbra",
-  "city": "Coimbra",
-  "country": "Portugal",
-  "iso3": "POR",
-  "od": "2026-12-05",
-  "do": "2026-12-13",
-  "pov": "Acryllic",
-  "tags": [
-   "Category 1",
-   "12&U"
-  ],
-  "entry": false
- },
- {
   "id": "E7605B93-DBC2-4136-B442-D4978A471F26",
   "nz": "Intaro Junior Trophy",
   "venue": "CS INTARO",
@@ -2257,6 +2257,22 @@
   "tags": [
    "Category 3",
    "16&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "8613AAAF-4984-453F-AA7C-F96AA7A88A54",
+  "nz": "LESZNO CUP 2026",
+  "venue": "Hala Tenisowa Akwawit",
+  "city": "Leszno",
+  "country": "Poland",
+  "iso3": "POL",
+  "od": "2026-12-06",
+  "do": "2026-12-13",
+  "pov": "Acryllic",
+  "tags": [
+   "Category 2",
+   "12&U"
   ],
   "entry": false
  },
@@ -2950,6 +2966,22 @@
   "entry": false
  },
  {
+  "id": "924925F9-B600-4F1E-B587-018C313668BD",
+  "nz": "CNT Trophy",
+  "venue": "Centrul National de Tenis",
+  "city": "Bucharest",
+  "country": "Romania",
+  "iso3": "ROM",
+  "od": "2027-02-22",
+  "do": "2027-02-28",
+  "pov": "Clay",
+  "tags": [
+   "Category 3",
+   "16&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "F8D64769-FED2-4DE9-8AF8-2EF175AD344E",
   "nz": "DCP Tennis Europe U16",
   "venue": "Les Raquettes Tennis Club",
@@ -3199,22 +3231,6 @@
   "od": "2027-03-08",
   "do": "2027-03-14",
   "pov": "Clay",
-  "tags": [
-   "Category 2",
-   "12&U"
-  ],
-  "entry": false
- },
- {
-  "id": "8613AAAF-4984-453F-AA7C-F96AA7A88A54",
-  "nz": "LESZNO CUP 2026",
-  "venue": "Hala Tenisowa Akwawit",
-  "city": "Leszno",
-  "country": "Poland",
-  "iso3": "POL",
-  "od": "2026-12-06",
-  "do": "2026-12-13",
-  "pov": "Acryllic",
   "tags": [
    "Category 2",
    "12&U"
@@ -3767,6 +3783,22 @@
   "entry": false
  },
  {
+  "id": "0386E94F-2897-4431-BBE5-60399492CDAA",
+  "nz": "12&U Tennis Europe Tournament Devoted to the Memory of Heydar Aliyev",
+  "venue": "Baku Tennis Academy",
+  "city": "Baku",
+  "country": "Azerbaijan",
+  "iso3": "AZE",
+  "od": "2027-04-12",
+  "do": "2027-04-18",
+  "pov": "Acryllic",
+  "tags": [
+   "Category 2",
+   "12&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "ADD4B247-85DC-4267-B711-79F1EBDF6E00",
   "nz": "25th Tournament U16 Joan Mir \"In Memoriam\"",
   "venue": "CLUB TENNIS TORELLÓ",
@@ -3875,6 +3907,22 @@
   "tags": [
    "Category 2",
    "14&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "C6204641-AF31-4580-A423-28A9E68B5959",
+  "nz": "12&U Tennis Europe Tournament Devoted to the Memory of Heydar Aliyev",
+  "venue": "Baku Tennis Academy",
+  "city": "Baku",
+  "country": "Azerbaijan",
+  "iso3": "AZE",
+  "od": "2027-04-19",
+  "do": "2027-04-25",
+  "pov": "Acryllic",
+  "tags": [
+   "Category 2",
+   "12&U"
   ],
   "entry": false
  },
@@ -4200,6 +4248,23 @@
   "entry": false
  },
  {
+  "id": "7D1A30C2-E5C4-4C8E-BBF4-73F9EF64527C",
+  "nz": "ZEEKR CUP BAKU U14 + U16",
+  "venue": "Baku Tennis Academy",
+  "city": "Baku",
+  "country": "Azerbaijan",
+  "iso3": "AZE",
+  "od": "2027-04-26",
+  "do": "2027-05-02",
+  "pov": "Acryllic",
+  "tags": [
+   "Category 3",
+   "14&U",
+   "16&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "C36A45D5-5F00-4E3E-86D7-32207035CB2D",
   "nz": "ZENICA OPEN 16&U 2027",
   "venue": "TENISKI KLUB CELIK",
@@ -4356,6 +4421,23 @@
   "tags": [
    "Category 2",
    "14&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "E70EC935-8420-4727-A11D-D68665B180E1",
+  "nz": "ZEEKR CUP BAKU U14 + U16",
+  "venue": "Baku Tennis Academy",
+  "city": "Baku",
+  "country": "Azerbaijan",
+  "iso3": "AZE",
+  "od": "2027-05-03",
+  "do": "2027-05-09",
+  "pov": "Acryllic",
+  "tags": [
+   "Category 3",
+   "14&U",
+   "16&U"
   ],
   "entry": false
  },
