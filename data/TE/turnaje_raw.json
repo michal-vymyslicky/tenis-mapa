@@ -2517,6 +2517,22 @@
   "entry": false
  },
  {
+  "id": "2C52F2FC-19FA-472C-8695-14F1337C1E9B",
+  "nz": "Biel-Bienne Future Aces U12",
+  "venue": "Swiss Tennis",
+  "city": "Biel",
+  "country": "Switzerland",
+  "iso3": "SUI",
+  "od": "2027-01-18",
+  "do": "2027-01-23",
+  "pov": "Acryllic",
+  "tags": [
+   "Category 2",
+   "12&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "F19F8B85-1936-4968-88A5-263610E87C2B",
   "nz": "Aizkraukle 01",
   "venue": "Vilar TK",
@@ -2529,22 +2545,6 @@
   "tags": [
    "Category 3",
    "14&U"
-  ],
-  "entry": false
- },
- {
-  "id": "2C52F2FC-19FA-472C-8695-14F1337C1E9B",
-  "nz": "Biel-Bienne Future Aces U12",
-  "venue": "Swiss Tennis",
-  "city": "Biel",
-  "country": "Switzerland",
-  "iso3": "SUI",
-  "od": "2027-01-18",
-  "do": "2027-01-24",
-  "pov": "Acryllic",
-  "tags": [
-   "Category 2",
-   "12&U"
   ],
   "entry": false
  },
@@ -3126,6 +3126,22 @@
   "entry": false
  },
  {
+  "id": "CA110650-D35B-4442-B745-2AC63F84285E",
+  "nz": "Izmit Cup",
+  "venue": "Izmit Tennis Club",
+  "city": "Kocaeli",
+  "country": "Turkiye",
+  "iso3": "TUR",
+  "od": "2027-03-01",
+  "do": "2027-03-07",
+  "pov": "Acryllic",
+  "tags": [
+   "Category 2",
+   "12&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "C9AB8A73-AFB9-44C0-B7E2-A8FC0908E639",
   "nz": "Kungens Kanna & Drottningens Pris",
   "venue": "The Royal Tennis Hall",
@@ -3186,22 +3202,6 @@
   "tags": [
    "Category 2",
    "12&U"
-  ],
-  "entry": false
- },
- {
-  "id": "98574848-5C05-48CF-98DD-47522134AFBC",
-  "nz": "MATRIX OPTIMUM ISTANBUL",
-  "venue": "ISTANBUL OPTIMUM TENNIS ACADEMY",
-  "city": "İstanbul",
-  "country": "Turkiye",
-  "iso3": "TUR",
-  "od": "2027-03-08",
-  "do": "2027-03-14",
-  "pov": "Acryllic",
-  "tags": [
-   "Category 2",
-   "16&U"
   ],
   "entry": false
  },
@@ -3677,6 +3677,22 @@
   "city": "Bistrita",
   "country": "Romania",
   "iso3": "ROM",
+  "od": "2027-04-05",
+  "do": "2027-04-11",
+  "pov": "Clay",
+  "tags": [
+   "Category 2",
+   "16&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "9CDA8ACC-5801-4CDB-96CC-0E6EBD3E61B8",
+  "nz": "Kvarner Open",
+  "venue": "Teniski klub Kvarner",
+  "city": "Rijeka",
+  "country": "Croatia",
+  "iso3": "CRO",
   "od": "2027-04-05",
   "do": "2027-04-11",
   "pov": "Clay",
@@ -4524,6 +4540,22 @@
   "entry": false
  },
  {
+  "id": "32F9A34E-EB04-421F-982B-7DE2238BCDEE",
+  "nz": "Laagri Open U16",
+  "venue": "Laagri Tennisekeskus",
+  "city": "Laagri",
+  "country": "Estonia",
+  "iso3": "EST",
+  "od": "2027-05-10",
+  "do": "2027-05-16",
+  "pov": "Artificial Clay",
+  "tags": [
+   "Category 3",
+   "16&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "313E102A-347C-43DD-98AA-2BBB2F231720",
   "nz": "MOSTAR OPEN 14&U 2027",
   "venue": "TENISKI KLUB MOSTAR",
@@ -4663,6 +4695,22 @@
   "pov": "Clay",
   "tags": [
    "Category 1",
+   "12&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "B8DC2BF9-3085-47A9-8AEB-6F8969F27BC7",
+  "nz": "Biotehnos Series Cup U12",
+  "venue": "National Tennis Center",
+  "city": "Chisinau",
+  "country": "Moldova",
+  "iso3": "MDA",
+  "od": "2027-05-17",
+  "do": "2027-05-23",
+  "pov": "Clay",
+  "tags": [
+   "Category 2",
    "12&U"
   ],
   "entry": false
@@ -5295,6 +5343,22 @@
   "entry": false
  },
  {
+  "id": "622F6D0D-FF11-463D-A642-0955538E005E",
+  "nz": "Siauliai Tennis Academy Cup U16",
+  "venue": "Siauliai Tennis Academy",
+  "city": "Šiauliai",
+  "country": "Lithuania",
+  "iso3": "LTU",
+  "od": "2027-06-07",
+  "do": "2027-06-13",
+  "pov": "Clay",
+  "tags": [
+   "Category 3",
+   "16&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "B6F274CA-9AB8-4000-A7CA-F23BE3E8E236",
   "nz": "Tecnifibre Open",
   "venue": "Pasarét Tenisz Klub",
@@ -5407,6 +5471,22 @@
   "entry": false
  },
  {
+  "id": "F65C93CA-72EC-4E3B-B6A2-7B57D4C51E1B",
+  "nz": "MONTENEGRO CUP 2027",
+  "venue": "Tennis club Nikšić",
+  "city": "Nikšić",
+  "country": "Montenegro",
+  "iso3": "MGO",
+  "od": "2027-06-14",
+  "do": "2027-06-20",
+  "pov": "Clay",
+  "tags": [
+   "Category 3",
+   "14&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "5C57DABD-E283-4E2C-9F87-A5F6A07DBE47",
   "nz": "O pohar mesta Rakovnik U12 II.",
   "venue": "SK Talent 13",
@@ -5419,24 +5499,6 @@
   "tags": [
    "Category 1",
    "12&U"
-  ],
-  "entry": false
- },
- {
-  "id": "3ABA7405-EE25-424A-AEBD-D51AB77618B3",
-  "nz": "Riga Open - 30th Anniversary",
-  "venue": "Mezaparka tenisa korti",
-  "city": "Riga",
-  "country": "Latvia",
-  "iso3": "LAT",
-  "od": "2027-06-14",
-  "do": "2027-06-20",
-  "pov": "Clay",
-  "tags": [
-   "Category 2",
-   "12&U",
-   "14&U",
-   "16&U"
   ],
   "entry": false
  },
@@ -5570,6 +5632,22 @@
   "entry": false
  },
  {
+  "id": "35D31F3B-3AFE-47A0-A706-F4B1A6B0272F",
+  "nz": "NIŠ OPEN 2027",
+  "venue": "TENISKA AKADEMIJA ZIVKOVIC",
+  "city": "NIŠ",
+  "country": "Serbia",
+  "iso3": "SRB",
+  "od": "2027-06-21",
+  "do": "2027-06-27",
+  "pov": "Clay",
+  "tags": [
+   "Category 2",
+   "16&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "C4E972C6-A5E4-43A2-BF0F-7C05B85B9CF9",
   "nz": "TE - 14 Ireland 4",
   "venue": "National Tennis Centre",
@@ -5634,6 +5712,22 @@
   "entry": false
  },
  {
+  "id": "2CA3463D-867E-4A98-BC69-2E045567A6B4",
+  "nz": "Tumba Kumanovo Open 2027 U 16",
+  "venue": "Tennis Club Tumba-Kumanovo",
+  "city": "Kumanovo",
+  "country": "North Macedonia",
+  "iso3": "MKD",
+  "od": "2027-06-21",
+  "do": "2027-06-27",
+  "pov": "Acryllic",
+  "tags": [
+   "Category 3",
+   "16&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "BA0F71AB-FDE6-4DB7-82B8-7E9F90A4DE21",
   "nz": "Werfring Open",
   "venue": "TC Sport-Hotel Kurz",
@@ -5645,6 +5739,22 @@
   "pov": "Clay",
   "tags": [
    "Category 2",
+   "14&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "0EE41E47-EDB6-4939-8D25-9476A936196A",
+  "nz": "TEJT 3 U14\" Zvolen Green Grass U14 2027\"",
+  "venue": "Hotel Tenis",
+  "city": "Zvolen",
+  "country": "Slovakia",
+  "iso3": "SVK",
+  "od": "2027-06-22",
+  "do": "2027-06-27",
+  "pov": "Artificial Grass",
+  "tags": [
+   "Category 3",
    "14&U"
   ],
   "entry": false
@@ -5933,6 +6043,23 @@
   "pov": "Clay",
   "tags": [
    "Category 3",
+   "16&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "E680A951-048D-461C-8624-51A35EBFD742",
+  "nz": "Peter Hagedorn International",
+  "venue": "Tennisclub Waiblingen",
+  "city": "Waiblingen",
+  "country": "Germany",
+  "iso3": "GER",
+  "od": "2027-07-12",
+  "do": "2027-07-18",
+  "pov": "Clay",
+  "tags": [
+   "Category 2",
+   "14&U",
    "16&U"
   ],
   "entry": false

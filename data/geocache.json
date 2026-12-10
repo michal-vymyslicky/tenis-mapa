@@ -33593,5 +33593,119 @@
    "type": "pedestrian",
    "addresstype": "pedestrian"
   }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=tr&format=jsonv2&limit=1&q=Izmit+Tennis+Club%2C+Kocaeli": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=tr&format=jsonv2&limit=1&q=Izmit+Tennis+Club": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=tr&format=jsonv2&limit=1&q=Kocaeli": [
+  {
+   "name": "Kocaeli",
+   "display_name": "Kocaeli, Marmarský region, Turecko",
+   "lat": "40.8216536",
+   "lon": "29.9507184",
+   "category": "boundary",
+   "type": "administrative",
+   "addresstype": "province"
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=tr&format=jsonv2&limit=1&q=tennis+Kocaeli": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=hr&format=jsonv2&limit=1&q=Teniski+klub+Kvarner%2C+Rijeka": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=hr&format=jsonv2&limit=1&q=Teniski+klub+Kvarner": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=hr&format=jsonv2&limit=1&q=Rijeka": [
+  {
+   "name": "Grad Rijeka",
+   "display_name": "Grad Rijeka, Primorsko-goranska županija, Chorvatsko",
+   "lat": "45.3267976",
+   "lon": "14.4422080",
+   "category": "boundary",
+   "type": "administrative",
+   "addresstype": "city"
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=hr&format=jsonv2&limit=1&q=tennis+Rijeka": [
+  {
+   "name": "Tenis klub Kvarner",
+   "display_name": "Tenis klub Kvarner, Ulica Marina Jakominića, Marčeljeva draga, Turan, Mjesni odbor Kantrida, Rijeka, Grad Rijeka, Primorsko-goranska županija, 51106, Chorvatsko",
+   "lat": "45.3451311",
+   "lon": "14.3721287",
+   "category": "leisure",
+   "type": "sports_centre",
+   "addresstype": "leisure"
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=ee&format=jsonv2&limit=1&q=Laagri+Tennisekeskus%2C+Laagri": [
+  {
+   "name": "Laagri Tennisekeskus",
+   "display_name": "Laagri Tennisekeskus, 4, Tervise, Laagri alevik, Saue vald, Harju maakond, 76401, Estonsko",
+   "lat": "59.3496818",
+   "lon": "24.6213627",
+   "category": "building",
+   "type": "yes",
+   "addresstype": "building"
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&format=jsonv2&limit=1&q=Tennis+club+Nik%C5%A1i%C4%87%2C+Nik%C5%A1i%C4%87": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&format=jsonv2&limit=1&q=Tennis+club+Nik%C5%A1i%C4%87": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&format=jsonv2&limit=1&q=Nik%C5%A1i%C4%87": [
+  {
+   "name": "Nikšić",
+   "display_name": "Nikšić, Občina Nikšić, Černá Hora",
+   "lat": "42.7739388",
+   "lon": "18.9488097",
+   "category": "boundary",
+   "type": "administrative",
+   "addresstype": "city"
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&format=jsonv2&limit=1&q=tennis+Nik%C5%A1i%C4%87": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=rs&format=jsonv2&limit=1&q=TENISKA+AKADEMIJA+ZIVKOVIC%2C+NI%C5%A0": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=rs&format=jsonv2&limit=1&q=TENISKA+AKADEMIJA+ZIVKOVIC": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=rs&format=jsonv2&limit=1&q=NI%C5%A0": [
+  {
+   "name": "Niš",
+   "display_name": "Niš, Град Ниш, Нишавски управни округ, Централна Србија, Srbsko",
+   "lat": "43.3211301",
+   "lon": "21.8959232",
+   "category": "place",
+   "type": "city",
+   "addresstype": "city"
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=rs&format=jsonv2&limit=1&q=tennis+NI%C5%A0": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=mk&format=jsonv2&limit=1&q=Tennis+Club+Tumba-Kumanovo%2C+Kumanovo": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=mk&format=jsonv2&limit=1&q=Tennis+Club+Tumba-Kumanovo": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=sk&format=jsonv2&limit=1&q=Hotel+Tenis%2C+Zvolen": [
+  {
+   "name": "Hotel Tenis",
+   "display_name": "Hotel Tenis, Lučenecká cesta, Lipovec, Zvolen, okres Zvolen, Banskobystrický kraj, 960 01, Slovensko",
+   "lat": "48.5668006",
+   "lon": "19.1351259",
+   "category": "tourism",
+   "type": "hotel",
+   "addresstype": "tourism"
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=de&format=jsonv2&limit=1&q=Tennisclub+Waiblingen%2C+Waiblingen": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=de&format=jsonv2&limit=1&q=Tennisclub+Waiblingen": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=de&format=jsonv2&limit=1&q=Waiblingen": [
+  {
+   "name": "Waiblingen",
+   "display_name": "Waiblingen, Rems-Murr-Kreis, Bádensko-Württembersko, Německo",
+   "lat": "48.8325659",
+   "lon": "9.3163822",
+   "category": "boundary",
+   "type": "administrative",
+   "addresstype": "town"
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=de&format=jsonv2&limit=1&q=tennis+Waiblingen": [
+  {
+   "name": "Tennis-Club Waiblingen e.V.",
+   "display_name": "Tennis-Club Waiblingen e.V., Alter Neustädter Weg, Bad, Kleinhegnach, Waiblingen, Rems-Murr-Kreis, Bádensko-Württembersko, 71336, Německo",
+   "lat": "48.8415190",
+   "lon": "9.3157413",
+   "category": "leisure",
+   "type": "sports_centre",
+   "addresstype": "leisure"
+  }
  ]
 }

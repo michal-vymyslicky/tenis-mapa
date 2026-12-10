@@ -810,11 +810,11 @@
    "vklad": "900 Kč",
    "poradatel": "TSM Sokol Vysočany z.s.",
    "kod_m": "106157",
-   "obs_m": "*/*",
+   "obs_m": "4/4",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "5.-7. 12. 2026 C 900 Kč TSM Sokol Vysočany z.s. */* -/-"
+   "radek": "5.-7. 12. 2026 C 900 Kč TSM Sokol Vysočany z.s. 4/4 -/-"
   },
   {
    "datum": "5.-7. 12. 2026",
@@ -834,11 +834,11 @@
    "vklad": "",
    "poradatel": "ČTS",
    "kod_m": "106700",
-   "obs_m": "*/*",
+   "obs_m": "15/15",
    "kod_z": "206700",
-   "obs_z": "*/*",
+   "obs_z": "15/15",
    "mix": false,
-   "radek": "5.-10. 12. 2026 ČTS */* */*"
+   "radek": "5.-10. 12. 2026 ČTS 15/15 15/15"
   },
   {
    "datum": "5.-7. 12. 2026",
@@ -2746,9 +2746,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "406020",
-   "obs_z": "*/*",
+   "obs_z": "8/8",
    "mix": false,
-   "radek": "5.-8. 12. 2026 B 900 Kč TC VITALITY Březnice -/- */*"
+   "radek": "5.-8. 12. 2026 B 900 Kč TC VITALITY Březnice -/- 8/8"
   },
   {
    "datum": "5.-7. 12. 2026",
@@ -2758,9 +2758,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "406017",
-   "obs_z": "*/-",
+   "obs_z": "4/-",
    "mix": false,
-   "radek": "5.-7. 12. 2026 C 800 Kč TK Česká Třebová, z.s. -/- */-"
+   "radek": "5.-7. 12. 2026 C 800 Kč TK Česká Třebová, z.s. -/- 4/-"
   },
   {
    "datum": "5.-6. 12. 2026",
@@ -2902,9 +2902,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "406021",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "11.-15. 12. 2026 A 1000 Kč SK TALENT 13 - spolek -/- -/-"
+   "radek": "11.-15. 12. 2026 A 1000 Kč SK TALENT 13 - spolek -/- */-"
   },
   {
    "datum": "11.-15. 12. 2026",
@@ -2912,11 +2912,11 @@
    "vklad": "1000 Kč",
    "poradatel": "SK HIT Hradec Králové z.s.",
    "kod_m": "306022",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "11.-15. 12. 2026 A 1000 Kč SK HIT Hradec Králové z.s. -/- -/-"
+   "radek": "11.-15. 12. 2026 A 1000 Kč SK HIT Hradec Králové z.s. */- -/-"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -6106,11 +6106,11 @@
    "vklad": "800 Kč",
    "poradatel": "Tenis Nový Jičín,z.s.",
    "kod_m": "506014",
-   "obs_m": "*/*",
+   "obs_m": "7/7",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "5.-7. 12. 2026 C 800 Kč Tenis Nový Jičín,z.s. */* -/-"
+   "radek": "5.-7. 12. 2026 C 800 Kč Tenis Nový Jičín,z.s. 7/7 -/-"
   },
   {
    "datum": "5.-6. 12. 2026",
@@ -6335,22 +6335,22 @@
    "poradatel": "Tenisový klub Eden HK",
    "kod_m": "506025",
    "obs_m": "-/-",
-   "kod_z": "606025",
-   "obs_z": "-/-",
+   "kod_z": "",
+   "obs_z": "ZRUŠENO",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč Tenisový klub Eden HK -/- -/-"
+   "radek": "12.-14. 12. 2026 C 800 Kč Tenisový klub Eden HK -/- ZRUŠENO"
   },
   {
    "datum": "12.-13. 12. 2026",
    "trida": "C",
    "vklad": "800 Kč",
    "poradatel": "TK Chomutov",
-   "kod_m": "506028",
-   "obs_m": "-/-",
+   "kod_m": "",
+   "obs_m": "ZRUŠENO",
    "kod_z": "606028",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "12.-13. 12. 2026 C 800 Kč TK Chomutov -/- -/-"
+   "radek": "12.-13. 12. 2026 C 800 Kč TK Chomutov ZRUŠENO -/-"
   },
   {
    "datum": "12.-15. 12. 2026",
@@ -6407,10 +6407,10 @@
    "poradatel": "Sportcentrum Hrušková z.s.",
    "kod_m": "506030",
    "obs_m": "-/-",
-   "kod_z": "606031",
-   "obs_z": "-/-",
+   "kod_z": "",
+   "obs_z": "ZRUŠENO",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč Sportcentrum Hrušková z.s. -/- -/-"
+   "radek": "12.-14. 12. 2026 C 800 Kč Sportcentrum Hrušková z.s. -/- ZRUŠENO"
   },
   {
    "datum": "13.-14. 12. 2026",
@@ -13981,24 +13981,24 @@
    "trida": "",
    "vklad": "500 Kč",
    "poradatel": "TK Evženie Klášterec n/O",
-   "kod_m": "906538",
-   "obs_m": "-/-",
+   "kod_m": "",
+   "obs_m": "ZRUŠENO",
    "kod_z": "",
    "obs_z": "",
    "mix": true,
-   "radek": "12. 12. 2026 500 Kč TK Evženie Klášterec n/O -/-"
+   "radek": "12. 12. 2026 500 Kč TK Evženie Klášterec n/O ZRUŠENO"
   },
   {
    "datum": "12. 12. 2026",
    "trida": "",
    "vklad": "1500 Kč",
    "poradatel": "severomoravský",
-   "kod_m": "906540",
-   "obs_m": "-/-",
+   "kod_m": "",
+   "obs_m": "ZRUŠENO",
    "kod_z": "",
    "obs_z": "",
    "mix": true,
-   "radek": "12. 12. 2026 1500 Kč severomoravský -/-"
+   "radek": "12. 12. 2026 1500 Kč severomoravský ZRUŠENO"
   },
   {
    "datum": "12. 12. 2026",
@@ -14017,12 +14017,12 @@
    "trida": "",
    "vklad": "500 Kč",
    "poradatel": "TK Roudnice n.L.",
-   "kod_m": "906539",
-   "obs_m": "-/-",
+   "kod_m": "",
+   "obs_m": "ZRUŠENO",
    "kod_z": "",
    "obs_z": "",
    "mix": true,
-   "radek": "12. 12. 2026 500 Kč TK Roudnice n.L. -/-"
+   "radek": "12. 12. 2026 500 Kč TK Roudnice n.L. ZRUŠENO"
   },
   {
    "datum": "13. 12. 2026",
@@ -14041,12 +14041,12 @@
    "trida": "",
    "vklad": "500 Kč",
    "poradatel": "RADOST Králův Dvůr",
-   "kod_m": "906766",
-   "obs_m": "-/-",
+   "kod_m": "",
+   "obs_m": "ZRUŠENO",
    "kod_z": "",
    "obs_z": "",
    "mix": true,
-   "radek": "13. 12. 2026 500 Kč RADOST Králův Dvůr -/-"
+   "radek": "13. 12. 2026 500 Kč RADOST Králův Dvůr ZRUŠENO"
   },
   {
    "datum": "13. 12. 2026",
@@ -14065,12 +14065,12 @@
    "trida": "",
    "vklad": "",
    "poradatel": "TK Sport Kolovraty",
-   "kod_m": "906545",
-   "obs_m": "-/-",
+   "kod_m": "",
+   "obs_m": "ZRUŠENO",
    "kod_z": "",
    "obs_z": "",
    "mix": true,
-   "radek": "13.-14. 12. 2026 TK Sport Kolovraty -/-"
+   "radek": "13.-14. 12. 2026 TK Sport Kolovraty ZRUŠENO"
   },
   {
    "datum": "13. 12. 2026",

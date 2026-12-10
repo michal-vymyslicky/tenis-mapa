@@ -1,5 +1,5 @@
 {
- "cas": "2026-12-09T13:23+01:00",
+ "cas": "2026-12-10T16:21+01:00",
  "sezony": [
   "Z2627",
   "L27"
@@ -7,12 +7,12 @@
  "chyby": [],
  "omezeni": {},
  "vysledky": {
-  "cas": "2026-12-09T13:25",
+  "cas": "2026-12-10T16:25",
   "souhrn": {
-   "oficialni": 15,
-   "neoficialni": 2
+   "oficialni": 52,
+   "neoficialni": 1
   },
-  "naplanovano": 17,
+  "naplanovano": 53,
   "zbyva": 0
  }
 }

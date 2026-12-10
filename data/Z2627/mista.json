@@ -389,6 +389,19 @@
   "osm_vzdalenost_km": 0.06,
   "geokod": "RÚIAN: 28. října 2236, Místek, 73801 Frýdek-Místek"
  },
+ "klub:radost kraluv dvur": {
+  "klic": "klub:radost kraluv dvur",
+  "poradatel": "RADOST Králův Dvůr",
+  "adresa": "Na Skalce 380, Králův Dvůr",
+  "zdroj": "adresar",
+  "region": "Středočeský",
+  "lat": 49.940666,
+  "lon": 14.013952,
+  "presnost": "adresa",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": null,
+  "geokod": "RÚIAN: Na Skalce 380, Počaply, 26701 Králův Dvůr"
+ },
  "klub:radost kraluv dvur|na skalce 380 kraluv dvur": {
   "klic": "klub:radost kraluv dvur|na skalce 380 kraluv dvur",
   "poradatel": "RADOST Králův Dvůr",
@@ -1812,7 +1825,7 @@
   "klic": "klub:tk evzenie klasterec n o|kyselka 105 klasterec n ohr",
   "poradatel": "TK Evženie Klášterec n/O",
   "adresa": "Kyselka 105, Klášterec n.Ohř.",
-  "zdroj": "detail",
+  "zdroj": "adresar",
   "region": "Severočeský",
   "lat": 50.379281,
   "lon": 13.169704,
@@ -2330,6 +2343,19 @@
   "nazev_mista": "TJ Sokol Žižkov II.",
   "osm_vzdalenost_km": 0.21,
   "geokod": "RÚIAN: Na Balkáně 450/25, Vysočany, 13000 Praha 3"
+ },
+ "klub:tk sport kolovraty": {
+  "klic": "klub:tk sport kolovraty",
+  "poradatel": "TK Sport Kolovraty",
+  "adresa": "Do Hlinek 754/7, Praha 22-Kolovraty",
+  "zdroj": "adresar",
+  "region": "Praha",
+  "lat": 50.009488,
+  "lon": 14.624182,
+  "presnost": "areal",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": 0.06,
+  "geokod": "RÚIAN: Do Hlinek 754/7, Kolovraty, 10300 Praha 10"
  },
  "klub:tk sport kolovraty|do hlinek 754 7 praha 22 kolovraty": {
   "klic": "klub:tk sport kolovraty|do hlinek 754 7 praha 22 kolovraty",
@@ -3294,29 +3320,27 @@
   "klic": "svaz:severocesky:706900",
   "poradatel": "severočeský",
   "adresa": "Fibichova 1377/8, Liberec",
-  "zdroj": "svaz_rozpis",
+  "zdroj": "detail",
   "region": "Severočeský",
   "lat": 50.77485,
   "lon": 15.074844,
-  "presnost": "odhad",
-  "nazev_mista": "LTK",
+  "presnost": "areal",
+  "nazev_mista": "",
   "osm_vzdalenost_km": 0.03,
-  "geokod": "RÚIAN: Fibichova 1377/8, Liberec I-Staré Město, 46001 Liberec",
-  "poznamka": "odhad podle kontaktní osoby turnaje: LTK Liberec"
+  "geokod": "RÚIAN: Fibichova 1377/8, Liberec I-Staré Město, 46001 Liberec"
  },
  "svaz:severocesky:806900": {
   "klic": "svaz:severocesky:806900",
   "poradatel": "severočeský",
   "adresa": "Sportovní 5027/10a, Jablonec nad Nisou",
-  "zdroj": "svaz_rozpis",
+  "zdroj": "detail",
   "region": "Severočeský",
   "lat": 50.741705,
   "lon": 15.176824,
-  "presnost": "odhad",
+  "presnost": "areal",
   "nazev_mista": "",
   "osm_vzdalenost_km": 0.04,
-  "geokod": "RÚIAN: Sportovní 5027/10a, Mšeno nad Nisou, 46604 Jablonec nad Nisou",
-  "poznamka": "odhad podle kontaktní osoby turnaje: TK Břízky Jablonec n.Nis."
+  "geokod": "RÚIAN: Sportovní 5027/10a, Mšeno nad Nisou, 46604 Jablonec nad Nisou"
  },
  "svaz:severocesky:906646": {
   "klic": "svaz:severocesky:906646",
@@ -3331,6 +3355,18 @@
   "osm_vzdalenost_km": 0.07,
   "geokod": "RÚIAN: Pod Koňským vrchem 1159/5, 43401 Most",
   "poznamka": "odhad podle kontaktní osoby turnaje: TK Most"
+ },
+ "svaz:severomoravsky:": {
+  "klic": "svaz:severomoravsky:",
+  "poradatel": "severomoravský",
+  "adresa": "",
+  "zdroj": "nezname",
+  "region": "Severomoravský",
+  "lat": null,
+  "lon": null,
+  "presnost": "nezname",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": null
  },
  "svaz:severomoravsky:106970": {
   "klic": "svaz:severomoravsky:106970",
@@ -3542,15 +3578,14 @@
  "svaz:severomoravsky:906540": {
   "klic": "svaz:severomoravsky:906540",
   "poradatel": "severomoravský",
-  "adresa": "Karlovecká 1B, Opava",
-  "zdroj": "detail",
+  "adresa": "",
+  "zdroj": "nezname",
   "region": "Severomoravský",
-  "lat": 49.956774,
-  "lon": 17.881854,
-  "presnost": "areal",
+  "lat": null,
+  "lon": null,
+  "presnost": "nezname",
   "nazev_mista": "",
-  "osm_vzdalenost_km": 0.07,
-  "geokod": "RÚIAN: Karlovecká 2918/1b, Předměstí, 74707 Opava"
+  "osm_vzdalenost_km": null
  },
  "svaz:severomoravsky:906587": {
   "klic": "svaz:severomoravsky:906587",
