@@ -3904,13 +3904,14 @@
   "adresa": "Rijeka, Croatia",
   "zdroj": "te",
   "region": "Croatia",
-  "lat": 45.345131,
-  "lon": 14.372129,
-  "presnost": "areal_obec",
+  "lat": 45.34528,
+  "lon": 14.372027,
+  "presnost": "areal",
   "nazev_mista": "Teniski klub Kvarner",
   "zeme": "hr",
-  "poznamka": "tenisový areál v obci podle OSM: Tenis klub Kvarner",
-  "v2": 1
+  "poznamka": "areál podle OpenStreetMap: Tenis klub Kvarner",
+  "v2": 1,
+  "osm3": 1
  },
  "EST|laagri tennisekeskus|laagri": {
   "poradatel": "Laagri Tennisekeskus",
@@ -3983,6 +3984,18 @@
   "nazev_mista": "Tennisclub Waiblingen",
   "zeme": "de",
   "poznamka": "tenisový areál v obci podle OSM: Tennis-Club Waiblingen e.V.",
+  "v2": 1
+ },
+ "SLO|tk branik|maribor": {
+  "poradatel": "TK BRANIK",
+  "adresa": "MARIBOR, Slovenia",
+  "zdroj": "te",
+  "region": "Slovenia",
+  "lat": 46.557644,
+  "lon": 15.645585,
+  "presnost": "obec",
+  "nazev_mista": "TK BRANIK",
+  "zeme": "si",
   "v2": 1
  }
 }

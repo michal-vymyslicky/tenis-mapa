@@ -3356,18 +3356,6 @@
   "geokod": "RÚIAN: Pod Koňským vrchem 1159/5, 43401 Most",
   "poznamka": "odhad podle kontaktní osoby turnaje: TK Most"
  },
- "svaz:severomoravsky:": {
-  "klic": "svaz:severomoravsky:",
-  "poradatel": "severomoravský",
-  "adresa": "",
-  "zdroj": "nezname",
-  "region": "Severomoravský",
-  "lat": null,
-  "lon": null,
-  "presnost": "nezname",
-  "nazev_mista": "",
-  "osm_vzdalenost_km": null
- },
  "svaz:severomoravsky:106970": {
   "klic": "svaz:severomoravsky:106970",
   "poradatel": "severomoravský",
@@ -3578,14 +3566,15 @@
  "svaz:severomoravsky:906540": {
   "klic": "svaz:severomoravsky:906540",
   "poradatel": "severomoravský",
-  "adresa": "",
-  "zdroj": "nezname",
+  "adresa": "Karlovecká 1B, Opava",
+  "zdroj": "detail",
   "region": "Severomoravský",
-  "lat": null,
-  "lon": null,
-  "presnost": "nezname",
+  "lat": 49.956774,
+  "lon": 17.881854,
+  "presnost": "areal",
   "nazev_mista": "",
-  "osm_vzdalenost_km": null
+  "osm_vzdalenost_km": 0.07,
+  "geokod": "RÚIAN: Karlovecká 2918/1b, Předměstí, 74707 Opava"
  },
  "svaz:severomoravsky:906587": {
   "klic": "svaz:severomoravsky:906587",

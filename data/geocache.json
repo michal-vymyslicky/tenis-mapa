@@ -33707,5 +33707,7 @@
    "type": "sports_centre",
    "addresstype": "leisure"
   }
- ]
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=si&format=jsonv2&limit=1&q=TK+BRANIK%2C+MARIBOR": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=si&format=jsonv2&limit=1&q=TK+BRANIK": []
 }

@@ -4700,6 +4700,23 @@
   "entry": false
  },
  {
+  "id": "F939FD90-9DF4-4475-A50B-38E81C26AEEB",
+  "nz": "BERGANTOV MEMORIAL",
+  "venue": "TK BRANIK",
+  "city": "MARIBOR",
+  "country": "Slovenia",
+  "iso3": "SLO",
+  "od": "2027-05-17",
+  "do": "2027-05-23",
+  "pov": "Clay",
+  "tags": [
+   "Category 2",
+   "14&U",
+   "16&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "B8DC2BF9-3085-47A9-8AEB-6F8969F27BC7",
   "nz": "Biotehnos Series Cup U12",
   "venue": "National Tennis Center",
@@ -5455,6 +5472,22 @@
   "entry": false
  },
  {
+  "id": "610F69EB-CD35-4B2C-8F79-3B36C46027BE",
+  "nz": "4.EFS Logistics Junior Slovenia Open Under 16-powered by Mestna občina Koper",
+  "venue": "Teniški klub Luka Koper",
+  "city": "Koper",
+  "country": "Slovenia",
+  "iso3": "SLO",
+  "od": "2027-06-14",
+  "do": "2027-06-20",
+  "pov": "Clay",
+  "tags": [
+   "Category 2",
+   "16&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "BD703254-F19D-4114-B4B3-52924A2A7292",
   "nz": "Crna Reka Open 2027 U 16",
   "venue": "Tennis Club Crna Reka-Kavadarci",
@@ -5628,6 +5661,22 @@
   "tags": [
    "Category 3",
    "14&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "643D3FD0-FF06-49CB-94B6-2A05129B25DD",
+  "nz": "Marin Šuica Junior Open",
+  "venue": "Teniski klub Franjo Punčec",
+  "city": "Čakovec",
+  "country": "Croatia",
+  "iso3": "CRO",
+  "od": "2027-06-21",
+  "do": "2027-06-27",
+  "pov": "Clay",
+  "tags": [
+   "Category 2",
+   "16&U"
   ],
   "entry": false
  },
