@@ -1316,11 +1316,11 @@
   "pokusu": 1
  },
  "806031": {
-  "stav": "neoficialni",
+  "stav": "oficialni",
   "konec": "2026-12-07",
-  "stazeno": "2026-12-10T16:24",
-  "otisk": "5c9ffdd5489bf94d",
-  "pokusu": 1
+  "stazeno": "2026-12-12T16:39",
+  "otisk": "1b92e287b17326e7",
+  "pokusu": 2
  },
  "806220": {
   "stav": "oficialni",
@@ -1390,6 +1390,13 @@
   "konec": "2026-12-08",
   "stazeno": "2026-12-10T16:25",
   "otisk": "61bac4be82f5101b",
+  "pokusu": 1
+ },
+ "206700": {
+  "stav": "oficialni",
+  "konec": "2026-12-10",
+  "stazeno": "2026-12-12T16:39",
+  "otisk": "de77078958c24731",
   "pokusu": 1
  }
 }

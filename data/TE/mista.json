@@ -3930,12 +3930,14 @@
   "adresa": "Nikšić, Montenegro",
   "zdroj": "te",
   "region": "Montenegro",
-  "lat": 42.773939,
-  "lon": 18.94881,
-  "presnost": "obec",
+  "lat": 42.770101,
+  "lon": 18.955223,
+  "presnost": "areal_obec",
   "nazev_mista": "Tennis club Nikšić",
   "zeme": "",
-  "v2": 1
+  "v2": 1,
+  "osm3": 1,
+  "poznamka": "tenisový areál v obci podle OpenStreetMap"
  },
  "SRB|teniska akademija zivkovic|nis": {
   "poradatel": "TENISKA AKADEMIJA ZIVKOVIC",
@@ -3947,7 +3949,8 @@
   "presnost": "obec",
   "nazev_mista": "TENISKA AKADEMIJA ZIVKOVIC",
   "zeme": "rs",
-  "v2": 1
+  "v2": 1,
+  "osm3": 1
  },
  "MKD|tennis club tumba kumanovo|kumanovo": {
   "poradatel": "Tennis Club Tumba-Kumanovo",
@@ -3959,7 +3962,8 @@
   "presnost": "obec",
   "nazev_mista": "Tennis Club Tumba-Kumanovo",
   "zeme": "mk",
-  "v2": 1
+  "v2": 1,
+  "osm3": 1
  },
  "SVK|hotel tenis|zvolen": {
   "poradatel": "Hotel Tenis",
