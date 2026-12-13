@@ -858,11 +858,11 @@
    "vklad": "800 Kč",
    "poradatel": "TK Horní Měcholupy",
    "kod_m": "106047",
-   "obs_m": "*/-",
+   "obs_m": "*/*",
    "kod_z": "206025",
-   "obs_z": "*/-",
+   "obs_z": "*/*",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč TK Horní Měcholupy */- */-"
+   "radek": "12.-14. 12. 2026 C 800 Kč TK Horní Měcholupy */* */*"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -3020,11 +3020,11 @@
    "vklad": "800 Kč",
    "poradatel": "Tempo Praha",
    "kod_m": "306030",
-   "obs_m": "*/-",
+   "obs_m": "*/*",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč Tempo Praha */- -/-"
+   "radek": "12.-14. 12. 2026 C 800 Kč Tempo Praha */* -/-"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -9938,9 +9938,9 @@
    "kod_m": "706223",
    "obs_m": "*/*",
    "kod_z": "806221",
-   "obs_z": "*/-",
+   "obs_z": "*/*",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč TK Třebíč */* */-"
+   "radek": "12.-14. 12. 2026 C 800 Kč TK Třebíč */* */*"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -17333,12 +17333,12 @@
    "trida": "",
    "vklad": "500 Kč",
    "poradatel": "SK Vítkovice 1926-Ridera, z.s.",
-   "kod_m": "906030",
-   "obs_m": "-/-",
+   "kod_m": "",
+   "obs_m": "ZRUŠENO",
    "kod_z": "",
    "obs_z": "",
    "mix": true,
-   "radek": "27. 12. 2026 500 Kč SK Vítkovice 1926-Ridera, z.s. -/-"
+   "radek": "27. 12. 2026 500 Kč SK Vítkovice 1926-Ridera, z.s. ZRUŠENO"
   },
   {
    "datum": "27. 12. 2026",

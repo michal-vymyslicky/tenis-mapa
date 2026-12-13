@@ -675,6 +675,19 @@
   "osm_vzdalenost_km": 0.04,
   "geokod": "OSM: Sportovní areál Vendryně, 4682, Vendryně, okres Frýdek-Místek, Moravskoslezský kraj, 739 94, Česko"
  },
+ "klub:sk vitkovice 1926 ridera z s": {
+  "klic": "klub:sk vitkovice 1926 ridera z s",
+  "poradatel": "SK Vítkovice 1926-Ridera, z.s.",
+  "adresa": "Závodní 2885/86, Ostrava Vítkovice",
+  "zdroj": "adresar",
+  "region": "Severomoravský",
+  "lat": 49.804184,
+  "lon": 18.257519,
+  "presnost": "areal",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": 0.06,
+  "geokod": "RÚIAN: Závodní 2885/86g, Vítkovice, 70300 Ostrava"
+ },
  "klub:sk vitkovice 1926 ridera z s|zavodni 2885 86 ostrava vitkovice": {
   "klic": "klub:sk vitkovice 1926 ridera z s|zavodni 2885 86 ostrava vitkovice",
   "poradatel": "SK Vítkovice 1926-Ridera, z.s.",
