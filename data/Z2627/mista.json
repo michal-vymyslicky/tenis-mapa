@@ -168,6 +168,19 @@
   "osm_vzdalenost_km": null,
   "geokod": "RÚIAN: Čekanice 245, 39002 Tábor"
  },
+ "klub:lob s a bohnice z s": {
+  "klic": "klub:lob s a bohnice z s",
+  "poradatel": "LOB S.A. Bohnice, z.s.",
+  "adresa": "Bukolská 838/2a, Praha 8",
+  "zdroj": "adresar",
+  "region": "Praha",
+  "lat": 50.130854,
+  "lon": 14.436892,
+  "presnost": "areal",
+  "nazev_mista": "Slovan Bohnice",
+  "osm_vzdalenost_km": 0.27,
+  "geokod": "OSM: Bukolská, Čimice, Praha 8, obvod Praha 8, Praha, 181 06, Česko"
+ },
  "klub:lob s a bohnice z s|bukolska 843 2a praha 8": {
   "klic": "klub:lob s a bohnice z s|bukolska 843 2a praha 8",
   "poradatel": "LOB S.A. Bohnice, z.s.",
