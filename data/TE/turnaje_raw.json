@@ -3368,8 +3368,8 @@
  {
   "id": "F61E6B22-C1C4-45D3-8E8C-8891C8F71D2A",
   "nz": "CATALONIA OPEN BPTA",
-  "venue": "CENTRE INTERNACIONAL DE TENNIS",
-  "city": "Barcelona",
+  "venue": "CENTRE INTERNACIONAL DE TENNIS CORNELLA",
+  "city": "Cornella-Barcelona",
   "country": "Spain",
   "iso3": "ESP",
   "od": "2027-03-22",
@@ -3842,6 +3842,22 @@
   "pov": "Clay",
   "tags": [
    "Category 2",
+   "14&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "37FCE825-43BE-4D00-83C4-BA1471ECC267",
+  "nz": "ILIOUPOLI CUP",
+  "venue": "ILIOUPOLI TENNS CLUB",
+  "city": "ILIOUPOLI",
+  "country": "Greece",
+  "iso3": "GRE",
+  "od": "2027-04-12",
+  "do": "2027-04-18",
+  "pov": "Clay",
+  "tags": [
+   "Category 3",
    "14&U"
   ],
   "entry": false
@@ -6109,6 +6125,22 @@
   "tags": [
    "Category 3",
    "16&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "A7039EC6-8D03-4483-92B2-98AE1C8ED0C7",
+  "nz": "TE - 14 Ireland 6",
+  "venue": "National Tennis Centre",
+  "city": "Dublin 9",
+  "country": "Ireland",
+  "iso3": "IRL",
+  "od": "2027-07-05",
+  "do": "2027-07-11",
+  "pov": "Acryllic",
+  "tags": [
+   "Category 3",
+   "14&U"
   ],
   "entry": false
  },

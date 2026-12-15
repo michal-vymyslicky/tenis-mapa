@@ -2926,9 +2926,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "406023",
-   "obs_z": "*/*",
+   "obs_z": "4/4",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč TK SC OSTRAVA -/- */*"
+   "radek": "12.-14. 12. 2026 C 800 Kč TK SC OSTRAVA -/- 4/4"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -2938,9 +2938,9 @@
    "kod_m": "306026",
    "obs_m": "*/*",
    "kod_z": "406025",
-   "obs_z": "*/*",
+   "obs_z": "5/4",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč Tenis Cibulka */* */*"
+   "radek": "12.-14. 12. 2026 C 800 Kč Tenis Cibulka */* 5/4"
   },
   {
    "datum": "12.-13. 12. 2026",
@@ -2950,9 +2950,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "406026",
-   "obs_z": "*/*",
+   "obs_z": "6/5",
    "mix": false,
-   "radek": "12.-13. 12. 2026 C 800 Kč TJ Jiskra Strážnice -/- */*"
+   "radek": "12.-13. 12. 2026 C 800 Kč TJ Jiskra Strážnice -/- 6/5"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -2962,9 +2962,9 @@
    "kod_m": "306028",
    "obs_m": "*/*",
    "kod_z": "406027",
-   "obs_z": "*/*",
+   "obs_z": "6/6",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč Start Brno */* */*"
+   "radek": "12.-14. 12. 2026 C 800 Kč Start Brno */* 6/6"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -3010,9 +3010,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "406022",
-   "obs_z": "*/*",
+   "obs_z": "5/5",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč SK HIT Hradec Králové z.s. -/- */*"
+   "radek": "12.-14. 12. 2026 C 800 Kč SK HIT Hradec Králové z.s. -/- 5/5"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -3056,11 +3056,11 @@
    "vklad": "800 Kč",
    "poradatel": "SK HAMR, z.s.",
    "kod_m": "306025",
-   "obs_m": "*/*",
+   "obs_m": "6/6",
    "kod_z": "406024",
-   "obs_z": "*/*",
+   "obs_z": "5/5",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč SK HAMR, z.s. */* */*"
+   "radek": "12.-14. 12. 2026 C 800 Kč SK HAMR, z.s. 6/6 5/5"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -3070,9 +3070,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "406163",
-   "obs_z": "*/*",
+   "obs_z": "5/5",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč Tenisová škola Lucie Hradecké z.s. -/- */*"
+   "radek": "12.-14. 12. 2026 C 800 Kč Tenisová škola Lucie Hradecké z.s. -/- 5/5"
   },
   {
    "datum": "13.-15. 12. 2026",
@@ -6238,11 +6238,11 @@
    "vklad": "900 Kč",
    "poradatel": "SK Tenis Tišnov",
    "kod_m": "506022",
-   "obs_m": "*/*",
+   "obs_m": "10/10",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "12.-15. 12. 2026 B 900 Kč SK Tenis Tišnov */* -/-"
+   "radek": "12.-15. 12. 2026 B 900 Kč SK Tenis Tišnov 10/10 -/-"
   },
   {
    "datum": "12.-15. 12. 2026",
@@ -6250,11 +6250,11 @@
    "vklad": "900 Kč",
    "poradatel": "LOB S.A. Bohnice, z.s.",
    "kod_m": "506026",
-   "obs_m": "*/*",
+   "obs_m": "11/11",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "12.-15. 12. 2026 B 900 Kč LOB S.A. Bohnice, z.s. */* -/-"
+   "radek": "12.-15. 12. 2026 B 900 Kč LOB S.A. Bohnice, z.s. 11/11 -/-"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -6262,11 +6262,11 @@
    "vklad": "800 Kč",
    "poradatel": "Pliskova Tennis Academy-Říčany",
    "kod_m": "506027",
-   "obs_m": "*/*",
+   "obs_m": "7/7",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč Pliskova Tennis Academy-Říčany */* -/-"
+   "radek": "12.-14. 12. 2026 C 800 Kč Pliskova Tennis Academy-Říčany 7/7 -/-"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -6276,9 +6276,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "606027",
-   "obs_z": "*/*",
+   "obs_z": "6/6",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč Pliskova Tennis Academy-Říčany -/- */*"
+   "radek": "12.-14. 12. 2026 C 800 Kč Pliskova Tennis Academy-Říčany -/- 6/6"
   },
   {
    "datum": "12.-13. 12. 2026",
@@ -6286,11 +6286,11 @@
    "vklad": "800 Kč",
    "poradatel": "TK Choceň",
    "kod_m": "506024",
-   "obs_m": "*/*",
+   "obs_m": "6/6",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "12.-13. 12. 2026 C 800 Kč TK Choceň */* -/-"
+   "radek": "12.-13. 12. 2026 C 800 Kč TK Choceň 6/6 -/-"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -6298,11 +6298,11 @@
    "vklad": "800 Kč",
    "poradatel": "Tenisový klub Studénka z.s.",
    "kod_m": "506023",
-   "obs_m": "*/*",
+   "obs_m": "6/6",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč Tenisový klub Studénka z.s. */* -/-"
+   "radek": "12.-14. 12. 2026 C 800 Kč Tenisový klub Studénka z.s. 6/6 -/-"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -6310,11 +6310,11 @@
    "vklad": "800 Kč",
    "poradatel": "Tenis klub Jindřichův Hradec z.s.",
    "kod_m": "506181",
-   "obs_m": "*/*",
+   "obs_m": "7/7",
    "kod_z": "606193",
-   "obs_z": "*/*",
+   "obs_z": "5/5",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč Tenis klub Jindřichův Hradec z.s. */* */*"
+   "radek": "12.-14. 12. 2026 C 800 Kč Tenis klub Jindřichův Hradec z.s. 7/7 5/5"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -6324,9 +6324,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "606029",
-   "obs_z": "*/*",
+   "obs_z": "7/7",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč Tempo Praha -/- */*"
+   "radek": "12.-14. 12. 2026 C 800 Kč Tempo Praha -/- 7/7"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -6334,11 +6334,11 @@
    "vklad": "800 Kč",
    "poradatel": "Tenisový klub Eden HK",
    "kod_m": "506025",
-   "obs_m": "*/*",
+   "obs_m": "6/6",
    "kod_z": "",
    "obs_z": "ZRUŠENO",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč Tenisový klub Eden HK */* ZRUŠENO"
+   "radek": "12.-14. 12. 2026 C 800 Kč Tenisový klub Eden HK 6/6 ZRUŠENO"
   },
   {
    "datum": "12.-13. 12. 2026",
@@ -6348,9 +6348,9 @@
    "kod_m": "",
    "obs_m": "ZRUŠENO",
    "kod_z": "606028",
-   "obs_z": "*/*",
+   "obs_z": "4/4",
    "mix": false,
-   "radek": "12.-13. 12. 2026 C 800 Kč TK Chomutov ZRUŠENO */*"
+   "radek": "12.-13. 12. 2026 C 800 Kč TK Chomutov ZRUŠENO 4/4"
   },
   {
    "datum": "12.-15. 12. 2026",
@@ -6360,9 +6360,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "606026",
-   "obs_z": "*/*",
+   "obs_z": "10/9",
    "mix": false,
-   "radek": "12.-15. 12. 2026 B 900 Kč BLTC Brno -/- */*"
+   "radek": "12.-15. 12. 2026 B 900 Kč BLTC Brno -/- 10/9"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -6372,9 +6372,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "606024",
-   "obs_z": "*/*",
+   "obs_z": "5/5",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč TJ Sokol Dolní Lhota -/- */*"
+   "radek": "12.-14. 12. 2026 C 800 Kč TJ Sokol Dolní Lhota -/- 5/5"
   },
   {
    "datum": "12.-15. 12. 2026",
@@ -6384,9 +6384,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "606023",
-   "obs_z": "*/*",
+   "obs_z": "11/11",
    "mix": false,
-   "radek": "12.-15. 12. 2026 B 900 Kč Sportovní klub LTC Modřany 2005 z.s. -/- */*"
+   "radek": "12.-15. 12. 2026 B 900 Kč Sportovní klub LTC Modřany 2005 z.s. -/- 11/11"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -6394,11 +6394,11 @@
    "vklad": "700 Kč",
    "poradatel": "TSM Sokol Vysočany z.s.",
    "kod_m": "506029",
-   "obs_m": "*/*",
+   "obs_m": "2/2",
    "kod_z": "606030",
-   "obs_z": "*/*",
+   "obs_z": "2/2",
    "mix": false,
-   "radek": "12.-14. 12. 2026 D 700 Kč TSM Sokol Vysočany z.s. */* */*"
+   "radek": "12.-14. 12. 2026 D 700 Kč TSM Sokol Vysočany z.s. 2/2 2/2"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -6406,11 +6406,11 @@
    "vklad": "800 Kč",
    "poradatel": "Sportcentrum Hrušková z.s.",
    "kod_m": "506030",
-   "obs_m": "*/*",
+   "obs_m": "6/6",
    "kod_z": "",
    "obs_z": "ZRUŠENO",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč Sportcentrum Hrušková z.s. */* ZRUŠENO"
+   "radek": "12.-14. 12. 2026 C 800 Kč Sportcentrum Hrušková z.s. 6/6 ZRUŠENO"
   },
   {
    "datum": "13.-14. 12. 2026",
@@ -6515,10 +6515,10 @@
    "poradatel": "TK Choceň",
    "kod_m": "",
    "obs_m": "-/-",
-   "kod_z": "606035",
-   "obs_z": "-/-",
+   "kod_z": "",
+   "obs_z": "ZRUŠENO",
    "mix": false,
-   "radek": "19.-20. 12. 2026 C 800 Kč TK Choceň -/- -/-"
+   "radek": "19.-20. 12. 2026 C 800 Kč TK Choceň -/- ZRUŠENO"
   },
   {
    "datum": "19.-20. 12. 2026",
@@ -9864,11 +9864,11 @@
    "vklad": "800 Kč",
    "poradatel": "LOB S.A. Bohnice, z.s.",
    "kod_m": "706037",
-   "obs_m": "*/*",
+   "obs_m": "4/4",
    "kod_z": "806040",
-   "obs_z": "*/*",
+   "obs_z": "5/5",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč LOB S.A. Bohnice, z.s. */* */*"
+   "radek": "12.-14. 12. 2026 C 800 Kč LOB S.A. Bohnice, z.s. 4/4 5/5"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -9914,9 +9914,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806044",
-   "obs_z": "*/*",
+   "obs_z": "2/2",
    "mix": false,
-   "radek": "12.-13. 12. 2026 D 800 Kč TO Sokol Nehvizdy -/- */*"
+   "radek": "12.-13. 12. 2026 D 800 Kč TO Sokol Nehvizdy -/- 2/2"
   },
   {
    "datum": "12.-13. 12. 2026",
@@ -9972,11 +9972,11 @@
    "vklad": "800 Kč",
    "poradatel": "TO TJ Tesla Pardubice",
    "kod_m": "706032",
-   "obs_m": "*/*",
+   "obs_m": "11/11",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "12.-15. 12. 2026 B 800 Kč TO TJ Tesla Pardubice */* -/-"
+   "radek": "12.-15. 12. 2026 B 800 Kč TO TJ Tesla Pardubice 11/11 -/-"
   },
   {
    "datum": "12.-15. 12. 2026",
@@ -9998,9 +9998,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806043",
-   "obs_z": "*/*",
+   "obs_z": "11/11",
    "mix": false,
-   "radek": "12.-15. 12. 2026 B 900 Kč TK Slavia Plzeň -/- */*"
+   "radek": "12.-15. 12. 2026 B 900 Kč TK Slavia Plzeň -/- 11/11"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -10008,11 +10008,11 @@
    "vklad": "800 Kč",
    "poradatel": "TC Bajda Kroměříž",
    "kod_m": "706034",
-   "obs_m": "*/*",
+   "obs_m": "7/7",
    "kod_z": "806037",
    "obs_z": "6/5",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč TC Bajda Kroměříž */* 6/5"
+   "radek": "12.-14. 12. 2026 C 800 Kč TC Bajda Kroměříž 7/7 6/5"
   },
   {
    "datum": "12.-13. 12. 2026",
@@ -10022,9 +10022,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806045",
-   "obs_z": "*/*",
+   "obs_z": "2/2",
    "mix": false,
-   "radek": "12.-13. 12. 2026 D 700 Kč LTC Litvínov -/- */*"
+   "radek": "12.-13. 12. 2026 D 700 Kč LTC Litvínov -/- 2/2"
   },
   {
    "datum": "12.-13. 12. 2026",
@@ -10034,9 +10034,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806041",
-   "obs_z": "*/*",
+   "obs_z": "2/2",
    "mix": false,
-   "radek": "12.-13. 12. 2026 D 800 Kč TJ Sokol Královice, z.s. -/- */*"
+   "radek": "12.-13. 12. 2026 D 800 Kč TJ Sokol Královice, z.s. -/- 2/2"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -10046,9 +10046,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806033",
-   "obs_z": "*/*",
+   "obs_z": "4/3",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč TC SANITINO Academy, z.s. -/- */*"
+   "radek": "12.-14. 12. 2026 C 800 Kč TC SANITINO Academy, z.s. -/- 4/3"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -10058,9 +10058,9 @@
    "kod_m": "706033",
    "obs_m": "6/6",
    "kod_z": "806035",
-   "obs_z": "*/*",
+   "obs_z": "6/6",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč SK HAMR, z.s. 6/6 */*"
+   "radek": "12.-14. 12. 2026 C 800 Kč SK HAMR, z.s. 6/6 6/6"
   },
   {
    "datum": "12.-15. 12. 2026",
@@ -10070,9 +10070,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806034",
-   "obs_z": "*/*",
+   "obs_z": "11/11",
    "mix": false,
-   "radek": "12.-15. 12. 2026 B 900 Kč Tenis Malšovice, z.s. -/- */*"
+   "radek": "12.-15. 12. 2026 B 900 Kč Tenis Malšovice, z.s. -/- 11/11"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -10082,9 +10082,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806222",
-   "obs_z": "*/*",
+   "obs_z": "6/5",
    "mix": false,
-   "radek": "12.-14. 12. 2026 C 800 Kč Tenisová škola Lucie Hradecké z.s. -/- */*"
+   "radek": "12.-14. 12. 2026 C 800 Kč Tenisová škola Lucie Hradecké z.s. -/- 6/5"
   },
   {
    "datum": "12.-14. 12. 2026",
@@ -10094,9 +10094,9 @@
    "kod_m": "706972",
    "obs_m": "7/6",
    "kod_z": "806972",
-   "obs_z": "*/*",
+   "obs_z": "7/7",
    "mix": false,
-   "radek": "12.-14. 12. 2026 P 900 Kč TP POINT FM 7/6 */*"
+   "radek": "12.-14. 12. 2026 P 900 Kč TP POINT FM 7/6 7/7"
   },
   {
    "datum": "18.-22. 12. 2026",
@@ -14185,12 +14185,12 @@
    "trida": "",
    "vklad": "500 Kč",
    "poradatel": "BLTC Brno",
-   "kod_m": "906548",
-   "obs_m": "-/-",
+   "kod_m": "",
+   "obs_m": "ZRUŠENO",
    "kod_z": "",
    "obs_z": "",
    "mix": true,
-   "radek": "19. 12. 2026 500 Kč BLTC Brno -/-"
+   "radek": "19. 12. 2026 500 Kč BLTC Brno ZRUŠENO"
   },
   {
    "datum": "19. 12. 2026",
@@ -14347,6 +14347,18 @@
    "obs_z": "",
    "mix": true,
    "radek": "9. 1. 2027 500 Kč TK SC OSTRAVA -/-"
+  },
+  {
+   "datum": "9. 1. 2027",
+   "trida": "",
+   "vklad": "500 Kč",
+   "poradatel": "CTA Rudná",
+   "kod_m": "906577",
+   "obs_m": "-/-",
+   "kod_z": "",
+   "obs_z": "",
+   "mix": true,
+   "radek": "9. 1. 2027 500 Kč CTA Rudná -/-"
   },
   {
    "datum": "9. 1. 2027",
@@ -14815,6 +14827,18 @@
    "obs_z": "",
    "mix": true,
    "radek": "23. 1. 2027 500 Kč TK Sokol Horní Počernice,p.s. -/-"
+  },
+  {
+   "datum": "23. 1. 2027",
+   "trida": "",
+   "vklad": "500 Kč",
+   "poradatel": "CTA Rudná",
+   "kod_m": "906621",
+   "obs_m": "-/-",
+   "kod_z": "",
+   "obs_z": "",
+   "mix": true,
+   "radek": "23. 1. 2027 500 Kč CTA Rudná -/-"
   },
   {
    "datum": "24. 1. 2027",
@@ -15372,6 +15396,18 @@
    "datum": "20. 2. 2027",
    "trida": "",
    "vklad": "500 Kč",
+   "poradatel": "CTA Rudná",
+   "kod_m": "906675",
+   "obs_m": "-/-",
+   "kod_z": "",
+   "obs_z": "",
+   "mix": true,
+   "radek": "20. 2. 2027 500 Kč CTA Rudná -/-"
+  },
+  {
+   "datum": "20. 2. 2027",
+   "trida": "",
+   "vklad": "500 Kč",
    "poradatel": "TK Severní Terasa",
    "kod_m": "906668",
    "obs_m": "-/-",
@@ -15859,6 +15895,18 @@
    "obs_z": "",
    "mix": true,
    "radek": "13.-14. 3. 2027 ČTS -/-"
+  },
+  {
+   "datum": "13. 3. 2027",
+   "trida": "",
+   "vklad": "500 Kč",
+   "poradatel": "CTA Rudná",
+   "kod_m": "906715",
+   "obs_m": "-/-",
+   "kod_z": "",
+   "obs_z": "",
+   "mix": true,
+   "radek": "13. 3. 2027 500 Kč CTA Rudná -/-"
   },
   {
    "datum": "13. 3. 2027",
@@ -16478,18 +16526,6 @@
    "datum": "9. 1. 2027",
    "trida": "",
    "vklad": "500 Kč",
-   "poradatel": "CTA Rudná",
-   "kod_m": "906577",
-   "obs_m": "-/-",
-   "kod_z": "",
-   "obs_z": "",
-   "mix": true,
-   "radek": "9. 1. 2027 500 Kč CTA Rudná -/-"
-  },
-  {
-   "datum": "9. 1. 2027",
-   "trida": "",
-   "vklad": "500 Kč",
    "poradatel": "Tenis Újezd nad Lesy, z.s.",
    "kod_m": "906757",
    "obs_m": "-/-",
@@ -16631,18 +16667,6 @@
    "radek": "17. 1. 2027 500 Kč SK HAMR, z.s. -/-"
   },
   {
-   "datum": "23. 1. 2027",
-   "trida": "",
-   "vklad": "500 Kč",
-   "poradatel": "CTA Rudná",
-   "kod_m": "906621",
-   "obs_m": "-/-",
-   "kod_z": "",
-   "obs_z": "",
-   "mix": true,
-   "radek": "23. 1. 2027 500 Kč CTA Rudná -/-"
-  },
-  {
    "datum": "30.-31. 1. 2027",
    "trida": "",
    "vklad": "500 Kč",
@@ -16742,18 +16766,6 @@
    "datum": "20. 2. 2027",
    "trida": "",
    "vklad": "500 Kč",
-   "poradatel": "CTA Rudná",
-   "kod_m": "906675",
-   "obs_m": "-/-",
-   "kod_z": "",
-   "obs_z": "",
-   "mix": true,
-   "radek": "20. 2. 2027 500 Kč CTA Rudná -/-"
-  },
-  {
-   "datum": "20. 2. 2027",
-   "trida": "",
-   "vklad": "500 Kč",
    "poradatel": "Tenis Újezd nad Lesy, z.s.",
    "kod_m": "906762",
    "obs_m": "-/-",
@@ -16797,18 +16809,6 @@
    "obs_z": "",
    "mix": true,
    "radek": "6.-7. 3. 2027 500 Kč TJ Slavoj Tesla Hloubětín, z.s. -/-"
-  },
-  {
-   "datum": "13. 3. 2027",
-   "trida": "",
-   "vklad": "500 Kč",
-   "poradatel": "CTA Rudná",
-   "kod_m": "906715",
-   "obs_m": "-/-",
-   "kod_z": "",
-   "obs_z": "",
-   "mix": true,
-   "radek": "13. 3. 2027 500 Kč CTA Rudná -/-"
   },
   {
    "datum": "14. 3. 2027",

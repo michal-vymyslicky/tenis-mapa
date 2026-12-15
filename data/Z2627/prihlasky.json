@@ -6111,12 +6111,6 @@
    "H"
   ],
   [
-   "1038061",
-   "Čapka Jakub",
-   "Sokol Letovice",
-   "H"
-  ],
-  [
    "1037780",
    "Kněžínek Filip",
    "ŽLTC Brno",
@@ -6177,6 +6171,12 @@
    "H"
   ],
   [
+   "22974",
+   "Votřel Petr",
+   "TK Kunštát",
+   "H"
+  ],
+  [
    "1043031",
    "Kuba Tomáš",
    "TJ Slovan Moravská Třebová,z.s.",
@@ -6211,12 +6211,6 @@
    "Palme Ondřej",
    "TK Kunštát",
    "H"
-  ],
-  [
-   "22974",
-   "Votřel Petr",
-   "TK Kunštát",
-   "N"
   ],
   [
    "1026912",
@@ -6301,6 +6295,12 @@
    "Bačo Stanislav",
    "TJ Zbrojovka Vsetín",
    "O"
+  ],
+  [
+   "1038061",
+   "Čapka Jakub",
+   "Sokol Letovice",
+   "O"
   ]
  ],
  "106052": [
@@ -6323,12 +6323,6 @@
    "H"
   ],
   [
-   "1032436",
-   "Kuchař Saša",
-   "TC Brno.",
-   "H"
-  ],
-  [
    "1044052",
    "Novák Filip Zdeněk",
    "Tenis klub Jindřichův Hradec z.s.",
@@ -6338,12 +6332,6 @@
    "1004653",
    "Chrstoš Michal",
    "Tenis klub Jindřichův Hradec z.s.",
-   "H"
-  ],
-  [
-   "1063431",
-   "Čuka Martin (Z)",
-   "TJ Solidarita Praha 10",
    "H"
   ],
   [
@@ -6365,27 +6353,39 @@
    "H"
   ],
   [
+   "1037800",
+   "Konečný Viktor",
+   "TK DEZA Valašské Meziříčí",
+   "H"
+  ],
+  [
    "1048168",
    "Venc Tomáš",
    "LTC Humpolec",
    "H"
   ],
   [
-   "14295",
-   "Dub David",
-   "TK Pelhřimov",
-   "H"
-  ],
-  [
-   "1045190",
-   "Dufek Pavel Oliver",
-   "TK AGROFERT Prostějov",
+   "1061872",
+   "Benian Oskar (Z)",
+   "TK Sparta Praha",
    "H"
   ],
   [
    "1014877",
    "Paťha Daniel",
    "TK Pelhřimov",
+   "H"
+  ],
+  [
+   "1052493",
+   "Gawlik Julian Jan (Z)",
+   "TJ Start Ostrava - Poruba, z.s.",
+   "H"
+  ],
+  [
+   "1025511",
+   "Laštovička Luboš",
+   "TK Spartak Jihlava",
    "H"
   ],
   [
@@ -6399,30 +6399,6 @@
    "Bouchner Aleš",
    "LTC Humpolec",
    "H"
-  ],
-  [
-   "1037800",
-   "Konečný Viktor",
-   "TK DEZA Valašské Meziříčí",
-   "N"
-  ],
-  [
-   "1061872",
-   "Benian Oskar (Z)",
-   "TK Sparta Praha",
-   "N"
-  ],
-  [
-   "1052493",
-   "Gawlik Julian Jan (Z)",
-   "TJ Start Ostrava - Poruba, z.s.",
-   "N"
-  ],
-  [
-   "1025511",
-   "Laštovička Luboš",
-   "TK Spartak Jihlava",
-   "N"
   ],
   [
    "1045701",
@@ -6470,6 +6446,30 @@
    "1034010",
    "Kozel Aleš",
    "Tenisový klub Eden HK",
+   "O"
+  ],
+  [
+   "14295",
+   "Dub David",
+   "TK Pelhřimov",
+   "O"
+  ],
+  [
+   "1045190",
+   "Dufek Pavel Oliver",
+   "TK AGROFERT Prostějov",
+   "O"
+  ],
+  [
+   "1063431",
+   "Čuka Martin (Z)",
+   "TJ Solidarita Praha 10",
+   "O"
+  ],
+  [
+   "1032436",
+   "Kuchař Saša",
+   "TC Brno.",
    "O"
   ]
  ],
@@ -6586,6 +6586,18 @@
    "1074519",
    "Skřivánek Zdeněk",
    "LTC Pardubice",
+   "N"
+  ],
+  [
+   "1058509",
+   "Kunc Jakub",
+   "SK Újezd Praha 4, z.s.",
+   "N"
+  ],
+  [
+   "9354",
+   "Houdek Martin",
+   "TK Ruzyně Praha",
    "N"
   ],
   [
@@ -6795,12 +6807,6 @@
    "H"
   ],
   [
-   "1052794",
-   "Vostřel Jan",
-   "SK Újezd Praha 4, z.s.",
-   "H"
-  ],
-  [
    "1071167",
    "Calábek Patrik",
    "ČLTK Bižuterie Jablonec n. N., z. s.",
@@ -6852,6 +6858,12 @@
    "1011741",
    "Zmrzlý David",
    "Sportovní klub LTC Modřany 2005 z.s.",
+   "N"
+  ],
+  [
+   "1035971",
+   "Surovčík Roman",
+   "LOB S.A. Bohnice, z.s.",
    "N"
   ],
   [
@@ -6909,13 +6921,19 @@
    "O"
   ],
   [
-   "1035971",
-   "Surovčík Roman",
-   "LOB S.A. Bohnice, z.s.",
+   "1052794",
+   "Vostřel Jan",
+   "SK Újezd Praha 4, z.s.",
    "O"
   ]
  ],
  "106055": [
+  [
+   "1031937",
+   "Komínek Kryštof",
+   "TK Sparta Praha",
+   "H"
+  ],
   [
    "1000920",
    "Hlinka Petr",
@@ -6941,6 +6959,12 @@
    "H"
   ],
   [
+   "1040232",
+   "Krotký Michal",
+   "TC Jičín",
+   "H"
+  ],
+  [
    "37379",
    "Tománek Milan",
    "Slavoj Český Brod",
@@ -6953,6 +6977,12 @@
    "H"
   ],
   [
+   "10610",
+   "David Martin",
+   "CTA Rudná",
+   "H"
+  ],
+  [
    "1055582",
    "Novotný Matěj",
    "LTC Pardubice",
@@ -6962,12 +6992,6 @@
    "1024662",
    "Botek Radovan",
    "Slavoj Český Brod",
-   "H"
-  ],
-  [
-   "15333",
-   "Ambrož Jan",
-   "Tennis club Hýskov",
    "H"
   ],
   [
@@ -6999,15 +7023,27 @@
    "Tvrdý Patrik",
    "TK PTA Kolín",
    "O"
+  ],
+  [
+   "1017158",
+   "Brückner Lukáš",
+   "Tenisový klub Havlíčkův Brod,z.s.",
+   "O"
+  ],
+  [
+   "1074519",
+   "Skřivánek Zdeněk",
+   "LTC Pardubice",
+   "O"
+  ],
+  [
+   "15333",
+   "Ambrož Jan",
+   "Tennis club Hýskov",
+   "O"
   ]
  ],
  "106056": [
-  [
-   "4275",
-   "Diviš Jakub",
-   "TJ LTC Poděbrady",
-   "H"
-  ],
   [
    "1022824",
    "Brož Petr",
@@ -7018,6 +7054,12 @@
    "1029734",
    "Ptáček Ondřej",
    "TJ Sokol Královice, z.s.",
+   "H"
+  ],
+  [
+   "1023149",
+   "Novák Vojtěch",
+   "TENIS Klánovice",
    "H"
   ],
   [
@@ -7057,15 +7099,15 @@
    "H"
   ],
   [
-   "1044715",
-   "Sklenička Tomáš",
-   "TK EMA o.s.",
+   "1074519",
+   "Skřivánek Zdeněk",
+   "LTC Pardubice",
    "H"
   ],
   [
-   "15333",
-   "Ambrož Jan",
-   "Tennis club Hýskov",
+   "1044715",
+   "Sklenička Tomáš",
+   "TK EMA o.s.",
    "H"
   ],
   [
@@ -7133,6 +7175,18 @@
    "Uher Jakub",
    "TJ Sokol Vršovice II.",
    "O"
+  ],
+  [
+   "4275",
+   "Diviš Jakub",
+   "TJ LTC Poděbrady",
+   "O"
+  ],
+  [
+   "15333",
+   "Ambrož Jan",
+   "Tennis club Hýskov",
+   "O"
   ]
  ],
  "106057": [
@@ -7140,6 +7194,12 @@
    "1032306",
    "Brettl Filip",
    "LOB S.A. Bohnice, z.s.",
+   "H"
+  ],
+  [
+   "1031937",
+   "Komínek Kryštof",
+   "TK Sparta Praha",
    "H"
   ],
   [
@@ -7203,6 +7263,12 @@
    "H"
   ],
   [
+   "37379",
+   "Tománek Milan",
+   "Slavoj Český Brod",
+   "H"
+  ],
+  [
    "3008",
    "Hankovec Václav",
    "TK Ruzyně Praha",
@@ -7224,6 +7290,12 @@
    "1077443",
    "Hryva Fedir (Z)",
    "ČTS - klub",
+   "H"
+  ],
+  [
+   "1075040",
+   "Hauba Šimon",
+   "Wilson tenis centrum z.s.",
    "H"
   ],
   [
@@ -7325,12 +7397,6 @@
    "H"
   ],
   [
-   "1048920",
-   "Rucki Václav",
-   "LTK Klatovy",
-   "H"
-  ],
-  [
    "1039671",
    "Malecha Jan",
    "TO Planá z.s.",
@@ -7352,6 +7418,12 @@
    "15333",
    "Ambrož Jan",
    "Tennis club Hýskov",
+   "O"
+  ],
+  [
+   "1048920",
+   "Rucki Václav",
+   "LTK Klatovy",
    "O"
   ]
  ],
@@ -7474,6 +7546,12 @@
    "1043770",
    "Matocha Marek",
    "Tenisový klub Příbor,z.s.",
+   "H"
+  ],
+  [
+   "31686",
+   "Wawrzyczek Andrej",
+   "Tennis Hill Havířov o.s.",
    "H"
   ],
   [
@@ -7935,6 +8013,12 @@
    "H"
   ],
   [
+   "1052493",
+   "Gawlik Julian Jan (Z)",
+   "TJ Start Ostrava - Poruba, z.s.",
+   "H"
+  ],
+  [
    "28459",
    "Veleba Jiří",
    "Tenisový klub Příbor,z.s.",
@@ -8135,12 +8219,6 @@
    "H"
   ],
   [
-   "1052493",
-   "Gawlik Julian Jan (Z)",
-   "TJ Start Ostrava - Poruba, z.s.",
-   "H"
-  ],
-  [
    "1034435",
    "Mach Štěpán",
    "TCEN Hrádek nad Nisou",
@@ -8150,6 +8228,12 @@
    "1048444",
    "Svoboda Jan",
    "SK Jundrov Brno",
+   "H"
+  ],
+  [
+   "1064404",
+   "Medynski Wojciech (Z)",
+   "Lokomotiva Trutnov",
    "H"
   ],
   [
@@ -8169,6 +8253,12 @@
    "Šmíd Martin",
    "TK Pernštýn 1897 Pardubice",
    "O"
+  ],
+  [
+   "1052493",
+   "Gawlik Julian Jan (Z)",
+   "TJ Start Ostrava - Poruba, z.s.",
+   "O"
   ]
  ],
  "106065": [
@@ -8182,6 +8272,12 @@
    "6883",
    "Hepner Vladimír",
    "TK Hanspaulka",
+   "H"
+  ],
+  [
+   "37379",
+   "Tománek Milan",
+   "Slavoj Český Brod",
    "H"
   ],
   [
@@ -8297,9 +8393,21 @@
    "H"
   ],
   [
+   "1020475",
+   "Kubín Marian",
+   "TK Sport Kolovraty",
+   "H"
+  ],
+  [
    "1020518",
    "Melichar Tomáš",
    "BLTC Brno",
+   "H"
+  ],
+  [
+   "1025222",
+   "Šusta Bartoloměj",
+   "TJ Sokol Hostivice",
    "H"
   ],
   [
@@ -8321,6 +8429,12 @@
    "H"
   ],
   [
+   "1023375",
+   "Kolářík Jakub",
+   "TK Škoda Plzeň z.s.",
+   "H"
+  ],
+  [
    "1017875",
    "Najman Erik",
    "Jiskra Otrokovice",
@@ -8330,6 +8444,12 @@
    "37243",
    "Bačo Stanislav",
    "TJ Zbrojovka Vsetín",
+   "H"
+  ],
+  [
+   "1031937",
+   "Komínek Kryštof",
+   "TK Sparta Praha",
    "H"
   ],
   [
@@ -8366,6 +8486,12 @@
    "1037648",
    "Kliment Matúš",
    "TK PRECHEZA Přerov o.s.",
+   "H"
+  ],
+  [
+   "1036556",
+   "Pospíšil Matěj",
+   "TC Bajda Kroměříž",
    "H"
   ],
   [
@@ -8471,6 +8597,12 @@
    "H"
   ],
   [
+   "1068197",
+   "Skupinski Bartosz (Z)",
+   "TJ Start Ostrava - Poruba, z.s.",
+   "H"
+  ],
+  [
    "1037361",
    "Žiška Štěpán",
    "ŽLTC Brno",
@@ -8516,6 +8648,12 @@
    "1054939",
    "Valouch Radim",
    "Jiskra Otrokovice",
+   "H"
+  ],
+  [
+   "1064404",
+   "Medynski Wojciech (Z)",
+   "Lokomotiva Trutnov",
    "H"
   ],
   [
@@ -8677,9 +8815,21 @@
  ],
  "106071": [
   [
+   "1023149",
+   "Novák Vojtěch",
+   "TENIS Klánovice",
+   "H"
+  ],
+  [
    "6883",
    "Hepner Vladimír",
    "TK Hanspaulka",
+   "H"
+  ],
+  [
+   "1058509",
+   "Kunc Jakub",
+   "SK Újezd Praha 4, z.s.",
    "H"
   ],
   [
@@ -8701,6 +8851,12 @@
    "H"
   ],
   [
+   "1047300",
+   "Krisman Vojtěch",
+   "TK Lokomotiva Plzeň z.s.",
+   "H"
+  ],
+  [
    "1071167",
    "Calábek Patrik",
    "ČLTK Bižuterie Jablonec n. N., z. s.",
@@ -8710,6 +8866,12 @@
    "1046645",
    "Černík Daniel",
    "LTK Liberec",
+   "H"
+  ],
+  [
+   "1405",
+   "Hlinecký Ivan",
+   "TC Chrudim z.s.",
    "H"
   ],
   [
@@ -9197,12 +9359,6 @@
    "H"
   ],
   [
-   "34589",
-   "Raba Ondřej",
-   "Tenisový klub KONSTRUKTIVA, z.s.",
-   "H"
-  ],
-  [
    "1057468",
    "Kubica Josef",
    "TK SK Kladno, z.s.",
@@ -9260,6 +9416,12 @@
    "15333",
    "Ambrož Jan",
    "Tennis club Hýskov",
+   "H"
+  ],
+  [
+   "1047300",
+   "Krisman Vojtěch",
+   "TK Lokomotiva Plzeň z.s.",
    "H"
   ],
   [
@@ -9326,6 +9488,12 @@
    "16248",
    "Hudeček Aleš",
    "Tenisový klub Černošice",
+   "O"
+  ],
+  [
+   "34589",
+   "Raba Ondřej",
+   "Tenisový klub KONSTRUKTIVA, z.s.",
    "O"
   ]
  ],
@@ -9504,6 +9672,12 @@
    "3448",
    "Jaroš Martin",
    "ČTS - klub",
+   "H"
+  ],
+  [
+   "1405",
+   "Hlinecký Ivan",
+   "TC Chrudim z.s.",
    "H"
   ],
   [
@@ -10141,6 +10315,12 @@
    "H"
   ],
   [
+   "1045278",
+   "Bartek David",
+   "SK JC Sport Opava",
+   "H"
+  ],
+  [
    "1074355",
    "Kubíček Filip",
    "VSK VŠB-TU Ostrava",
@@ -10292,9 +10472,21 @@
    "H"
   ],
   [
+   "1043644",
+   "Stříteský Jakub",
+   "DTK Skuteč",
+   "H"
+  ],
+  [
    "1021798",
    "Bouchner Aleš",
    "LTC Humpolec",
+   "H"
+  ],
+  [
+   "1068430",
+   "Campo Michal",
+   "DTK Skuteč",
    "H"
   ],
   [
@@ -10580,6 +10772,12 @@
    "H"
   ],
   [
+   "1015643",
+   "Glazov Vjačeslav",
+   "CTA Rudná",
+   "H"
+  ],
+  [
    "1075138",
    "Vácha Lukáš",
    "TK Kruh",
@@ -10760,12 +10958,6 @@
    "H"
   ],
   [
-   "1075971",
-   "Tyller Vladimír",
-   "TJ Slovan Moravská Třebová,z.s.",
-   "H"
-  ],
-  [
    "1077322",
    "Dolanský Lukáš",
    "SK HAMR, z.s.",
@@ -10776,6 +10968,12 @@
    "Calábek Patrik",
    "ČLTK Bižuterie Jablonec n. N., z. s.",
    "H"
+  ],
+  [
+   "1075971",
+   "Tyller Vladimír",
+   "TJ Slovan Moravská Třebová,z.s.",
+   "O"
   ]
  ],
  "106106": [],
@@ -11610,6 +11808,12 @@
  ],
  "106130": [
   [
+   "1016479",
+   "Michálek Lukáš",
+   "TK Dynamo Hradec Králové",
+   "H"
+  ],
+  [
    "30483",
    "Neugebauer Radek",
    "TO SK Žamberk",
@@ -11749,6 +11953,12 @@
    "1045278",
    "Bartek David",
    "SK JC Sport Opava",
+   "H"
+  ],
+  [
+   "1068197",
+   "Skupinski Bartosz (Z)",
+   "TJ Start Ostrava - Poruba, z.s.",
    "H"
   ],
   [
@@ -16153,12 +16363,6 @@
    "H"
   ],
   [
-   "1049092",
-   "Janůfková Nikola",
-   "TK Třebíč",
-   "H"
-  ],
-  [
    "1056223",
    "Velebová Rozálie",
    "Tenisový klub Příbor,z.s.",
@@ -16189,6 +16393,12 @@
    "H"
   ],
   [
+   "1056829",
+   "Podsedníková Adéla",
+   "TK Kunštát",
+   "H"
+  ],
+  [
    "1059615",
    "Miklíková Ella",
    "TK Kunštát",
@@ -16213,21 +16423,9 @@
    "H"
   ],
   [
-   "1056829",
-   "Podsedníková Adéla",
-   "TK Kunštát",
-   "N"
-  ],
-  [
    "1050895",
    "Šperková Anna",
    "TK Kunštát",
-   "N"
-  ],
-  [
-   "1057284",
-   "Ševčíková Anna",
-   "TJ Sokol Dolní Lhota",
    "N"
   ],
   [
@@ -16240,6 +16438,12 @@
    "1026597",
    "Řezníčková Natálie",
    "TK Kunštát",
+   "N"
+  ],
+  [
+   "1044548",
+   "Šenková Anna",
+   "TK Zlín",
    "N"
   ],
   [
@@ -16270,6 +16474,18 @@
    "1046075",
    "Filipi Dominika",
    "SK Tenis Tišnov",
+   "O"
+  ],
+  [
+   "1057284",
+   "Ševčíková Anna",
+   "TJ Sokol Dolní Lhota",
+   "O"
+  ],
+  [
+   "1049092",
+   "Janůfková Nikola",
+   "TK Třebíč",
    "O"
   ]
  ],
@@ -16349,19 +16565,31 @@
    "H"
   ],
   [
-   "15596",
-   "Macurová Petra",
-   "Slavoj Český Těšín",
-   "H"
-  ],
-  [
    "1052507",
    "Vavrová Yasmin (Z)",
    "Pliskova Tennis Academy-Říčany",
    "O"
+  ],
+  [
+   "15596",
+   "Macurová Petra",
+   "Slavoj Český Těšín",
+   "O"
   ]
  ],
  "206030": [
+  [
+   "1057298",
+   "Honzíková Barbora",
+   "Tenis Klub Strakonice, spolek",
+   "H"
+  ],
+  [
+   "1035762",
+   "Čermáková Aneta",
+   "Lokomotiva Praha",
+   "H"
+  ],
   [
    "1056004",
    "Jámborová Ema",
@@ -16408,6 +16636,12 @@
    "1029756",
    "Drukerová Liliana Tucky",
    "Sokol Říčany",
+   "H"
+  ],
+  [
+   "1032267",
+   "Šramotová Kateřina",
+   "TENIS VLAŠIM,z.s.",
    "H"
   ],
   [
@@ -16695,6 +16929,12 @@
    "H"
   ],
   [
+   "1050988",
+   "Holubová Eliška",
+   "LTC Tábor 1903",
+   "H"
+  ],
+  [
    "1034417",
    "Hrbková Lenka",
    "Sokol Čimice",
@@ -16740,6 +16980,12 @@
    "1027692",
    "Dvořáčková Emma",
    "ŽLTC Brno",
+   "H"
+  ],
+  [
+   "1032267",
+   "Šramotová Kateřina",
+   "TENIS VLAŠIM,z.s.",
    "H"
   ],
   [
@@ -17783,9 +18029,21 @@
  ],
  "206047": [
   [
+   "1056004",
+   "Jámborová Ema",
+   "TSM Sokol Vysočany z.s.",
+   "H"
+  ],
+  [
    "1053055",
    "Havlíčková Lucie",
    "Tenisový klub Eden HK",
+   "H"
+  ],
+  [
+   "1033643",
+   "Shejbalová Tereza",
+   "LTC Pardubice",
    "H"
   ],
   [
@@ -17877,6 +18135,12 @@
  ],
  "206049": [
   [
+   "1042767",
+   "Horutová Agáta",
+   "Tenisový klub Studénka z.s.",
+   "H"
+  ],
+  [
    "1037492",
    "Felux Charlotte",
    "TK PRECHEZA Přerov o.s.",
@@ -17937,9 +18201,21 @@
    "H"
   ],
   [
+   "1034417",
+   "Hrbková Lenka",
+   "Sokol Čimice",
+   "H"
+  ],
+  [
    "1044962",
    "Kotaracova Silvie",
    "TK Olymp Praha",
+   "H"
+  ],
+  [
+   "1056004",
+   "Jámborová Ema",
+   "TSM Sokol Vysočany z.s.",
    "H"
   ],
   [
@@ -17952,6 +18228,12 @@
    "1044488",
    "Bendova Kristyna",
    "Lokomotiva Praha",
+   "H"
+  ],
+  [
+   "1033643",
+   "Shejbalová Tereza",
+   "LTC Pardubice",
    "H"
   ],
   [
@@ -18079,6 +18361,18 @@
    "H"
   ],
   [
+   "1025033",
+   "Čížková Pavla",
+   "TK Ruzyně Praha",
+   "H"
+  ],
+  [
+   "1045097",
+   "Sejvalová Eliška",
+   "TK Chomutov",
+   "H"
+  ],
+  [
    "1013880",
    "Veselá Denisa",
    "CTA Rudná",
@@ -18147,6 +18441,12 @@
    "Tocháčková Tereza",
    "TK Ruzyně Praha",
    "H"
+  ],
+  [
+   "1045097",
+   "Sejvalová Eliška",
+   "TK Chomutov",
+   "H"
   ]
  ],
  "206054": [
@@ -18160,6 +18460,12 @@
    "1040084",
    "Koutová Lucie",
    "Pliskova Tennis Academy-Říčany",
+   "H"
+  ],
+  [
+   "1035345",
+   "Brožová Natálie",
+   "TENIS-CENTRUM DTJ HK",
    "H"
   ],
   [
@@ -18211,6 +18517,12 @@
    "H"
   ],
   [
+   "1033643",
+   "Shejbalová Tereza",
+   "LTC Pardubice",
+   "H"
+  ],
+  [
    "1036808",
    "Zimanyi Ela",
    "ŽLTC Brno",
@@ -18235,6 +18547,12 @@
    "H"
   ],
   [
+   "1045097",
+   "Sejvalová Eliška",
+   "TK Chomutov",
+   "H"
+  ],
+  [
    "1049597",
    "Koutníková Bára",
    "Tenisový klub Eden HK",
@@ -18250,6 +18568,12 @@
    "1039143",
    "Kohoutková Samantha",
    "TK AGROFERT Prostějov",
+   "H"
+  ],
+  [
+   "1039210",
+   "Schneiderová Karin",
+   "ŽLTC Brno",
    "H"
   ],
   [
@@ -18283,7 +18607,14 @@
    "H"
   ]
  ],
- "206055": [],
+ "206055": [
+  [
+   "1045097",
+   "Sejvalová Eliška",
+   "TK Chomutov",
+   "H"
+  ]
+ ],
  "206056": [],
  "206057": [
   [
@@ -27452,6 +27783,12 @@
    "H"
   ],
   [
+   "1049392",
+   "Vondráček Tomáš",
+   "TC Brno.",
+   "H"
+  ],
+  [
    "1049363",
    "Machanec Hubert",
    "Start Brno",
@@ -27503,12 +27840,6 @@
    "1052948",
    "Rusnok Alex",
    "Sokol Lanžhot",
-   "H"
-  ],
-  [
-   "1054689",
-   "Čechman Matyáš",
-   "BLTC Brno",
    "H"
   ],
   [
@@ -27599,6 +27930,12 @@
    "1044650",
    "Dorazil Tadeáš",
    "TJ Slovan Moravská Třebová,z.s.",
+   "O"
+  ],
+  [
+   "1054689",
+   "Čechman Matyáš",
+   "BLTC Brno",
    "O"
   ]
  ],
@@ -27706,9 +28043,21 @@
    "H"
   ],
   [
+   "1072519",
+   "Feroah Dominik",
+   "VŠTJ Technika Praha strojní",
+   "H"
+  ],
+  [
    "1052577",
    "Cízner Oliver",
    "SK HAMR, z.s.",
+   "H"
+  ],
+  [
+   "1072518",
+   "Feroah Kryštof",
+   "VŠTJ Technika Praha strojní",
    "H"
   ],
   [
@@ -27736,18 +28085,6 @@
    "N"
   ],
   [
-   "1073971",
-   "Bílý Vojtěch",
-   "Tenisová škola SMEČ",
-   "N"
-  ],
-  [
-   "1072513",
-   "Muška Jonáš",
-   "TK Hovorčovice",
-   "N"
-  ],
-  [
    "1061815",
    "Procházka Tomáš",
    "LTC Velešín z.s.",
@@ -27760,21 +28097,9 @@
    "N"
   ],
   [
-   "1072519",
-   "Feroah Dominik",
-   "VŠTJ Technika Praha strojní",
-   "N"
-  ],
-  [
    "1060725",
    "Janouš Vojtěch",
    "Sportovní klub LTC Modřany 2005 z.s.",
-   "N"
-  ],
-  [
-   "1072518",
-   "Feroah Kryštof",
-   "VŠTJ Technika Praha strojní",
    "N"
   ],
   [
@@ -27859,6 +28184,18 @@
    "1052640",
    "Krudewig Jan",
    "TK SLOVANKA Č. Lípa",
+   "O"
+  ],
+  [
+   "1073971",
+   "Bílý Vojtěch",
+   "Tenisová škola SMEČ",
+   "O"
+  ],
+  [
+   "1072513",
+   "Muška Jonáš",
+   "TK Hovorčovice",
    "O"
   ]
  ],
@@ -28076,15 +28413,21 @@
    "H"
   ],
   [
-   "1058256",
-   "Florián Martin",
-   "T.J. Sokol Šumperk",
-   "N"
-  ],
-  [
    "1044622",
    "Jedlička David",
    "Tenis Dobříš",
+   "N"
+  ],
+  [
+   "1051173",
+   "Šenk Jan",
+   "TK Zlín",
+   "N"
+  ],
+  [
+   "1060313",
+   "Knoll Sebastian",
+   "TENIS-CENTRUM DTJ HK",
    "N"
   ],
   [
@@ -28152,6 +28495,12 @@
    "Mlčůch Martin",
    "Start Brno",
    "O"
+  ],
+  [
+   "1058256",
+   "Florián Martin",
+   "T.J. Sokol Šumperk",
+   "O"
   ]
  ],
  "306035": [
@@ -28210,6 +28559,12 @@
    "H"
   ],
   [
+   "1039947",
+   "Přáda Jaroslav",
+   "TK Spoje Praha, z.s.",
+   "H"
+  ],
+  [
    "1053834",
    "Sabotinov Viktor",
    "TK SPORTCENTRUM Mladá Boleslav",
@@ -28225,6 +28580,12 @@
    "1049136",
    "Wollner Filip",
    "I.ČLTK Praha",
+   "H"
+  ],
+  [
+   "1055316",
+   "Hykl Kryštof",
+   "LOB S.A. Bohnice, z.s.",
    "H"
   ],
   [
@@ -28562,6 +28923,18 @@
  ],
  "306037": [
   [
+   "1037994",
+   "Macinauer Dan",
+   "TENIS Klánovice",
+   "H"
+  ],
+  [
+   "1049724",
+   "Roček Eduard",
+   "Sportovní klub LTC Modřany 2005 z.s.",
+   "H"
+  ],
+  [
    "1046545",
    "Krištůfek Tomáš",
    "SK Aritma Praha",
@@ -28592,6 +28965,18 @@
    "H"
   ],
   [
+   "1038886",
+   "Krejčík David",
+   "TC Tachlovice",
+   "H"
+  ],
+  [
+   "1055583",
+   "Novotný Jakub",
+   "LTC Pardubice",
+   "H"
+  ],
+  [
    "1055283",
    "Apltauer Jan",
    "TSM Sokol Vysočany z.s.",
@@ -28607,6 +28992,12 @@
    "1045669",
    "Mallinos Lucas",
    "TK Spartak Jihlava",
+   "H"
+  ],
+  [
+   "1067364",
+   "Utkin Denis",
+   "TC ESO Praha z.s.",
    "H"
   ],
   [
@@ -28640,6 +29031,12 @@
    "H"
   ],
   [
+   "1055801",
+   "Hrubeš Martin",
+   "TC ESO Praha z.s.",
+   "H"
+  ],
+  [
    "1040334",
    "Deml Martin",
    "TSM Sokol Vysočany z.s.",
@@ -28664,9 +29061,9 @@
    "H"
   ],
   [
-   "1067502",
-   "Moravec Boris",
-   "TK Sparta Praha",
+   "1055502",
+   "Roček Vilém",
+   "Sportovní klub LTC Modřany 2005 z.s.",
    "H"
   ],
   [
@@ -28676,9 +29073,21 @@
    "H"
   ],
   [
+   "1048746",
+   "Li Rui",
+   "TO Bohemians Praha",
+   "H"
+  ],
+  [
    "1052490",
    "Kareis Jan",
    "LTK Liberec",
+   "H"
+  ],
+  [
+   "1073971",
+   "Bílý Vojtěch",
+   "Tenisová škola SMEČ",
    "H"
   ],
   [
@@ -28730,12 +29139,6 @@
    "O"
   ],
   [
-   "1073971",
-   "Bílý Vojtěch",
-   "Tenisová škola SMEČ",
-   "O"
-  ],
-  [
    "1049403",
    "Horečný Christian",
    "TK Sparta Praha",
@@ -28745,6 +29148,12 @@
    "1039458",
    "Lukš Patrik",
    "HTK Třebíč",
+   "O"
+  ],
+  [
+   "1067502",
+   "Moravec Boris",
+   "TK Sparta Praha",
    "O"
   ]
  ],
@@ -28840,6 +29249,12 @@
    "H"
   ],
   [
+   "1053834",
+   "Sabotinov Viktor",
+   "TK SPORTCENTRUM Mladá Boleslav",
+   "H"
+  ],
+  [
    "1039718",
    "Jahelka Štěpán",
    "Tenisový klub Eden HK",
@@ -28896,15 +29311,15 @@
  ],
  "306039": [
   [
-   "1045647",
-   "Výmola Michal",
-   "TK Zlín",
-   "H"
-  ],
-  [
    "1055345",
    "Günther Max",
    "Tennis Hill Havířov o.s.",
+   "H"
+  ],
+  [
+   "1074565",
+   "Corda Robert (Z)",
+   "TK SC OSTRAVA",
    "H"
   ],
   [
@@ -28929,6 +29344,12 @@
    "1058897",
    "Matzner Vojtěch",
    "TJ Sokol Dolní Lhota",
+   "H"
+  ],
+  [
+   "1050461",
+   "Geprt Matyáš",
+   "Sokol Zábřeh",
    "H"
   ],
   [
@@ -29008,6 +29429,12 @@
    "Výtisk Josef",
    "TJ Sokol Dolní Lhota",
    "O"
+  ],
+  [
+   "1045647",
+   "Výmola Michal",
+   "TK Zlín",
+   "O"
   ]
  ],
  "306040": [
@@ -29045,6 +29472,12 @@
    "1039772",
    "Janoušek Šimon",
    "TK AGROFERT Prostějov",
+   "H"
+  ],
+  [
+   "1040358",
+   "Ježek Vojtěch",
+   "LTK Liberec",
    "H"
   ],
   [
@@ -29485,15 +29918,21 @@
    "H"
   ],
   [
+   "1046545",
+   "Krištůfek Tomáš",
+   "SK Aritma Praha",
+   "H"
+  ],
+  [
    "1052224",
    "Drábek Jan",
    "TK Slavia Plzeň",
    "H"
   ],
   [
-   "1055283",
-   "Apltauer Jan",
-   "TSM Sokol Vysočany z.s.",
+   "1055583",
+   "Novotný Jakub",
+   "LTC Pardubice",
    "H"
   ],
   [
@@ -29533,6 +29972,12 @@
    "H"
   ],
   [
+   "1056949",
+   "Nedoma Nataniel",
+   "CTA Rudná",
+   "H"
+  ],
+  [
    "1040334",
    "Deml Martin",
    "TSM Sokol Vysočany z.s.",
@@ -29563,6 +30008,12 @@
    "H"
   ],
   [
+   "1073971",
+   "Bílý Vojtěch",
+   "Tenisová škola SMEČ",
+   "H"
+  ],
+  [
    "1072519",
    "Feroah Dominik",
    "VŠTJ Technika Praha strojní",
@@ -29585,6 +30036,12 @@
    "Pěchota Miroslav",
    "TK Lokomotiva Plzeň z.s.",
    "H"
+  ],
+  [
+   "1055283",
+   "Apltauer Jan",
+   "TSM Sokol Vysočany z.s.",
+   "O"
   ]
  ],
  "306044": [
@@ -29771,6 +30228,12 @@
    "H"
   ],
   [
+   "1070629",
+   "Lewis Henry (Z)",
+   "SK Aritma Praha",
+   "H"
+  ],
+  [
    "1049631",
    "Ječmínek Ondřej",
    "Sportovní klub LTC Modřany 2005 z.s.",
@@ -29815,6 +30278,12 @@
  ],
  "306046": [
   [
+   "1069975",
+   "Vilhelm Nikolas",
+   "Tenisový klub Mníšek",
+   "H"
+  ],
+  [
    "1047042",
    "Staněk Dominik",
    "Tenisový klub Tesla Brno",
@@ -29839,15 +30308,15 @@
    "H"
   ],
   [
-   "1058484",
-   "Sellner Dennis",
-   "TC Veverská Bítýška z.s.",
+   "1059462",
+   "Fedor Filip",
+   "TENIS SLOVÁCKO z.s.",
    "H"
   ],
   [
-   "1056735",
-   "Hrůza Štěpán",
-   "ACE Team",
+   "1058484",
+   "Sellner Dennis",
+   "TC Veverská Bítýška z.s.",
    "H"
   ],
   [
@@ -29885,13 +30354,31 @@
    "Bádr Oliver",
    "ACE Team",
    "H"
+  ],
+  [
+   "1056735",
+   "Hrůza Štěpán",
+   "ACE Team",
+   "O"
   ]
  ],
  "306047": [
   [
+   "1064724",
+   "Kolečko Adam",
+   "TK Hlučín",
+   "H"
+  ],
+  [
    "1054655",
    "Výtisk Josef",
    "TJ Sokol Dolní Lhota",
+   "O"
+  ],
+  [
+   "1055221",
+   "Bašta Medard",
+   "TENIS Klánovice",
    "O"
   ]
  ],
@@ -30075,6 +30562,12 @@
    "H"
   ],
   [
+   "1070629",
+   "Lewis Henry (Z)",
+   "SK Aritma Praha",
+   "H"
+  ],
+  [
    "1055642",
    "Havlín Oskar",
    "Slavoj Žiželice",
@@ -30090,6 +30583,18 @@
    "1051938",
    "Kujal Matyáš",
    "TENIS-CENTRUM DTJ HK",
+   "H"
+  ],
+  [
+   "1059430",
+   "Volín Tadeáš",
+   "T.J.Nahořany n.M.",
+   "H"
+  ],
+  [
+   "1060618",
+   "Sladkovský Vavřinec",
+   "TK Sparta Praha",
    "H"
   ],
   [
@@ -30127,6 +30632,12 @@
   [
    "1067502",
    "Moravec Boris",
+   "TK Sparta Praha",
+   "H"
+  ],
+  [
+   "1060986",
+   "Pasák Richard",
    "TK Sparta Praha",
    "H"
   ],
@@ -30177,6 +30688,12 @@
    "Arce Vlk Edgard",
    "Pliskova Tennis Academy-Říčany",
    "O"
+  ],
+  [
+   "1070629",
+   "Lewis Henry (Z)",
+   "SK Aritma Praha",
+   "O"
   ]
  ],
  "306052": [
@@ -30199,6 +30716,12 @@
    "H"
   ],
   [
+   "1049403",
+   "Horečný Christian",
+   "TK Sparta Praha",
+   "H"
+  ],
+  [
    "1035857",
    "Brettl Tobiáš",
    "LOB S.A. Bohnice, z.s.",
@@ -30208,6 +30731,12 @@
    "1055283",
    "Apltauer Jan",
    "TSM Sokol Vysočany z.s.",
+   "H"
+  ],
+  [
+   "1061305",
+   "Cisarz Kryštof",
+   "Pliskova Tennis Academy-Říčany",
    "H"
   ],
   [
@@ -30271,6 +30800,12 @@
    "H"
   ],
   [
+   "1058312",
+   "Král Samuel",
+   "TK Sparta Praha",
+   "H"
+  ],
+  [
    "1057477",
    "Černý Lukáš",
    "TCM Dubeč, z.s.",
@@ -30287,6 +30822,12 @@
    "Ibrahim Adam Mohammed Sadek (Z)",
    "Pála Vízner Tennis z.s.",
    "H"
+  ],
+  [
+   "1070629",
+   "Lewis Henry (Z)",
+   "SK Aritma Praha",
+   "O"
   ]
  ],
  "306053": [
@@ -30396,6 +30937,12 @@
    "1069980",
    "Houžvík Jakub",
    "CTA Rudná",
+   "H"
+  ],
+  [
+   "1060618",
+   "Sladkovský Vavřinec",
+   "TK Sparta Praha",
    "H"
   ],
   [
@@ -30997,6 +31544,12 @@
    "H"
   ],
   [
+   "1056786",
+   "Rázga Jakub",
+   "TJ Solidarita Praha 10",
+   "H"
+  ],
+  [
    "1054027",
    "Buchner Robert",
    "TK Františkovy Lázně",
@@ -31012,6 +31565,12 @@
    "1061666",
    "Löw Libor",
    "Tenisklub Cheb",
+   "H"
+  ],
+  [
+   "1056787",
+   "Rázga Lukáš",
+   "TJ Solidarita Praha 10",
    "H"
   ]
  ],
@@ -31238,9 +31797,21 @@
    "H"
   ],
   [
+   "1056786",
+   "Rázga Jakub",
+   "TJ Solidarita Praha 10",
+   "H"
+  ],
+  [
    "1065522",
    "Kučera Ondřej",
    "TJ Kraví Hora Brno",
+   "H"
+  ],
+  [
+   "1056787",
+   "Rázga Lukáš",
+   "TJ Solidarita Praha 10",
    "H"
   ]
  ],
@@ -31390,6 +31961,12 @@
    "Herman Matyáš",
    "Energetik Chvaletice",
    "H"
+  ],
+  [
+   "1056071",
+   "Číla Robin",
+   "TC Chrudim z.s.",
+   "H"
   ]
  ],
  "306068": [
@@ -31489,6 +32066,12 @@
    "1049631",
    "Ječmínek Ondřej",
    "Sportovní klub LTC Modřany 2005 z.s.",
+   "H"
+  ],
+  [
+   "1048869",
+   "Volšička Vojtěch",
+   "TK SPORTCENTRUM Mladá Boleslav",
    "H"
   ],
   [
@@ -31915,7 +32498,14 @@
    "O"
   ]
  ],
- "306075": [],
+ "306075": [
+  [
+   "1074565",
+   "Corda Robert (Z)",
+   "TK SC OSTRAVA",
+   "H"
+  ]
+ ],
  "306076": [
   [
    "1065522",
@@ -32019,6 +32609,12 @@
    "1066542",
    "Řehout Šimon",
    "TJ TK Hluboká nad Vltavou",
+   "H"
+  ],
+  [
+   "1057278",
+   "Janýra Lukáš",
+   "TO SK Mělník",
    "H"
   ],
   [
@@ -32128,6 +32724,12 @@
    "H"
   ],
   [
+   "1051632",
+   "Kouba Adam",
+   "LTC Houštka",
+   "H"
+  ],
+  [
    "1043881",
    "Štěpánek Adam",
    "LTK Liberec",
@@ -32136,6 +32738,12 @@
   [
    "1053834",
    "Sabotinov Viktor",
+   "TK SPORTCENTRUM Mladá Boleslav",
+   "H"
+  ],
+  [
+   "1048869",
+   "Volšička Vojtěch",
    "TK SPORTCENTRUM Mladá Boleslav",
    "H"
   ]
@@ -32167,6 +32775,12 @@
   ]
  ],
  "306081": [
+  [
+   "1056787",
+   "Rázga Lukáš",
+   "TJ Solidarita Praha 10",
+   "H"
+  ],
   [
    "1063427",
    "Havránek Daniel",
@@ -32634,6 +33248,12 @@
  ],
  "306089": [
   [
+   "1056787",
+   "Rázga Lukáš",
+   "TJ Solidarita Praha 10",
+   "H"
+  ],
+  [
    "1056473",
    "Penttinen Aleksi Matias",
    "Sokol Smíchov I.",
@@ -32704,6 +33324,12 @@
    "H"
   ],
   [
+   "1043828",
+   "Výtisk Antonín",
+   "TJ Sokol Dolní Lhota",
+   "H"
+  ],
+  [
    "1055504",
    "Sršeň Mikuláš",
    "TK Frýdlant v Čechách",
@@ -32743,6 +33369,12 @@
    "1048604",
    "Koutník Tomáš",
    "Tenisový klub Eden HK",
+   "H"
+  ],
+  [
+   "1054655",
+   "Výtisk Josef",
+   "TJ Sokol Dolní Lhota",
    "H"
   ],
   [
@@ -32946,6 +33578,18 @@
    "H"
   ],
   [
+   "1056786",
+   "Rázga Jakub",
+   "TJ Solidarita Praha 10",
+   "H"
+  ],
+  [
+   "1056787",
+   "Rázga Lukáš",
+   "TJ Solidarita Praha 10",
+   "H"
+  ],
+  [
    "1067502",
    "Moravec Boris",
    "TK Sparta Praha",
@@ -33030,6 +33674,12 @@
   ]
  ],
  "306099": [
+  [
+   "1056787",
+   "Rázga Lukáš",
+   "TJ Solidarita Praha 10",
+   "H"
+  ],
   [
    "1063427",
    "Havránek Daniel",
@@ -33244,6 +33894,12 @@
   ]
  ],
  "306104": [
+  [
+   "1056787",
+   "Rázga Lukáš",
+   "TJ Solidarita Praha 10",
+   "H"
+  ],
   [
    "1056473",
    "Penttinen Aleksi Matias",
@@ -33758,6 +34414,12 @@
    "1057286",
    "Ševčík Samuel",
    "LTC Velen Boskovice",
+   "H"
+  ],
+  [
+   "1058484",
+   "Sellner Dennis",
+   "TC Veverská Bítýška z.s.",
    "H"
   ],
   [
@@ -34407,6 +35069,18 @@
    "Klouček David",
    "TCEN Hrádek nad Nisou",
    "H"
+  ],
+  [
+   "1056786",
+   "Rázga Jakub",
+   "TJ Solidarita Praha 10",
+   "H"
+  ],
+  [
+   "1056787",
+   "Rázga Lukáš",
+   "TJ Solidarita Praha 10",
+   "H"
   ]
  ],
  "306141": [],
@@ -34689,6 +35363,12 @@
    "Ševčík Samuel",
    "LTC Velen Boskovice",
    "H"
+  ],
+  [
+   "1058484",
+   "Sellner Dennis",
+   "TC Veverská Bítýška z.s.",
+   "H"
   ]
  ],
  "306156": [
@@ -34934,6 +35614,12 @@
   ]
  ],
  "306160": [
+  [
+   "1056787",
+   "Rázga Lukáš",
+   "TJ Solidarita Praha 10",
+   "H"
+  ],
   [
    "1075538",
    "Hála Michal",
@@ -35318,9 +36004,21 @@
    "H"
   ],
   [
+   "1037675",
+   "Šmíd Martin",
+   "TK Pernštýn 1897 Pardubice",
+   "H"
+  ],
+  [
    "1046565",
    "Buba Alexej",
    "SKT Frýdlant n.O.",
+   "H"
+  ],
+  [
+   "1050038",
+   "Rousek Jonáš",
+   "TK AGROFERT Prostějov",
    "H"
   ],
   [
@@ -35330,9 +36028,21 @@
    "H"
   ],
   [
+   "1046200",
+   "Pražma Adam",
+   "LTC Tábor 1903",
+   "H"
+  ],
+  [
    "1037994",
    "Macinauer Dan",
    "TENIS Klánovice",
+   "H"
+  ],
+  [
+   "1049063",
+   "Kačín Ondřej",
+   "SK HAMR, z.s.",
    "H"
   ],
   [
@@ -41562,12 +42272,6 @@
    "H"
   ],
   [
-   "1050900",
-   "Pásková Anna",
-   "TK Vyškov",
-   "H"
-  ],
-  [
    "1055789",
    "Kočíková Barbora",
    "ŽLTC Brno",
@@ -41577,12 +42281,6 @@
    "1063049",
    "Najdekrová Julie",
    "ŽLTC Brno",
-   "H"
-  ],
-  [
-   "1052923",
-   "Ryvolova Dominika",
-   "Start Brno",
    "H"
   ],
   [
@@ -41628,6 +42326,12 @@
    "H"
   ],
   [
+   "1059304",
+   "Badinová Eliška",
+   "BLTC Brno",
+   "H"
+  ],
+  [
    "1050178",
    "Smejkalová Monika",
    "TC-MJ TENIS Líšeň",
@@ -41640,33 +42344,21 @@
    "H"
   ],
   [
+   "1063377",
+   "Lušovská Natálie",
+   "Rožnovský tenisový klub",
+   "H"
+  ],
+  [
    "1059469",
    "Nejezchlebová Veronika",
    "TC-MJ TENIS Líšeň",
    "H"
   ],
   [
-   "1059304",
-   "Badinová Eliška",
-   "BLTC Brno",
-   "N"
-  ],
-  [
    "1051651",
    "Čajková Kateřina",
    "Městský tenisový klub Karviná",
-   "N"
-  ],
-  [
-   "1063377",
-   "Lušovská Natálie",
-   "Rožnovský tenisový klub",
-   "N"
-  ],
-  [
-   "1057007",
-   "Sanitráková Eva",
-   "Jiskra Otrokovice",
    "N"
   ],
   [
@@ -41691,6 +42383,12 @@
    "1042976",
    "Pytelová Michaela",
    "TK Drnovice",
+   "N"
+  ],
+  [
+   "1057284",
+   "Ševčíková Anna",
+   "TJ Sokol Dolní Lhota",
    "N"
   ],
   [
@@ -41746,6 +42444,24 @@
    "Dufková Dominika",
    "ACE Team",
    "O"
+  ],
+  [
+   "1057007",
+   "Sanitráková Eva",
+   "Jiskra Otrokovice",
+   "O"
+  ],
+  [
+   "1052923",
+   "Ryvolova Dominika",
+   "Start Brno",
+   "O"
+  ],
+  [
+   "1050900",
+   "Pásková Anna",
+   "TK Vyškov",
+   "O"
   ]
  ],
  "406029": [
@@ -41759,12 +42475,6 @@
    "1049447",
    "Stančeva Jana",
    "TJ Břevnov",
-   "H"
-  ],
-  [
-   "1058678",
-   "Šindelová Tereza",
-   "Lokomotiva Beroun",
    "H"
   ],
   [
@@ -41957,6 +42667,12 @@
    "1052508",
    "Kolářová Michaela",
    "TO Sokol Nehvizdy",
+   "O"
+  ],
+  [
+   "1058678",
+   "Šindelová Tereza",
+   "Lokomotiva Beroun",
    "O"
   ]
  ],
@@ -42648,6 +43364,12 @@
    "H"
   ],
   [
+   "1060195",
+   "Kučerová Elena",
+   "TK Zlín",
+   "H"
+  ],
+  [
    "1046452",
    "Gralton Francesca Olivia",
    "SK HIT Hradec Králové z.s.",
@@ -42710,6 +43432,12 @@
    "H"
   ],
   [
+   "1050988",
+   "Holubová Eliška",
+   "LTC Tábor 1903",
+   "H"
+  ],
+  [
    "1052872",
    "Michalcová Liliana",
    "Tenisový klub Studénka z.s.",
@@ -42731,6 +43459,12 @@
    "1045898",
    "Zaťko Melisa",
    "ŽLTC Brno",
+   "H"
+  ],
+  [
+   "1050900",
+   "Pásková Anna",
+   "TK Vyškov",
    "H"
   ],
   [
@@ -42761,12 +43495,6 @@
    "1048812",
    "Latislavová Tereza",
    "LTC VITON České Budějovice,z.s.",
-   "H"
-  ],
-  [
-   "1051066",
-   "Palečková Tereza",
-   "TK Start Praha-Topolka",
    "H"
   ],
   [
@@ -42926,6 +43654,12 @@
    "H"
   ],
   [
+   "1062622",
+   "Holejšovská Julie",
+   "I.ČLTK Praha",
+   "H"
+  ],
+  [
    "1051648",
    "Švecová Lena",
    "TK PRECHEZA Přerov o.s.",
@@ -42965,6 +43699,12 @@
    "1054649",
    "Drašarová Eliška",
    "Tenisová škola Lucie Hradecké z.s.",
+   "O"
+  ],
+  [
+   "1051066",
+   "Palečková Tereza",
+   "TK Start Praha-Topolka",
    "O"
   ]
  ],
@@ -43134,12 +43874,6 @@
    "H"
   ],
   [
-   "1060315",
-   "Vylitová Veronika Alžběta",
-   "SK Aritma Praha",
-   "H"
-  ],
-  [
    "1046707",
    "Foldová Kateřina",
    "TK Ústí n.Labem",
@@ -43155,6 +43889,18 @@
    "1047789",
    "Kasperová Tereza",
    "Pliskova Tennis Academy-Říčany",
+   "O"
+  ],
+  [
+   "1060315",
+   "Vylitová Veronika Alžběta",
+   "SK Aritma Praha",
+   "O"
+  ],
+  [
+   "1053936",
+   "Zeidlerová Elisabeth",
+   "LTK Liberec",
    "O"
   ]
  ],
@@ -43187,6 +43933,12 @@
    "1060474",
    "Ilčenko Maria Rose",
    "TSM Sokol Vysočany z.s.",
+   "H"
+  ],
+  [
+   "1060195",
+   "Kučerová Elena",
+   "TK Zlín",
    "H"
   ],
   [
@@ -43392,6 +44144,12 @@
    "H"
   ],
   [
+   "1053358",
+   "Kajerová Klára",
+   "TJ Sokol Liboc",
+   "H"
+  ],
+  [
    "1053213",
    "Volodina Sofiia (Z)",
    "TC ESO Praha z.s.",
@@ -43434,6 +44192,12 @@
    "H"
   ],
   [
+   "1070106",
+   "Suková Sophie",
+   "TC ESO Praha z.s.",
+   "H"
+  ],
+  [
    "1059469",
    "Nejezchlebová Veronika",
    "TC-MJ TENIS Líšeň",
@@ -43471,6 +44235,12 @@
   ]
  ],
  "406041": [
+  [
+   "1060113",
+   "Fabíková Nikol",
+   "SKT Frýdlant n.O.",
+   "H"
+  ],
   [
    "1048930",
    "Sedláková Denisa",
@@ -43588,9 +44358,33 @@
    "H"
   ],
   [
+   "1060113",
+   "Fabíková Nikol",
+   "SKT Frýdlant n.O.",
+   "H"
+  ],
+  [
+   "1048156",
+   "Indráková Eliška",
+   "TK DEZA Valašské Meziříčí",
+   "H"
+  ],
+  [
    "1048541",
    "Klimentová Barbora",
    "TJ Start Ostrava - Poruba, z.s.",
+   "H"
+  ],
+  [
+   "1060195",
+   "Kučerová Elena",
+   "TK Zlín",
+   "H"
+  ],
+  [
+   "1051651",
+   "Čajková Kateřina",
+   "Městský tenisový klub Karviná",
    "H"
   ],
   [
@@ -43754,6 +44548,12 @@
  ],
  "406044": [
   [
+   "1052843",
+   "Macura Nela",
+   "TK SC OSTRAVA",
+   "H"
+  ],
+  [
    "1063049",
    "Najdekrová Julie",
    "ŽLTC Brno",
@@ -43775,6 +44575,12 @@
    "1045561",
    "Horehleďová Barbora",
    "ITS Tennis Club, z.s.",
+   "H"
+  ],
+  [
+   "1044813",
+   "Gabzdylová Natálie",
+   "Tennis Hill Havířov o.s.",
    "H"
   ],
   [
@@ -43805,6 +44611,12 @@
    "1055853",
    "Bergerová Lucie",
    "SK Vítkovice 1926-Ridera, z.s.",
+   "H"
+  ],
+  [
+   "1051651",
+   "Čajková Kateřina",
+   "Městský tenisový klub Karviná",
    "H"
   ],
   [
@@ -44096,6 +44908,12 @@
    "H"
   ],
   [
+   "1053358",
+   "Kajerová Klára",
+   "TJ Sokol Liboc",
+   "H"
+  ],
+  [
    "1049447",
    "Stančeva Jana",
    "TJ Břevnov",
@@ -44141,6 +44959,12 @@
    "1064526",
    "Tomešová Andrea",
    "Slavoj Třešť",
+   "H"
+  ],
+  [
+   "1063662",
+   "Zralá Natálie",
+   "TJ Slavoj Tesla Hloubětín, z.s.",
    "H"
   ],
   [
@@ -44287,6 +45111,12 @@
    "1064808",
    "Jelínková Bára",
    "Tsport Votice o.s.",
+   "H"
+  ],
+  [
+   "1055607",
+   "Sudková Dorota",
+   "Sportovní klub LTC Modřany 2005 z.s.",
    "H"
   ],
   [
@@ -44814,6 +45644,12 @@
    "H"
   ],
   [
+   "1071542",
+   "Norisová Sofie",
+   "BLTC Brno",
+   "H"
+  ],
+  [
    "1068247",
    "Kořínková Adéla",
    "Sportcentrum Uhříněves",
@@ -45160,9 +45996,21 @@
    "H"
   ],
   [
+   "1055607",
+   "Sudková Dorota",
+   "Sportovní klub LTC Modřany 2005 z.s.",
+   "H"
+  ],
+  [
    "1060199",
    "Pokutová Petra",
    "Tenis Club Mokropsy",
+   "H"
+  ],
+  [
+   "1062622",
+   "Holejšovská Julie",
+   "I.ČLTK Praha",
    "H"
   ]
  ],
@@ -46287,6 +47135,12 @@
    "H"
   ],
   [
+   "1062824",
+   "Macháček Gabrielle",
+   "TK Letohrad",
+   "H"
+  ],
+  [
    "1062422",
    "Ševčíková Beáta",
    "TK DEZA Valašské Meziříčí",
@@ -47242,6 +48096,18 @@
    "H"
   ],
   [
+   "1056205",
+   "Zdražilová Julie",
+   "ŽLTC Brno",
+   "H"
+  ],
+  [
+   "1065153",
+   "Danielyanová Suzanne",
+   "ŽLTC Brno",
+   "H"
+  ],
+  [
    "1075255",
    "Tokošová Viktória (Z)",
    "TJ Jiskra Strážnice",
@@ -47379,6 +48245,12 @@
    "H"
   ],
   [
+   "1052947",
+   "Ulihrachová Ella",
+   "TK Sparta Praha",
+   "H"
+  ],
+  [
    "1051168",
    "Plešková Eliška",
    "LTC Mladá Boleslav z.s.",
@@ -47461,6 +48333,12 @@
    "Lajbnerová Aneta",
    "TC VITALITY Březnice",
    "H"
+  ],
+  [
+   "1046841",
+   "Klasnová Elen",
+   "TK Slavia Plzeň",
+   "H"
   ]
  ],
  "406104": [
@@ -47513,7 +48391,14 @@
    "H"
   ]
  ],
- "406105": [],
+ "406105": [
+  [
+   "1056205",
+   "Zdražilová Julie",
+   "ŽLTC Brno",
+   "H"
+  ]
+ ],
  "406106": [
   [
    "1055610",
@@ -47713,6 +48598,12 @@
    "1054635",
    "Kostková Adéla",
    "TK Havířov, z.s.",
+   "H"
+  ],
+  [
+   "1063485",
+   "Novotná Andrea",
+   "CTA Rudná",
    "H"
   ],
   [
@@ -48083,6 +48974,12 @@
    "1056948",
    "Davis Nina Elise",
    "SK Aritma Praha",
+   "H"
+  ],
+  [
+   "1060756",
+   "Rashko Daria",
+   "Sportovní klub LTC Modřany 2005 z.s.",
    "H"
   ],
   [
@@ -48631,6 +49528,12 @@
    "H"
   ],
   [
+   "1056205",
+   "Zdražilová Julie",
+   "ŽLTC Brno",
+   "H"
+  ],
+  [
    "1077250",
    "Veselá Barbora",
    "LTC VITON České Budějovice,z.s.",
@@ -48746,7 +49649,14 @@
    "H"
   ]
  ],
- "406135": [],
+ "406135": [
+  [
+   "1056205",
+   "Zdražilová Julie",
+   "ŽLTC Brno",
+   "H"
+  ]
+ ],
  "406136": [
   [
    "1045920",
@@ -49125,6 +50035,12 @@
    "H"
   ],
   [
+   "1047789",
+   "Kasperová Tereza",
+   "Pliskova Tennis Academy-Říčany",
+   "H"
+  ],
+  [
    "1048156",
    "Indráková Eliška",
    "TK DEZA Valašské Meziříčí",
@@ -49379,7 +50295,56 @@
    "H"
   ]
  ],
- "406150": [],
+ "406150": [
+  [
+   "1068451",
+   "Skopcová Laura",
+   "TK Sport Kolovraty",
+   "H"
+  ],
+  [
+   "1068450",
+   "Bohdanová Julie",
+   "TK Sport Kolovraty",
+   "H"
+  ],
+  [
+   "1071049",
+   "Klusáková Barbora",
+   "TK Sport Kolovraty",
+   "H"
+  ],
+  [
+   "1068456",
+   "Hobzová Magdalena",
+   "TK Sport Kolovraty",
+   "H"
+  ],
+  [
+   "1077059",
+   "Saláková Tereza",
+   "TK Sport Kolovraty",
+   "H"
+  ],
+  [
+   "1067932",
+   "Antošová Anna",
+   "TK Sport Kolovraty",
+   "H"
+  ],
+  [
+   "1078109",
+   "Luňáčková Laura",
+   "TK Sport Kolovraty",
+   "H"
+  ],
+  [
+   "1070975",
+   "Břusková Anna",
+   "TK Sport Kolovraty",
+   "H"
+  ]
+ ],
  "406151": [
   [
    "1055479",
@@ -49681,6 +50646,12 @@
  ],
  "406160": [],
  "406700": [
+  [
+   "1045153",
+   "Benáčková Veronika",
+   "TC ESO Praha z.s.",
+   "H"
+  ],
   [
    "1039823",
    "Irahola Natalie Blanca",
@@ -55348,6 +56319,12 @@
    "H"
   ],
   [
+   "1058089",
+   "Gorecký Pavel Levi",
+   "I.ČLTK Praha",
+   "H"
+  ],
+  [
    "1061336",
    "Fuciman Michal",
    "TK SC OSTRAVA",
@@ -55390,21 +56367,9 @@
    "H"
   ],
   [
-   "1057621",
-   "Gajdica Robin",
-   "SK Vitality Slezsko o.s.",
-   "H"
-  ],
-  [
    "1067161",
    "Molata Boris",
    "TK Slavia Orlová",
-   "H"
-  ],
-  [
-   "1067499",
-   "Kořínek Radim",
-   "TK SC OSTRAVA",
    "H"
   ],
   [
@@ -55453,12 +56418,6 @@
    "1058433",
    "Schachl Daniel",
    "TJ Zbrojovka Vsetín",
-   "H"
-  ],
-  [
-   "1071265",
-   "Tyralík Sebastian",
-   "TK Hlučín",
    "H"
   ],
   [
@@ -55528,9 +56487,21 @@
    "O"
   ],
   [
-   "1058089",
-   "Gorecký Pavel Levi",
-   "I.ČLTK Praha",
+   "1071265",
+   "Tyralík Sebastian",
+   "TK Hlučín",
+   "O"
+  ],
+  [
+   "1067499",
+   "Kořínek Radim",
+   "TK SC OSTRAVA",
+   "O"
+  ],
+  [
+   "1057621",
+   "Gajdica Robin",
+   "SK Vitality Slezsko o.s.",
    "O"
   ]
  ],
@@ -55664,12 +56635,6 @@
    "H"
   ],
   [
-   "1063811",
-   "Dobřický Jan",
-   "TK Čáslav",
-   "H"
-  ],
-  [
    "1052640",
    "Krudewig Jan",
    "TK SLOVANKA Č. Lípa",
@@ -55728,6 +56693,12 @@
    "Duňka Tobiáš",
    "TK Břízky Jablonec n.Nis.",
    "O"
+  ],
+  [
+   "1063811",
+   "Dobřický Jan",
+   "TK Čáslav",
+   "O"
   ]
  ],
  "506036": [
@@ -55747,6 +56718,12 @@
    "1061788",
    "Derfl Benjamin",
    "Sokol Čimice",
+   "H"
+  ],
+  [
+   "1065893",
+   "Gothard Tobias",
+   "TJ Radlice z.s.",
    "H"
   ],
   [
@@ -55789,6 +56766,18 @@
    "1061733",
    "Tůma Jiří",
    "TK SPORTCENTRUM Mladá Boleslav",
+   "H"
+  ],
+  [
+   "1068218",
+   "Stichenwirth Jakub",
+   "TK Písek",
+   "H"
+  ],
+  [
+   "1064692",
+   "Pešek Jaroslav",
+   "TK Sparta Praha",
    "H"
   ],
   [
@@ -55867,6 +56856,12 @@
    "1069133",
    "Agis Ricardo",
    "Sportovní klub LTC Modřany 2005 z.s.",
+   "H"
+  ],
+  [
+   "1068080",
+   "Fischer Ben (Z)",
+   "ČTS - klub",
    "H"
   ],
   [
@@ -56266,6 +57261,12 @@
    "H"
   ],
   [
+   "1060770",
+   "Šetina Viktor",
+   "Sportovní klub LTC Modřany 2005 z.s.",
+   "H"
+  ],
+  [
    "1066812",
    "Kovář Martin",
    "Pála Vízner Tennis z.s.",
@@ -56540,12 +57541,6 @@
    "H"
   ],
   [
-   "1055716",
-   "Mrázek Albert",
-   "TC Brno.",
-   "H"
-  ],
-  [
    "1068021",
    "Bernas Eduard",
    "Sportovní klub LTC Modřany 2005 z.s.",
@@ -56561,6 +57556,12 @@
    "1056319",
    "Hartman Sebastien",
    "TK Holice",
+   "H"
+  ],
+  [
+   "1067579",
+   "Swiecicki Michal (Z)",
+   "Lokomotiva Trutnov",
    "H"
   ],
   [
@@ -56597,6 +57598,12 @@
    "1062279",
    "Malík David Ervín",
    "LTC Litvínov",
+   "O"
+  ],
+  [
+   "1055716",
+   "Mrázek Albert",
+   "TC Brno.",
    "O"
   ]
  ],
@@ -56653,12 +57660,6 @@
    "1056208",
    "Ječmínek Tobiáš",
    "Sportovní klub LTC Modřany 2005 z.s.",
-   "H"
-  ],
-  [
-   "1059461",
-   "Stalčík Jakub",
-   "TENIS SLOVÁCKO z.s.",
    "H"
   ],
   [
@@ -56756,13 +57757,31 @@
    "Maťunin Danil",
    "I.ČLTK Praha",
    "O"
+  ],
+  [
+   "1059461",
+   "Stalčík Jakub",
+   "TENIS SLOVÁCKO z.s.",
+   "O"
   ]
  ],
  "506044": [
   [
-   "1064982",
-   "Bottereau Alexander",
-   "Tenisová škola Lucie Hradecké z.s.",
+   "1064733",
+   "Chaloupka Jakub",
+   "TK Louny",
+   "H"
+  ],
+  [
+   "1055716",
+   "Mrázek Albert",
+   "TC Brno.",
+   "H"
+  ],
+  [
+   "1066576",
+   "Kozler Michal",
+   "TCD Donovalská",
    "H"
   ],
   [
@@ -56814,6 +57833,12 @@
    "H"
   ],
   [
+   "1064645",
+   "Rudenko Maksim",
+   "TK Kunštát",
+   "H"
+  ],
+  [
    "1060824",
    "Janouš Theodor",
    "Sportovní klub LTC Modřany 2005 z.s.",
@@ -56862,6 +57887,12 @@
    "H"
   ],
   [
+   "1060770",
+   "Šetina Viktor",
+   "Sportovní klub LTC Modřany 2005 z.s.",
+   "H"
+  ],
+  [
    "1074946",
    "Medovič Oliver",
    "CTA Rudná",
@@ -56877,6 +57908,12 @@
    "1064626",
    "Rexhaj Sebastian",
    "TC Dvůr Králové, z.s.",
+   "O"
+  ],
+  [
+   "1064982",
+   "Bottereau Alexander",
+   "Tenisová škola Lucie Hradecké z.s.",
    "O"
   ]
  ],
@@ -57028,6 +58065,18 @@
    "H"
   ],
   [
+   "1063035",
+   "Železný Jiří",
+   "Tenisová škola Lucie Hradecké z.s.",
+   "H"
+  ],
+  [
+   "1057891",
+   "Rezek Jan",
+   "TK Spartak Jihlava",
+   "H"
+  ],
+  [
    "1063398",
    "Loudát Antonín",
    "LTC Humpolec",
@@ -57134,8 +58183,8 @@
    "H"
   ],
   [
-   "1064982",
-   "Bottereau Alexander",
+   "1063035",
+   "Železný Jiří",
    "Tenisová škola Lucie Hradecké z.s.",
    "H"
   ],
@@ -57174,9 +58223,21 @@
    "Wachtel Viliam",
    "TK AGROFERT Prostějov",
    "H"
+  ],
+  [
+   "1064982",
+   "Bottereau Alexander",
+   "Tenisová škola Lucie Hradecké z.s.",
+   "O"
   ]
  ],
  "506049": [
+  [
+   "1064733",
+   "Chaloupka Jakub",
+   "TK Louny",
+   "H"
+  ],
   [
    "1061255",
    "Foltán Jonáš",
@@ -57184,15 +58245,15 @@
    "H"
   ],
   [
-   "1064982",
-   "Bottereau Alexander",
-   "Tenisová škola Lucie Hradecké z.s.",
-   "H"
-  ],
-  [
    "1065123",
    "Dřímal Tomáš",
    "TK Rynholec",
+   "H"
+  ],
+  [
+   "1063035",
+   "Železný Jiří",
+   "Tenisová škola Lucie Hradecké z.s.",
    "H"
   ],
   [
@@ -57296,6 +58357,18 @@
    "Čermák Jakub",
    "TJ Radlice z.s.",
    "H"
+  ],
+  [
+   "1060770",
+   "Šetina Viktor",
+   "Sportovní klub LTC Modřany 2005 z.s.",
+   "H"
+  ],
+  [
+   "1064982",
+   "Bottereau Alexander",
+   "Tenisová škola Lucie Hradecké z.s.",
+   "O"
   ]
  ],
  "506050": [
@@ -57306,8 +58379,14 @@
    "H"
   ],
   [
-   "1064982",
-   "Bottereau Alexander",
+   "1066576",
+   "Kozler Michal",
+   "TCD Donovalská",
+   "H"
+  ],
+  [
+   "1063035",
+   "Železný Jiří",
    "Tenisová škola Lucie Hradecké z.s.",
    "H"
   ],
@@ -57378,6 +58457,12 @@
    "H"
   ],
   [
+   "1068475",
+   "Svoboda Karel Leonard",
+   "TK Písnice",
+   "H"
+  ],
+  [
    "1066496",
    "Cháb Martin",
    "TK Sparta Praha",
@@ -57400,15 +58485,21 @@
    "Kozák Jan",
    "Tenisový klub Benátky nad Jizerou",
    "H"
+  ],
+  [
+   "1060770",
+   "Šetina Viktor",
+   "Sportovní klub LTC Modřany 2005 z.s.",
+   "H"
+  ],
+  [
+   "1064982",
+   "Bottereau Alexander",
+   "Tenisová škola Lucie Hradecké z.s.",
+   "O"
   ]
  ],
  "506051": [
-  [
-   "1075132",
-   "Smetana Radek (Z)",
-   "TJ Jiskra Strážnice",
-   "H"
-  ],
   [
    "1066601",
    "Zapletal Jiří",
@@ -57431,6 +58522,12 @@
    "1073494",
    "Bergman Max",
    "TK Zlín",
+   "H"
+  ],
+  [
+   "1068537",
+   "Panáček Matyáš",
+   "TENIS SLOVÁCKO z.s.",
    "H"
   ],
   [
@@ -57510,6 +58607,12 @@
    "Novák Adam",
    "LTC Humpolec",
    "H"
+  ],
+  [
+   "1075132",
+   "Smetana Radek (Z)",
+   "TJ Jiskra Strážnice",
+   "O"
   ]
  ],
  "506052": [
@@ -57630,6 +58733,12 @@
    "H"
   ],
   [
+   "1069790",
+   "Kočica Stanislav",
+   "TK Drnovice",
+   "H"
+  ],
+  [
    "1065019",
    "Špringr Jan",
    "TCD Donovalská",
@@ -57721,6 +58830,12 @@
    "1067499",
    "Kořínek Radim",
    "TK SC OSTRAVA",
+   "H"
+  ],
+  [
+   "1075132",
+   "Smetana Radek (Z)",
+   "TJ Jiskra Strážnice",
    "H"
   ],
   [
@@ -57888,6 +59003,12 @@
    "H"
   ],
   [
+   "1054380",
+   "Venc Adam",
+   "LTC Humpolec",
+   "H"
+  ],
+  [
    "1061188",
    "Janda Marek",
    "TENIS-CENTRUM DTJ HK",
@@ -57906,9 +59027,21 @@
    "H"
   ],
   [
+   "1061190",
+   "Dušek Filip",
+   "TENIS-CENTRUM DTJ HK",
+   "H"
+  ],
+  [
    "1056319",
    "Hartman Sebastien",
    "TK Holice",
+   "H"
+  ],
+  [
+   "1062279",
+   "Malík David Ervín",
+   "LTC Litvínov",
    "H"
   ],
   [
@@ -58064,15 +59197,15 @@
  ],
  "506063": [
   [
-   "1063190",
-   "Vlasák Vladimír",
-   "TopTennis Xaverov s.r.o.",
-   "H"
-  ],
-  [
    "1056319",
    "Hartman Sebastien",
    "TK Holice",
+   "H"
+  ],
+  [
+   "1063811",
+   "Dobřický Jan",
+   "TK Čáslav",
    "H"
   ],
   [
@@ -58110,6 +59243,12 @@
    "Bičiště Tadeáš",
    "TJ Lázně Bělohrad",
    "H"
+  ],
+  [
+   "1063190",
+   "Vlasák Vladimír",
+   "TopTennis Xaverov s.r.o.",
+   "O"
   ]
  ],
  "506064": [
@@ -58279,6 +59418,12 @@
    "1074040",
    "Guzmický Dominik (Z)",
    "CTA Rudná",
+   "H"
+  ],
+  [
+   "1063716",
+   "Kochman Tomáš",
+   "LTK Klatovy",
    "H"
   ],
   [
@@ -58514,6 +59659,12 @@
    "H"
   ],
   [
+   "1055631",
+   "Kačín Lukáš",
+   "TK Sparta Praha",
+   "H"
+  ],
+  [
    "1058089",
    "Gorecký Pavel Levi",
    "I.ČLTK Praha",
@@ -58647,6 +59798,12 @@
    "1069001",
    "Hejduk Šimon",
    "TK Choceň",
+   "H"
+  ],
+  [
+   "1071503",
+   "Loužil Mikoláš",
+   "TC ESO Praha z.s.",
    "H"
   ],
   [
@@ -58828,6 +59985,12 @@
    "H"
   ],
   [
+   "1068620",
+   "Křepinský František",
+   "SK HIT Hradec Králové z.s.",
+   "H"
+  ],
+  [
    "1074505",
    "Paszkiewicz Patryk (Z)",
    "TK Náchod",
@@ -58988,6 +60151,12 @@
    "H"
   ],
   [
+   "1063811",
+   "Dobřický Jan",
+   "TK Čáslav",
+   "H"
+  ],
+  [
    "1068346",
    "Joch Patrik",
    "CTA Rudná",
@@ -59040,15 +60209,15 @@
    "H"
   ],
   [
-   "1056333",
-   "Mertl David",
-   "TK Lokomotiva Plzeň z.s.",
-   "H"
-  ],
-  [
    "1065123",
    "Dřímal Tomáš",
    "TK Rynholec",
+   "O"
+  ],
+  [
+   "1056333",
+   "Mertl David",
+   "TK Lokomotiva Plzeň z.s.",
    "O"
   ]
  ],
@@ -59073,6 +60242,18 @@
   ]
  ],
  "506079": [
+  [
+   "1064567",
+   "Sacher Tobias",
+   "TCG Karlovy Vary",
+   "H"
+  ],
+  [
+   "1056333",
+   "Mertl David",
+   "TK Lokomotiva Plzeň z.s.",
+   "H"
+  ],
   [
    "1062466",
    "Hanuš Viktor",
@@ -59161,6 +60342,12 @@
    "H"
   ],
   [
+   "1074033",
+   "Novák Adam",
+   "LTC Humpolec",
+   "H"
+  ],
+  [
    "1073533",
    "Čermák Jakub",
    "TJ Radlice z.s.",
@@ -59219,12 +60406,6 @@
    "H"
   ],
   [
-   "1067390",
-   "Raška Luděk",
-   "Pašťa tenis, z.s.",
-   "H"
-  ],
-  [
    "1067499",
    "Kořínek Radim",
    "TK SC OSTRAVA",
@@ -59245,12 +60426,6 @@
   [
    "1066601",
    "Zapletal Jiří",
-   "TENIS SLOVÁCKO z.s.",
-   "H"
-  ],
-  [
-   "1064085",
-   "Hegr Martin",
    "TENIS SLOVÁCKO z.s.",
    "H"
   ],
@@ -59295,6 +60470,18 @@
    "Kosek Michal",
    "TENIS SLOVÁCKO z.s.",
    "H"
+  ],
+  [
+   "1064085",
+   "Hegr Martin",
+   "TENIS SLOVÁCKO z.s.",
+   "O"
+  ],
+  [
+   "1067390",
+   "Raška Luděk",
+   "Pašťa tenis, z.s.",
+   "O"
   ]
  ],
  "506084": [
@@ -59400,6 +60587,12 @@
    "1078069",
    "Popov Alexandr",
    "Sportcentrum Uhříněves",
+   "H"
+  ],
+  [
+   "1074033",
+   "Novák Adam",
+   "LTC Humpolec",
    "H"
   ]
  ],
@@ -59625,6 +60818,12 @@
  ],
  "506091": [
   [
+   "1054380",
+   "Venc Adam",
+   "LTC Humpolec",
+   "H"
+  ],
+  [
    "1064982",
    "Bottereau Alexander",
    "Tenisová škola Lucie Hradecké z.s.",
@@ -59692,6 +60891,12 @@
    "1064982",
    "Bottereau Alexander",
    "Tenisová škola Lucie Hradecké z.s.",
+   "H"
+  ],
+  [
+   "1056333",
+   "Mertl David",
+   "TK Lokomotiva Plzeň z.s.",
    "H"
   ],
   [
@@ -59929,6 +61134,12 @@
    "H"
   ],
   [
+   "1055631",
+   "Kačín Lukáš",
+   "TK Sparta Praha",
+   "H"
+  ],
+  [
    "1058089",
    "Gorecký Pavel Levi",
    "I.ČLTK Praha",
@@ -59956,6 +61167,12 @@
    "1064772",
    "Knybel Matyáš",
    "TK Havířov, z.s.",
+   "H"
+  ],
+  [
+   "1057621",
+   "Gajdica Robin",
+   "SK Vitality Slezsko o.s.",
    "H"
   ],
   [
@@ -60008,6 +61225,12 @@
    "1056319",
    "Hartman Sebastien",
    "TK Holice",
+   "H"
+  ],
+  [
+   "1068620",
+   "Křepinský František",
+   "SK HIT Hradec Králové z.s.",
    "H"
   ]
  ],
@@ -60076,6 +61299,12 @@
    "1055544",
    "Haišman Jaroslav Václav",
    "TK Lokomotiva Plzeň z.s.",
+   "H"
+  ],
+  [
+   "1069798",
+   "Sobotka Igor",
+   "TK Drnovice",
    "H"
   ],
   [
@@ -60364,6 +61593,18 @@
    "H"
   ],
   [
+   "1055631",
+   "Kačín Lukáš",
+   "TK Sparta Praha",
+   "H"
+  ],
+  [
+   "1058089",
+   "Gorecký Pavel Levi",
+   "I.ČLTK Praha",
+   "H"
+  ],
+  [
    "1058423",
    "Šípek Šimon",
    "TJ TO Sokol Stará Bělá",
@@ -60385,6 +61626,12 @@
    "1064772",
    "Knybel Matyáš",
    "TK Havířov, z.s.",
+   "H"
+  ],
+  [
+   "1057621",
+   "Gajdica Robin",
+   "SK Vitality Slezsko o.s.",
    "H"
   ],
   [
@@ -60994,6 +62241,12 @@
    "H"
   ],
   [
+   "1064626",
+   "Rexhaj Sebastian",
+   "TC Dvůr Králové, z.s.",
+   "H"
+  ],
+  [
    "1052643",
    "Krejčí Karel",
    "TC Dvůr Králové, z.s.",
@@ -61247,6 +62500,12 @@
  ],
  "506130": [
   [
+   "1068620",
+   "Křepinský František",
+   "SK HIT Hradec Králové z.s.",
+   "H"
+  ],
+  [
    "1052643",
    "Krejčí Karel",
    "TC Dvůr Králové, z.s.",
@@ -61256,6 +62515,12 @@
    "1072357",
    "Tovara Matyáš",
    "SK HIT Hradec Králové z.s.",
+   "H"
+  ],
+  [
+   "1074946",
+   "Medovič Oliver",
+   "CTA Rudná",
    "H"
   ]
  ],
@@ -61557,6 +62822,12 @@
    "1064772",
    "Knybel Matyáš",
    "TK Havířov, z.s.",
+   "H"
+  ],
+  [
+   "1057621",
+   "Gajdica Robin",
+   "SK Vitality Slezsko o.s.",
    "H"
   ],
   [
@@ -61888,6 +63159,12 @@
    "1061386",
    "Hrbek Filip",
    "LTC Humpolec",
+   "H"
+  ],
+  [
+   "1068620",
+   "Křepinský František",
+   "SK HIT Hradec Králové z.s.",
    "H"
   ],
   [
@@ -62479,6 +63756,12 @@
    "1061345",
    "Kováč Jiří",
    "TK SC OSTRAVA",
+   "H"
+  ],
+  [
+   "1055631",
+   "Kačín Lukáš",
+   "TK Sparta Praha",
    "H"
   ],
   [
@@ -64159,7 +65442,7 @@
   [
    "1059244",
    "Hloušová Julie",
-   "TK Pernštýn 1897 Pardubice",
+   "LTC Pardubice",
    "O"
   ],
   [
@@ -64853,7 +66136,7 @@
   [
    "1059244",
    "Hloušová Julie",
-   "TK Pernštýn 1897 Pardubice",
+   "LTC Pardubice",
    "H"
   ],
   [
@@ -65259,7 +66542,7 @@
   [
    "1059244",
    "Hloušová Julie",
-   "TK Pernštýn 1897 Pardubice",
+   "LTC Pardubice",
    "H"
   ],
   [
@@ -68003,7 +69286,7 @@
   [
    "1059244",
    "Hloušová Julie",
-   "TK Pernštýn 1897 Pardubice",
+   "LTC Pardubice",
    "H"
   ],
   [
@@ -69051,12 +70334,6 @@
    "N"
   ],
   [
-   "1071125",
-   "Bartošková Edita (Z)",
-   "TENIS SLOVÁCKO z.s.",
-   "N"
-  ],
-  [
    "1072887",
    "Hadidom Naomi (Z)",
    "ŽLTC Brno",
@@ -69163,19 +70440,11 @@
    "Danihelová Ela (Z)",
    "Sokol Lanžhot",
    "O"
-  ]
- ],
- "606035": [
-  [
-   "1062481",
-   "Ouřetská Radka",
-   "TK Choceň",
-   "H"
   ],
   [
-   "1059615",
-   "Miklíková Ella",
-   "TK Kunštát",
+   "1071125",
+   "Bartošková Edita (Z)",
+   "TENIS SLOVÁCKO z.s.",
    "O"
   ]
  ],
@@ -69214,12 +70483,6 @@
    "1058296",
    "Čecháková Nell",
    "TK PRECHEZA Přerov o.s.",
-   "H"
-  ],
-  [
-   "1058648",
-   "Kostková Kateřina",
-   "TK Havířov, z.s.",
    "H"
   ],
   [
@@ -69262,12 +70525,6 @@
    "1069376",
    "Záleská Elen",
    "TK Opava",
-   "H"
-  ],
-  [
-   "1063135",
-   "Boot Nathalia",
-   "TK Na Dolině o.s.",
    "H"
   ],
   [
@@ -69341,6 +70598,18 @@
    "Vránová Adriana",
    "TC Austerlitz",
    "O"
+  ],
+  [
+   "1058648",
+   "Kostková Kateřina",
+   "TK Havířov, z.s.",
+   "O"
+  ],
+  [
+   "1063135",
+   "Boot Nathalia",
+   "TK Na Dolině o.s.",
+   "O"
   ]
  ],
  "606037": [
@@ -69369,6 +70638,12 @@
    "H"
   ],
   [
+   "1064002",
+   "Repšová Gabriela",
+   "LTK Liberec",
+   "H"
+  ],
+  [
    "1062096",
    "Šalatová Viktorie",
    "LTC Panorama Teplice",
@@ -69378,12 +70653,6 @@
    "1061335",
    "Dvořaková Barbora",
    "Tenisový klub Benátky nad Jizerou",
-   "H"
-  ],
-  [
-   "1068999",
-   "Urbanová Viktorie",
-   "TK Most",
    "H"
   ],
   [
@@ -69469,6 +70738,12 @@
    "Holanová Sofie",
    "Pliskova Tennis Academy-Říčany",
    "O"
+  ],
+  [
+   "1068999",
+   "Urbanová Viktorie",
+   "TK Most",
+   "O"
   ]
  ],
  "606038": [
@@ -69487,7 +70762,7 @@
   [
    "1059244",
    "Hloušová Julie",
-   "TK Pernštýn 1897 Pardubice",
+   "LTC Pardubice",
    "H"
   ],
   [
@@ -69571,6 +70846,12 @@
    "H"
   ],
   [
+   "1062336",
+   "Starnovská Lucie",
+   "TJ TK Neratovice",
+   "H"
+  ],
+  [
    "1051907",
    "Mindžaková Julie",
    "TK Horní Měcholupy",
@@ -69580,18 +70861,6 @@
    "1067948",
    "Květoňová Kristýna",
    "SK Újezd Praha 4, z.s.",
-   "H"
-  ],
-  [
-   "1074225",
-   "Afanasyeva Angelina",
-   "TO Bohemians Praha",
-   "H"
-  ],
-  [
-   "1062789",
-   "Lehnerová Nikol",
-   "TJ Radlice z.s.",
    "H"
   ],
   [
@@ -69658,12 +70927,6 @@
    "1059487",
    "Křížová Alexandria",
    "TK Slavia Plzeň",
-   "O"
-  ],
-  [
-   "1062336",
-   "Starnovská Lucie",
-   "TJ TK Neratovice",
    "O"
   ],
   [
@@ -69779,6 +71042,18 @@
    "Dvořáková Anna",
    "SK Matchball Česká Lípa",
    "O"
+  ],
+  [
+   "1062789",
+   "Lehnerová Nikol",
+   "TJ Radlice z.s.",
+   "O"
+  ],
+  [
+   "1074225",
+   "Afanasyeva Angelina",
+   "TO Bohemians Praha",
+   "O"
   ]
  ],
  "606040": [
@@ -69792,6 +71067,12 @@
    "1059571",
    "Hakrová Elen",
    "Tenis Klub Strakonice, spolek",
+   "H"
+  ],
+  [
+   "1061076",
+   "Vrbatova Lilian",
+   "LTC VITON České Budějovice,z.s.",
    "H"
   ],
   [
@@ -69858,6 +71139,12 @@
    "1063980",
    "Matějková Alice",
    "TJ LTC Poděbrady",
+   "H"
+  ],
+  [
+   "1072406",
+   "Pavlíková Eliška",
+   "TGC Kunratice",
    "H"
   ],
   [
@@ -70049,6 +71336,12 @@
    "H"
   ],
   [
+   "1065527",
+   "Havlíková Marie",
+   "TCG Karlovy Vary",
+   "H"
+  ],
+  [
    "1061734",
    "Lavičková Anna",
    "Tenisklub Cheb",
@@ -70114,12 +71407,6 @@
    "1056475",
    "Kovandová Veronika",
    "TK Sparta Praha",
-   "H"
-  ],
-  [
-   "1070177",
-   "Molová Jessika",
-   "TK Turnov",
    "H"
   ],
   [
@@ -70229,9 +71516,27 @@
    "Rohozina Ahniia (Z)",
    "Tempo Praha",
    "O"
+  ],
+  [
+   "1070177",
+   "Molová Jessika",
+   "TK Turnov",
+   "O"
   ]
  ],
  "606044": [
+  [
+   "1060581",
+   "Kůsová Anna",
+   "TJ Brno-Komín",
+   "H"
+  ],
+  [
+   "1055919",
+   "Jurčíková Veronika",
+   "TK Znojmo",
+   "H"
+  ],
   [
    "1062352",
    "Vyžralová Viktorie",
@@ -70281,15 +71586,15 @@
    "H"
   ],
   [
-   "1069908",
-   "Minaříková Anna",
-   "Tenisový klub Mníšek",
-   "H"
-  ],
-  [
    "1059013",
    "Sedláčková Karla",
    "RAPID PLZEŇ TENIS z.s.",
+   "H"
+  ],
+  [
+   "1069663",
+   "Mottlová Sabina",
+   "LTC Tábor 1903",
    "H"
   ],
   [
@@ -70399,9 +71704,21 @@
    "Hlaváčková Johana",
    "TK Slavia Plzeň",
    "O"
+  ],
+  [
+   "1069908",
+   "Minaříková Anna",
+   "Tenisový klub Mníšek",
+   "O"
   ]
  ],
  "606045": [
+  [
+   "1060581",
+   "Kůsová Anna",
+   "TJ Brno-Komín",
+   "H"
+  ],
   [
    "1056878",
    "Hrušková Magdaléna",
@@ -70427,12 +71744,6 @@
    "H"
   ],
   [
-   "1069908",
-   "Minaříková Anna",
-   "Tenisový klub Mníšek",
-   "H"
-  ],
-  [
    "1067212",
    "Trnečková Anna",
    "TK Olymp Praha",
@@ -70451,15 +71762,15 @@
    "H"
   ],
   [
-   "1060869",
-   "Hugová Karolína",
-   "Sportovní klub LTC Modřany 2005 z.s.",
+   "1069663",
+   "Mottlová Sabina",
+   "LTC Tábor 1903",
    "H"
   ],
   [
-   "1061335",
-   "Dvořaková Barbora",
-   "Tenisový klub Benátky nad Jizerou",
+   "1060869",
+   "Hugová Karolína",
+   "Sportovní klub LTC Modřany 2005 z.s.",
    "H"
   ],
   [
@@ -70521,6 +71832,18 @@
    "Kovandová Veronika",
    "TK Sparta Praha",
    "O"
+  ],
+  [
+   "1061335",
+   "Dvořaková Barbora",
+   "Tenisový klub Benátky nad Jizerou",
+   "O"
+  ],
+  [
+   "1069908",
+   "Minaříková Anna",
+   "Tenisový klub Mníšek",
+   "O"
   ]
  ],
  "606046": [
@@ -70540,6 +71863,12 @@
    "1055863",
    "Blažejová Nela",
    "TC BORS CLUB",
+   "H"
+  ],
+  [
+   "1053936",
+   "Zeidlerová Elisabeth",
+   "LTK Liberec",
    "H"
   ],
   [
@@ -70615,6 +71944,12 @@
    "H"
   ],
   [
+   "1060581",
+   "Kůsová Anna",
+   "TJ Brno-Komín",
+   "H"
+  ],
+  [
    "1067377",
    "Herma Julia (Z)",
    "SK Vitality Slezsko o.s.",
@@ -70623,6 +71958,12 @@
   [
    "1057328",
    "Klementová Veronika",
+   "TENIS-CENTRUM DTJ HK",
+   "H"
+  ],
+  [
+   "1056644",
+   "Janouchová Nikola",
    "TENIS-CENTRUM DTJ HK",
    "H"
   ],
@@ -70713,7 +72054,7 @@
   [
    "1059244",
    "Hloušová Julie",
-   "TK Pernštýn 1897 Pardubice",
+   "LTC Pardubice",
    "H"
   ],
   [
@@ -70744,12 +72085,6 @@
    "1059723",
    "Nettlová Ema",
    "Sportovní klub LTC Modřany 2005 z.s.",
-   "O"
-  ],
-  [
-   "1060581",
-   "Kůsová Anna",
-   "TJ Brno-Komín",
    "O"
   ],
   [
@@ -70853,12 +72188,6 @@
    "H"
   ],
   [
-   "1055663",
-   "Felux Elizabeth",
-   "TK PRECHEZA Přerov o.s.",
-   "H"
-  ],
-  [
    "1059985",
    "Freylichová Aneta",
    "SK HIT Hradec Králové z.s.",
@@ -70901,9 +72230,9 @@
    "H"
   ],
   [
-   "1059746",
-   "Poulíčková Sofie",
-   "Tenisová škola Lucie Hradecké z.s.",
+   "1060581",
+   "Kůsová Anna",
+   "TJ Brno-Komín",
    "H"
   ],
   [
@@ -70934,12 +72263,6 @@
    "1058267",
    "Holanová Sofie",
    "Pliskova Tennis Academy-Říčany",
-   "H"
-  ],
-  [
-   "1055919",
-   "Jurčíková Veronika",
-   "TK Znojmo",
    "H"
   ],
   [
@@ -71073,6 +72396,24 @@
    "Válková Hana",
    "TCEN Hrádek nad Nisou",
    "O"
+  ],
+  [
+   "1055919",
+   "Jurčíková Veronika",
+   "TK Znojmo",
+   "O"
+  ],
+  [
+   "1055663",
+   "Felux Elizabeth",
+   "TK PRECHEZA Přerov o.s.",
+   "O"
+  ],
+  [
+   "1059746",
+   "Poulíčková Sofie",
+   "Tenisová škola Lucie Hradecké z.s.",
+   "O"
   ]
  ],
  "606049": [
@@ -71113,15 +72454,9 @@
    "H"
   ],
   [
-   "1069908",
-   "Minaříková Anna",
-   "Tenisový klub Mníšek",
-   "H"
-  ],
-  [
    "1059244",
    "Hloušová Julie",
-   "TK Pernštýn 1897 Pardubice",
+   "LTC Pardubice",
    "H"
   ],
   [
@@ -71134,6 +72469,12 @@
    "1065311",
    "Martincová Nicol",
    "TK Sokolov",
+   "H"
+  ],
+  [
+   "1069663",
+   "Mottlová Sabina",
+   "LTC Tábor 1903",
    "H"
   ],
   [
@@ -71236,6 +72577,12 @@
    "1060422",
    "Podškubková Alžběta",
    "SK HAMR, z.s.",
+   "O"
+  ],
+  [
+   "1069908",
+   "Minaříková Anna",
+   "Tenisový klub Mníšek",
    "O"
   ]
  ],
@@ -71671,6 +73018,12 @@
    "H"
   ],
   [
+   "1071331",
+   "Minaříková Adéla",
+   "Sportcentrum Uhříněves",
+   "H"
+  ],
+  [
    "1063980",
    "Matějková Alice",
    "TJ LTC Poděbrady",
@@ -71733,6 +73086,12 @@
    "H"
   ],
   [
+   "1066532",
+   "Kováčová Kamila",
+   "SK Tenis Tišnov",
+   "H"
+  ],
+  [
    "1066708",
    "Vondráčková Dominika",
    "Tenisový klub Benátky nad Jizerou",
@@ -71742,6 +73101,12 @@
    "1066484",
    "Beli Christina",
    "TK PRECHEZA Přerov o.s.",
+   "H"
+  ],
+  [
+   "1063955",
+   "Vlčková Sofie",
+   "TC Brno.",
    "H"
   ],
   [
@@ -71825,9 +73190,9 @@
    "H"
   ],
   [
-   "1064570",
-   "Hybnerová Kristýna",
-   "TCG Karlovy Vary",
+   "1069908",
+   "Minaříková Anna",
+   "Tenisový klub Mníšek",
    "H"
   ],
   [
@@ -71846,12 +73211,6 @@
    "1077217",
    "Ugliano Valeria",
    "Pliskova Tennis Academy-Říčany",
-   "H"
-  ],
-  [
-   "1074225",
-   "Afanasyeva Angelina",
-   "TO Bohemians Praha",
    "H"
   ],
   [
@@ -71876,6 +73235,18 @@
    "1050887",
    "Vránová Štěpánka",
    "TENIS-CENTRUM DTJ HK",
+   "O"
+  ],
+  [
+   "1064570",
+   "Hybnerová Kristýna",
+   "TCG Karlovy Vary",
+   "O"
+  ],
+  [
+   "1074225",
+   "Afanasyeva Angelina",
+   "TO Bohemians Praha",
    "O"
   ]
  ],
@@ -71929,12 +73300,6 @@
    "H"
   ],
   [
-   "1061974",
-   "Martinková Lucie",
-   "TK Kyjov",
-   "H"
-  ],
-  [
    "1063265",
    "Pivodová Anita",
    "TK PRECHEZA Přerov o.s.",
@@ -71956,6 +73321,12 @@
    "1075255",
    "Tokošová Viktória (Z)",
    "TJ Jiskra Strážnice",
+   "O"
+  ],
+  [
+   "1061974",
+   "Martinková Lucie",
+   "TK Kyjov",
    "O"
   ]
  ],
@@ -72065,6 +73436,12 @@
    "H"
   ],
   [
+   "1066416",
+   "Karlíková Ema",
+   "Tenis klub Nýrsko",
+   "H"
+  ],
+  [
    "1058156",
    "Tománková Beáta",
    "TK Zlín",
@@ -72152,6 +73529,12 @@
    "1071599",
    "Luciaková Nina (Z)",
    "SKT Frýdlant n.O.",
+   "H"
+  ],
+  [
+   "1074822",
+   "Janotková Lilien (Z)",
+   "TENIS SLOVÁCKO z.s.",
    "H"
   ],
   [
@@ -72390,6 +73773,12 @@
    "1060584",
    "Juřičková Dominika",
    "TJ Brno-Komín",
+   "H"
+  ],
+  [
+   "1066532",
+   "Kováčová Kamila",
+   "SK Tenis Tišnov",
    "H"
   ],
   [
@@ -72656,6 +74045,12 @@
    "1077713",
    "Danihelová Ela (Z)",
    "Sokol Lanžhot",
+   "H"
+  ],
+  [
+   "1075300",
+   "Švecová Lujza (Z)",
+   "TKB Hrušovany z.s.",
    "H"
   ],
   [
@@ -73040,6 +74435,12 @@
    "1062789",
    "Lehnerová Nikol",
    "TJ Radlice z.s.",
+   "H"
+  ],
+  [
+   "1071331",
+   "Minaříková Adéla",
+   "Sportcentrum Uhříněves",
    "H"
   ],
   [
@@ -73445,6 +74846,12 @@
    "H"
   ],
   [
+   "1056280",
+   "Kolaříková Štěpánka",
+   "TK PRECHEZA Přerov o.s.",
+   "H"
+  ],
+  [
    "1059309",
    "Robová Barbora",
    "I.ČLTK Praha",
@@ -73484,6 +74891,12 @@
    "1059075",
    "Hertlová Izabela",
    "I.ČLTK Praha",
+   "H"
+  ],
+  [
+   "1053936",
+   "Zeidlerová Elisabeth",
+   "LTK Liberec",
    "H"
   ],
   [
@@ -73771,7 +75184,7 @@
   [
    "1059244",
    "Hloušová Julie",
-   "TK Pernštýn 1897 Pardubice",
+   "LTC Pardubice",
    "H"
   ],
   [
@@ -74692,6 +76105,12 @@
    "H"
   ],
   [
+   "1073715",
+   "Paulová Emma",
+   "Tenisová škola Lucie Hradecké z.s.",
+   "H"
+  ],
+  [
    "1061837",
    "Deverová Valentina",
    "TJ Horní Měcholupy",
@@ -74740,12 +76159,6 @@
    "H"
   ],
   [
-   "1068689",
-   "Lukešová Leontina",
-   "SK Aritma Praha",
-   "H"
-  ],
-  [
    "1071986",
    "Káninská Linda",
    "LTC Starý Kolín",
@@ -74768,6 +76181,12 @@
    "Piková Valerie",
    "Pála Vízner Tennis z.s.",
    "H"
+  ],
+  [
+   "1068689",
+   "Lukešová Leontina",
+   "SK Aritma Praha",
+   "O"
   ]
  ],
  "606088": [
@@ -75341,6 +76760,12 @@
  ],
  "606097": [
   [
+   "1059679",
+   "Teclová Simona",
+   "TK Spartak Jihlava",
+   "H"
+  ],
+  [
    "1068247",
    "Kořínková Adéla",
    "Sportcentrum Uhříněves",
@@ -75803,6 +77228,12 @@
  ],
  "606103": [
   [
+   "1056579",
+   "Sládková Alžběta",
+   "TO SK Žamberk",
+   "H"
+  ],
+  [
    "1064264",
    "Králíčková Nikola",
    "TJ Žďár nad Sázavou",
@@ -75855,7 +77286,7 @@
   [
    "1059244",
    "Hloušová Julie",
-   "TK Pernštýn 1897 Pardubice",
+   "LTC Pardubice",
    "H"
   ],
   [
@@ -75880,6 +77311,12 @@
    "1063135",
    "Boot Nathalia",
    "TK Na Dolině o.s.",
+   "H"
+  ],
+  [
+   "1077455",
+   "Koleva Lea Berenika",
+   "TK PRECHEZA Přerov o.s.",
    "H"
   ]
  ],
@@ -76015,6 +77452,12 @@
    "H"
   ],
   [
+   "1055607",
+   "Sudková Dorota",
+   "Sportovní klub LTC Modřany 2005 z.s.",
+   "H"
+  ],
+  [
    "1061561",
    "Štrofová Anna",
    "Tenisový klub Eden HK",
@@ -76113,7 +77556,7 @@
   [
    "1059244",
    "Hloušová Julie",
-   "TK Pernštýn 1897 Pardubice",
+   "LTC Pardubice",
    "H"
   ],
   [
@@ -76844,6 +78287,12 @@
    "H"
   ],
   [
+   "1065515",
+   "Semelová Ema",
+   "TK Milo Olomouc",
+   "H"
+  ],
+  [
    "1072847",
    "Velenová Eliška",
    "TK Bystřice n.Pernštejnem",
@@ -77114,7 +78563,7 @@
   [
    "1059244",
    "Hloušová Julie",
-   "TK Pernštýn 1897 Pardubice",
+   "LTC Pardubice",
    "H"
   ],
   [
@@ -77566,7 +79015,7 @@
   [
    "1058673",
    "Mináriková Simona",
-   "LTC Mladá Boleslav z.s.",
+   "TK SPORTCENTRUM Mladá Boleslav",
    "H"
   ],
   [
@@ -77591,6 +79040,12 @@
    "1064714",
    "Velíšková Elen",
    "SK HAMR, z.s.",
+   "H"
+  ],
+  [
+   "1072210",
+   "Voráčová Ema",
+   "TENIS Klánovice",
    "H"
   ],
   [
@@ -78355,6 +79810,12 @@
    "H"
   ],
   [
+   "1072210",
+   "Voráčová Ema",
+   "TENIS Klánovice",
+   "H"
+  ],
+  [
    "1073586",
    "Jůzová Jiřina",
    "TK Radošovice",
@@ -78470,6 +79931,12 @@
  "606153": [],
  "606154": [],
  "606155": [
+  [
+   "1056579",
+   "Sládková Alžběta",
+   "TO SK Žamberk",
+   "H"
+  ],
   [
    "1064264",
    "Králíčková Nikola",
@@ -78666,6 +80133,12 @@
   ]
  ],
  "606160": [
+  [
+   "1055607",
+   "Sudková Dorota",
+   "Sportovní klub LTC Modřany 2005 z.s.",
+   "H"
+  ],
   [
    "1056012",
    "Kvapíková Eliška",
@@ -79600,6 +81073,12 @@
    "H"
   ],
   [
+   "1064570",
+   "Hybnerová Kristýna",
+   "TCG Karlovy Vary",
+   "H"
+  ],
+  [
    "1063292",
    "Žemličková Emma",
    "TK Škoda Plzeň z.s.",
@@ -79780,6 +81259,12 @@
    "H"
   ],
   [
+   "1053936",
+   "Zeidlerová Elisabeth",
+   "LTK Liberec",
+   "H"
+  ],
+  [
    "1051080",
    "Skalická Eliška",
    "Slavoj Žiželice",
@@ -79801,6 +81286,12 @@
    "1056797",
    "Stejskalová Julie",
    "TK AGROFERT Prostějov",
+   "H"
+  ],
+  [
+   "1055663",
+   "Felux Elizabeth",
+   "TK PRECHEZA Přerov o.s.",
    "H"
   ],
   [
@@ -81268,7 +82759,7 @@
   [
    "1072120",
    "Horňák David",
-   "-",
+   "TK 2000 Luhačovice",
    "O"
   ],
   [
@@ -90784,12 +92275,6 @@
    "H"
   ],
   [
-   "1067850",
-   "Janka Borja",
-   "TK Sparta Praha",
-   "H"
-  ],
-  [
    "1061234",
    "Juránek Kryštof",
    "TC ESO Praha z.s.",
@@ -90808,6 +92293,12 @@
    "H"
   ],
   [
+   "1062289",
+   "Wachtel Viliam",
+   "TK AGROFERT Prostějov",
+   "H"
+  ],
+  [
    "1064350",
    "Sychrovský Martin",
    "TENIS-CENTRUM DTJ HK",
@@ -90820,10 +92311,10 @@
    "H"
   ],
   [
-   "1062289",
-   "Wachtel Viliam",
-   "TK AGROFERT Prostějov",
-   "Q"
+   "1068041",
+   "Navrátil Viktor",
+   "TK Milo Olomouc",
+   "H"
   ],
   [
    "1066496",
@@ -90880,15 +92371,27 @@
    "Q"
   ],
   [
-   "1068041",
-   "Navrátil Viktor",
-   "TK Milo Olomouc",
-   "Q"
-  ],
-  [
    "1060552",
    "Kovač David",
    "LTC Pardubice",
+   "Q"
+  ],
+  [
+   "1068487",
+   "Halška David",
+   "DTJ Tenis Vřesina",
+   "Q"
+  ],
+  [
+   "1065449",
+   "Ihnát Pavol Gregor",
+   "TC Ostrava Nová Ves",
+   "Q"
+  ],
+  [
+   "1069452",
+   "Chrobák Dominik",
+   "SK Vítkovice 1926-Ridera, z.s.",
    "Q"
   ],
   [
@@ -90898,34 +92401,16 @@
    "Q"
   ],
   [
-   "1068487",
-   "Halška David",
-   "DTJ Tenis Vřesina",
-   "N"
-  ],
-  [
-   "1065449",
-   "Ihnát Pavol Gregor",
-   "TC Ostrava Nová Ves",
-   "N"
-  ],
-  [
-   "1069452",
-   "Chrobák Dominik",
-   "SK Vítkovice 1926-Ridera, z.s.",
-   "N"
-  ],
-  [
    "1061965",
    "Ujec Denis",
    "TK AGROFERT Prostějov",
-   "N"
+   "Q"
   ],
   [
    "1076145",
    "Jurášek Tomáš",
    "TC Bajda Kroměříž",
-   "N"
+   "Q"
   ],
   [
    "1068615",
@@ -91118,6 +92603,12 @@
    "Pavelka Jakub",
    "TK DEZA Valašské Meziříčí",
    "O"
+  ],
+  [
+   "1067850",
+   "Janka Borja",
+   "TK Sparta Praha",
+   "O"
   ]
  ],
  "706042": [
@@ -91206,12 +92697,6 @@
    "H"
   ],
   [
-   "1063444",
-   "Pacák Jakub",
-   "Tenisový klub Eden HK",
-   "H"
-  ],
-  [
    "1061796",
    "Zběhlík Adam",
    "Tenisový klub Eden HK",
@@ -91263,7 +92748,13 @@
    "1074933",
    "Dušek Samuel",
    "TK Holice",
-   "N"
+   "H"
+  ],
+  [
+   "1064935",
+   "Horáček Sebastian",
+   "LTK Bílina",
+   "H"
   ],
   [
    "1072429",
@@ -91374,12 +92865,6 @@
    "O"
   ],
   [
-   "1064935",
-   "Horáček Sebastian",
-   "LTK Bílina",
-   "O"
-  ],
-  [
    "1065921",
    "Chlebný Nicolas",
    "TK Hlinsko",
@@ -91407,6 +92892,12 @@
    "1064248",
    "Dostál Radek",
    "TENIS-CENTRUM DTJ HK",
+   "O"
+  ],
+  [
+   "1063444",
+   "Pacák Jakub",
+   "Tenisový klub Eden HK",
    "O"
   ]
  ],
@@ -91526,9 +93017,15 @@
    "N"
   ],
   [
-   "1070633",
-   "Pokorný Andrej (Z)",
-   "TCV Strání",
+   "1067896",
+   "Polcr Max",
+   "TK Kyjov",
+   "N"
+  ],
+  [
+   "1065015",
+   "Janda Jaromír",
+   "TK Zlín",
    "N"
   ],
   [
@@ -91622,12 +93119,6 @@
    "O"
   ],
   [
-   "1067896",
-   "Polcr Max",
-   "TK Kyjov",
-   "O"
-  ],
-  [
    "1073934",
    "Kaštánek Marek",
    "TENIS SLOVÁCKO z.s.",
@@ -91644,31 +93135,19 @@
    "Najdekr Filip",
    "ŽLTC Brno",
    "O"
+  ],
+  [
+   "1070633",
+   "Pokorný Andrej (Z)",
+   "TCV Strání",
+   "O"
   ]
  ],
  "706044": [
   [
-   "1067509",
-   "Žák Filip",
-   "TP POINT FM",
-   "H"
-  ],
-  [
-   "1070586",
-   "Skuherský Eduard",
-   "TP POINT FM",
-   "H"
-  ],
-  [
-   "1068722",
-   "Kašický Jonáš",
-   "TJ Slovan Moravská Třebová,z.s.",
-   "H"
-  ],
-  [
-   "1065793",
-   "Labudek Marek",
-   "TK Havířov, z.s.",
+   "1062230",
+   "Ham Ondřej",
+   "SKT Frýdlant n.O.",
    "H"
   ],
   [
@@ -91910,6 +93389,30 @@
    "Lindovský Richard",
    "SK JC Sport Opava",
    "O"
+  ],
+  [
+   "1070586",
+   "Skuherský Eduard",
+   "TP POINT FM",
+   "O"
+  ],
+  [
+   "1067509",
+   "Žák Filip",
+   "TP POINT FM",
+   "O"
+  ],
+  [
+   "1065793",
+   "Labudek Marek",
+   "TK Havířov, z.s.",
+   "O"
+  ],
+  [
+   "1068722",
+   "Kašický Jonáš",
+   "TJ Slovan Moravská Třebová,z.s.",
+   "O"
   ]
  ],
  "706045": [
@@ -91923,12 +93426,6 @@
    "1067195",
    "Hulva Josef",
    "TK Dolní Benešov",
-   "H"
-  ],
-  [
-   "1064104",
-   "Mech Kryštof",
-   "TJ TO Sokol Stará Bělá",
    "H"
   ],
   [
@@ -92004,12 +93501,6 @@
    "H"
   ],
   [
-   "1067316",
-   "Perůtka Filip",
-   "Ravelin Tennis Club",
-   "H"
-  ],
-  [
    "1065718",
    "Černoch Jan",
    "Rožnovský tenisový klub",
@@ -92034,12 +93525,6 @@
    "H"
   ],
   [
-   "1068333",
-   "Przybyla Adam",
-   "SKT Frýdlant n.O.",
-   "H"
-  ],
-  [
    "1067160",
    "Stareček Martin",
    "TK Dolní Benešov",
@@ -92049,6 +93534,12 @@
    "1077794",
    "Lajdamik Franciszek (Z)",
    "TJ Start Ostrava - Poruba, z.s.",
+   "H"
+  ],
+  [
+   "1072031",
+   "Adámek Antonín",
+   "TK 2000 Luhačovice",
    "H"
   ],
   [
@@ -92106,6 +93597,12 @@
    "O"
   ],
   [
+   "1071046",
+   "Pavelka Jakub",
+   "TK DEZA Valašské Meziříčí",
+   "O"
+  ],
+  [
    "1068487",
    "Halška David",
    "DTJ Tenis Vřesina",
@@ -92115,12 +93612,6 @@
    "1065449",
    "Ihnát Pavol Gregor",
    "TC Ostrava Nová Ves",
-   "O"
-  ],
-  [
-   "1071046",
-   "Pavelka Jakub",
-   "TK DEZA Valašské Meziříčí",
    "O"
   ],
   [
@@ -92139,6 +93630,24 @@
    "1067509",
    "Žák Filip",
    "TP POINT FM",
+   "O"
+  ],
+  [
+   "1067316",
+   "Perůtka Filip",
+   "Ravelin Tennis Club",
+   "O"
+  ],
+  [
+   "1064104",
+   "Mech Kryštof",
+   "TJ TO Sokol Stará Bělá",
+   "O"
+  ],
+  [
+   "1068333",
+   "Przybyla Adam",
+   "SKT Frýdlant n.O.",
    "O"
   ]
  ],
@@ -92690,12 +94199,6 @@
    "H"
   ],
   [
-   "1063480",
-   "Nejedlý Jonáš",
-   "TK Rochlice Liberec",
-   "H"
-  ],
-  [
    "1068162",
    "Polikarpov Arnold",
    "Tenis Centrum Lužiny",
@@ -92714,12 +94217,6 @@
    "H"
   ],
   [
-   "1068556",
-   "Špaček Emil",
-   "TO TJ Tesla Pardubice",
-   "H"
-  ],
-  [
    "1070573",
    "Pizinger Adam",
    "TK Sparta Praha",
@@ -92729,12 +94226,6 @@
    "1064354",
    "Rulec Filip",
    "TK Sparta Praha",
-   "H"
-  ],
-  [
-   "1068127",
-   "Fencl Michal",
-   "TK Slavia Plzeň",
    "H"
   ],
   [
@@ -92969,6 +94460,24 @@
    "1067125",
    "Keníž Martin",
    "Sokol Smíchov I.",
+   "O"
+  ],
+  [
+   "1068127",
+   "Fencl Michal",
+   "TK Slavia Plzeň",
+   "O"
+  ],
+  [
+   "1063480",
+   "Nejedlý Jonáš",
+   "TK Rochlice Liberec",
+   "O"
+  ],
+  [
+   "1068556",
+   "Špaček Emil",
+   "TO TJ Tesla Pardubice",
    "O"
   ]
  ],
@@ -93234,12 +94743,6 @@
    "H"
   ],
   [
-   "1068106",
-   "Sargsian Mikael",
-   "TK Sparta Praha",
-   "H"
-  ],
-  [
    "1072233",
    "Novotný Filip",
    "SK Aritma Praha",
@@ -93388,6 +94891,12 @@
    "Neckář Kevin",
    "TK Slavia Plzeň",
    "O"
+  ],
+  [
+   "1068106",
+   "Sargsian Mikael",
+   "TK Sparta Praha",
+   "O"
   ]
  ],
  "706052": [
@@ -93398,9 +94907,9 @@
    "H"
   ],
   [
-   "1070385",
-   "Šikr Michael",
-   "TK Litvínov z.s.",
+   "1073263",
+   "Pátek Thomas",
+   "TENIS Klánovice",
    "H"
   ],
   [
@@ -93437,12 +94946,6 @@
    "1071256",
    "Plosnita Nataniel",
    "LTK Liberec",
-   "H"
-  ],
-  [
-   "1064935",
-   "Horáček Sebastian",
-   "LTK Bílina",
    "H"
   ],
   [
@@ -93608,21 +95111,9 @@
    "O"
   ],
   [
-   "1065328",
-   "Neckář Kevin",
-   "TK Slavia Plzeň",
-   "O"
-  ],
-  [
-   "1068127",
-   "Fencl Michal",
-   "TK Slavia Plzeň",
-   "O"
-  ],
-  [
-   "1074380",
-   "Hrnčíř Antonín",
-   "SK HAMR, z.s.",
+   "1068657",
+   "Kroupa Maxmilian",
+   "Tenisový klub KONSTRUKTIVA, z.s.",
    "O"
   ],
   [
@@ -93632,9 +95123,33 @@
    "O"
   ],
   [
-   "1068657",
-   "Kroupa Maxmilian",
-   "Tenisový klub KONSTRUKTIVA, z.s.",
+   "1074380",
+   "Hrnčíř Antonín",
+   "SK HAMR, z.s.",
+   "O"
+  ],
+  [
+   "1068127",
+   "Fencl Michal",
+   "TK Slavia Plzeň",
+   "O"
+  ],
+  [
+   "1065328",
+   "Neckář Kevin",
+   "TK Slavia Plzeň",
+   "O"
+  ],
+  [
+   "1064935",
+   "Horáček Sebastian",
+   "LTK Bílina",
+   "O"
+  ],
+  [
+   "1070385",
+   "Šikr Michael",
+   "TK Litvínov z.s.",
    "O"
   ]
  ],
@@ -93950,6 +95465,12 @@
  ],
  "706055": [
   [
+   "1070385",
+   "Šikr Michael",
+   "TK Litvínov z.s.",
+   "H"
+  ],
+  [
    "1066368",
    "Mazač Danny",
    "TENIS-CENTRUM DTJ HK",
@@ -94025,6 +95546,24 @@
    "1076130",
    "Bodyn Matteo",
    "TJ Žatec z.s.",
+   "H"
+  ],
+  [
+   "1068134",
+   "Sladek Krystof",
+   "TK Meziboří, z.s.",
+   "H"
+  ],
+  [
+   "1076129",
+   "Sluka Zdeněk",
+   "TJ Žatec z.s.",
+   "H"
+  ],
+  [
+   "1077436",
+   "Brožovský Samuel",
+   "SK OAZA Praha",
    "H"
   ],
   [
@@ -94120,12 +95659,6 @@
    "H"
   ],
   [
-   "1073108",
-   "Štědrý Jakub",
-   "TCD Donovalská",
-   "H"
-  ],
-  [
    "1068177",
    "Daněk Adam",
    "TCD Donovalská",
@@ -94135,6 +95668,18 @@
    "1067968",
    "Čermák Jiří",
    "Tenis Dobříš",
+   "H"
+  ],
+  [
+   "1071161",
+   "Ajm Vojtěch",
+   "I.ČLTK Praha",
+   "H"
+  ],
+  [
+   "1070924",
+   "Vrána Tadeáš",
+   "TK Sparta Praha",
    "H"
   ],
   [
@@ -94150,39 +95695,21 @@
    "H"
   ],
   [
+   "1067447",
+   "HOTOVÝ David",
+   "SK HAMR, z.s.",
+   "H"
+  ],
+  [
    "1074535",
    "Schlesinger Robin",
    "TCD Donovalská",
    "H"
   ],
   [
-   "1071161",
-   "Ajm Vojtěch",
-   "I.ČLTK Praha",
-   "N"
-  ],
-  [
-   "1070924",
-   "Vrána Tadeáš",
-   "TK Sparta Praha",
-   "N"
-  ],
-  [
-   "1065832",
-   "Jiřička Vincent",
-   "Pliskova Tennis Academy-Říčany",
-   "N"
-  ],
-  [
    "1069640",
    "Kožuský Jakub",
    "I.ČLTK Praha",
-   "N"
-  ],
-  [
-   "1067447",
-   "HOTOVÝ David",
-   "SK HAMR, z.s.",
    "N"
   ],
   [
@@ -94232,15 +95759,21 @@
    "Novák Jakub",
    "TC VITALITY Březnice",
    "O"
+  ],
+  [
+   "1065832",
+   "Jiřička Vincent",
+   "Pliskova Tennis Academy-Říčany",
+   "O"
+  ],
+  [
+   "1073108",
+   "Štědrý Jakub",
+   "TCD Donovalská",
+   "O"
   ]
  ],
  "706057": [
-  [
-   "1068036",
-   "Čejka Adam",
-   "Tenisový klub Benátky nad Jizerou",
-   "H"
-  ],
   [
    "1070549",
    "Nicod Fréderic",
@@ -94374,12 +95907,6 @@
    "H"
   ],
   [
-   "1067150",
-   "Procházka Viktor",
-   "TK AGROFERT Prostějov",
-   "H"
-  ],
-  [
    "1070333",
    "Vošmera David",
    "TC Brno.",
@@ -94504,9 +96031,27 @@
    "Fencl Michal",
    "TK Slavia Plzeň",
    "O"
+  ],
+  [
+   "1067150",
+   "Procházka Viktor",
+   "TK AGROFERT Prostějov",
+   "O"
+  ],
+  [
+   "1068036",
+   "Čejka Adam",
+   "Tenisový klub Benátky nad Jizerou",
+   "O"
   ]
  ],
  "706058": [
+  [
+   "1063468",
+   "Kalavský Mikuláš",
+   "SK JC Sport Opava",
+   "H"
+  ],
   [
    "1065884",
    "Trefil Šimon",
@@ -94541,6 +96086,12 @@
    "1064104",
    "Mech Kryštof",
    "TJ TO Sokol Stará Bělá",
+   "H"
+  ],
+  [
+   "1071551",
+   "Malý Filip",
+   "SK Jundrov Brno",
    "H"
   ],
   [
@@ -94589,6 +96140,12 @@
    "1073957",
    "Kyselák Martin",
    "TK Vyškov",
+   "H"
+  ],
+  [
+   "1070249",
+   "Provazník Jakub",
+   "TC Ostrava Nová Ves",
    "H"
   ],
   [
@@ -94756,12 +96313,6 @@
  ],
  "706059": [
   [
-   "1068036",
-   "Čejka Adam",
-   "Tenisový klub Benátky nad Jizerou",
-   "H"
-  ],
-  [
    "1065182",
    "Blažek Matěj",
    "TK Sparta Praha",
@@ -94786,12 +96337,6 @@
    "H"
   ],
   [
-   "1070385",
-   "Šikr Michael",
-   "TK Litvínov z.s.",
-   "H"
-  ],
-  [
    "1061951",
    "Hřava Jan",
    "TC Dvůr Králové, z.s.",
@@ -94801,12 +96346,6 @@
    "1063192",
    "Hruška David",
    "LTK Liberec",
-   "H"
-  ],
-  [
-   "1063480",
-   "Nejedlý Jonáš",
-   "TK Rochlice Liberec",
    "H"
   ],
   [
@@ -94900,12 +96439,6 @@
    "H"
   ],
   [
-   "1067150",
-   "Procházka Viktor",
-   "TK AGROFERT Prostějov",
-   "H"
-  ],
-  [
    "1071124",
    "Myška Filip",
    "Start Liberec",
@@ -94958,9 +96491,39 @@
    "Fencl Michal",
    "TK Slavia Plzeň",
    "O"
+  ],
+  [
+   "1067150",
+   "Procházka Viktor",
+   "TK AGROFERT Prostějov",
+   "O"
+  ],
+  [
+   "1068036",
+   "Čejka Adam",
+   "Tenisový klub Benátky nad Jizerou",
+   "O"
+  ],
+  [
+   "1063480",
+   "Nejedlý Jonáš",
+   "TK Rochlice Liberec",
+   "O"
+  ],
+  [
+   "1070385",
+   "Šikr Michael",
+   "TK Litvínov z.s.",
+   "O"
   ]
  ],
  "706060": [
+  [
+   "1068036",
+   "Čejka Adam",
+   "Tenisový klub Benátky nad Jizerou",
+   "H"
+  ],
   [
    "1060458",
    "Trnka Matyáš",
@@ -94977,6 +96540,12 @@
    "1060412",
    "Bábela Rafael",
    "Lokomotiva Beroun",
+   "H"
+  ],
+  [
+   "1068105",
+   "Devoty Theodore",
+   "LTC Houštka",
    "H"
   ],
   [
@@ -95378,12 +96947,6 @@
    "H"
   ],
   [
-   "1073054",
-   "Stuchlík Vojtěch",
-   "SKT Frýdlant n.O.",
-   "H"
-  ],
-  [
    "1068704",
    "Zatloukal Marek",
    "TK PRECHEZA Přerov o.s.",
@@ -95496,6 +97059,12 @@
    "Procházka Viktor",
    "TK AGROFERT Prostějov",
    "O"
+  ],
+  [
+   "1073054",
+   "Stuchlík Vojtěch",
+   "SKT Frýdlant n.O.",
+   "O"
   ]
  ],
  "706062": [
@@ -95554,6 +97123,18 @@
    "H"
   ],
   [
+   "1075311",
+   "Řezáč Martin",
+   "1.TK Pacov",
+   "H"
+  ],
+  [
+   "1076014",
+   "Kovařík Vojtěch",
+   "TC Tachlovice",
+   "H"
+  ],
+  [
    "1074049",
    "Vrba Matyáš",
    "Sokol Petrovice",
@@ -95563,6 +97144,12 @@
    "1076170",
    "Pokorný Martin",
    "Wilson tenis centrum z.s.",
+   "H"
+  ],
+  [
+   "1072394",
+   "Nezval Vítězslav",
+   "TJ LTC Poděbrady",
    "H"
   ],
   [
@@ -95721,6 +97308,12 @@
    "1061951",
    "Hřava Jan",
    "TC Dvůr Králové, z.s.",
+   "H"
+  ],
+  [
+   "1064473",
+   "Skalický Jan",
+   "TK Sparta Praha",
    "H"
   ],
   [
@@ -95930,6 +97523,18 @@
    "H"
   ],
   [
+   "1065919",
+   "Škola Kryštof",
+   "TP POINT FM",
+   "H"
+  ],
+  [
+   "1073054",
+   "Stuchlík Vojtěch",
+   "SKT Frýdlant n.O.",
+   "H"
+  ],
+  [
    "1067187",
    "Merta Michael",
    "SKT Frýdlant n.O.",
@@ -95979,6 +97584,12 @@
   ]
  ],
  "706065": [
+  [
+   "1066353",
+   "Novák Martin",
+   "TK Na Dolině o.s.",
+   "H"
+  ],
   [
    "1055873",
    "Janák Matěj",
@@ -96070,6 +97681,12 @@
    "H"
   ],
   [
+   "1070249",
+   "Provazník Jakub",
+   "TC Ostrava Nová Ves",
+   "H"
+  ],
+  [
    "1071882",
    "Šiška Šimon",
    "TC Holešov, o.s.",
@@ -96097,12 +97714,6 @@
    "1065718",
    "Černoch Jan",
    "Rožnovský tenisový klub",
-   "H"
-  ],
-  [
-   "1073054",
-   "Stuchlík Vojtěch",
-   "SKT Frýdlant n.O.",
    "H"
   ],
   [
@@ -96230,6 +97841,12 @@
    "Zátorský Nátan (Z)",
    "SK Vítkovice 1926-Ridera, z.s.",
    "H"
+  ],
+  [
+   "1073054",
+   "Stuchlík Vojtěch",
+   "SKT Frýdlant n.O.",
+   "O"
   ]
  ],
  "706066": [
@@ -96273,12 +97890,6 @@
    "1067581",
    "Baláž Filip",
    "TK Olymp Praha",
-   "H"
-  ],
-  [
-   "1063480",
-   "Nejedlý Jonáš",
-   "TK Rochlice Liberec",
    "H"
   ],
   [
@@ -96520,6 +98131,12 @@
    "Schiller Albert",
    "Pála Vízner Tennis z.s.",
    "O"
+  ],
+  [
+   "1063480",
+   "Nejedlý Jonáš",
+   "TK Rochlice Liberec",
+   "O"
   ]
  ],
  "706067": [
@@ -96557,12 +98174,6 @@
    "1067581",
    "Baláž Filip",
    "TK Olymp Praha",
-   "H"
-  ],
-  [
-   "1063480",
-   "Nejedlý Jonáš",
-   "TK Rochlice Liberec",
    "H"
   ],
   [
@@ -96785,6 +98396,12 @@
    "1068127",
    "Fencl Michal",
    "TK Slavia Plzeň",
+   "O"
+  ],
+  [
+   "1063480",
+   "Nejedlý Jonáš",
+   "TK Rochlice Liberec",
    "O"
   ]
  ],
@@ -97029,6 +98646,12 @@
    "1069151",
    "Kuchař David",
    "SK JC Sport Opava",
+   "H"
+  ],
+  [
+   "1065793",
+   "Labudek Marek",
+   "TK Havířov, z.s.",
    "H"
   ],
   [
@@ -97414,6 +99037,12 @@
    "H"
   ],
   [
+   "1071423",
+   "Galáš Tobias",
+   "Tenisová škola SMART",
+   "H"
+  ],
+  [
    "1071184",
    "Janů Štěpán",
    "TK Roudnice n.L.",
@@ -97612,6 +99241,12 @@
    "H"
   ],
   [
+   "1074533",
+   "Diviš Václav",
+   "TCD Donovalská",
+   "H"
+  ],
+  [
    "1075477",
    "Týle David",
    "TC 15 z.s.",
@@ -97778,12 +99413,6 @@
  ],
  "706073": [
   [
-   "1065793",
-   "Labudek Marek",
-   "TK Havířov, z.s.",
-   "H"
-  ],
-  [
    "1066449",
    "Kobliha Maxim",
    "TK PRECHEZA Přerov o.s.",
@@ -97793,6 +99422,12 @@
    "1070249",
    "Provazník Jakub",
    "TC Ostrava Nová Ves",
+   "H"
+  ],
+  [
+   "1071423",
+   "Galáš Tobias",
+   "Tenisová škola SMART",
    "H"
   ],
   [
@@ -97982,6 +99617,12 @@
    "H"
   ],
   [
+   "1077794",
+   "Lajdamik Franciszek (Z)",
+   "TJ Start Ostrava - Poruba, z.s.",
+   "H"
+  ],
+  [
    "1069151",
    "Kuchař David",
    "SK JC Sport Opava",
@@ -97997,6 +99638,12 @@
    "1067501",
    "Přehnal Jonáš",
    "TK Zlín",
+   "O"
+  ],
+  [
+   "1065793",
+   "Labudek Marek",
+   "TK Havířov, z.s.",
    "O"
   ]
  ],
@@ -98338,6 +99985,18 @@
    "H"
   ],
   [
+   "1064858",
+   "Kocourek Adam",
+   "TCD Donovalská",
+   "H"
+  ],
+  [
+   "1062545",
+   "Špaček Jakub",
+   "Tenisová škola Lucie Hradecké z.s.",
+   "H"
+  ],
+  [
    "1063690",
    "Kněbort Patrik",
    "LTK Liberec",
@@ -98380,12 +100039,6 @@
    "H"
   ],
   [
-   "1062467",
-   "Šeda Dominik",
-   "Slavoj Litoměřice",
-   "H"
-  ],
-  [
    "1071448",
    "Janata Alan",
    "TJ Radlice z.s.",
@@ -98400,13 +100053,7 @@
   [
    "1070395",
    "Ekici Aziz Jan",
-   "LTC Domažlice",
-   "H"
-  ],
-  [
-   "1076014",
-   "Kovařík Vojtěch",
-   "TC Tachlovice",
+   "TK Slavia Plzeň",
    "H"
   ],
   [
@@ -98500,12 +100147,6 @@
    "H"
   ],
   [
-   "1074380",
-   "Hrnčíř Antonín",
-   "SK HAMR, z.s.",
-   "H"
-  ],
-  [
    "1067247",
    "Malina Richard",
    "Sportovní klub LTC Modřany 2005 z.s.",
@@ -98521,6 +100162,30 @@
    "1059071",
    "Houdek Sebastian",
    "TK Sparta Praha",
+   "O"
+  ],
+  [
+   "1062467",
+   "Šeda Dominik",
+   "Slavoj Litoměřice",
+   "O"
+  ],
+  [
+   "1074380",
+   "Hrnčíř Antonín",
+   "SK HAMR, z.s.",
+   "O"
+  ],
+  [
+   "1076014",
+   "Kovařík Vojtěch",
+   "TC Tachlovice",
+   "O"
+  ],
+  [
+   "1063480",
+   "Nejedlý Jonáš",
+   "TK Rochlice Liberec",
    "O"
   ]
  ],
@@ -98780,6 +100445,12 @@
    "H"
   ],
   [
+   "1064858",
+   "Kocourek Adam",
+   "TCD Donovalská",
+   "H"
+  ],
+  [
    "1074257",
    "Hotar Almir",
    "Tenisová škola Lucie Hradecké z.s.",
@@ -98798,12 +100469,6 @@
    "H"
   ],
   [
-   "1062467",
-   "Šeda Dominik",
-   "Slavoj Litoměřice",
-   "H"
-  ],
-  [
    "1071448",
    "Janata Alan",
    "TJ Radlice z.s.",
@@ -98818,7 +100483,7 @@
   [
    "1070395",
    "Ekici Aziz Jan",
-   "LTC Domažlice",
+   "TK Slavia Plzeň",
    "H"
   ],
   [
@@ -98897,6 +100562,12 @@
    "1073651",
    "Sojka Alex",
    "Sportclub Řevnice, z.s.",
+   "O"
+  ],
+  [
+   "1062467",
+   "Šeda Dominik",
+   "Slavoj Litoměřice",
    "O"
   ]
  ],
@@ -99162,15 +100833,9 @@
    "H"
   ],
   [
-   "1063480",
-   "Nejedlý Jonáš",
-   "TK Rochlice Liberec",
-   "H"
-  ],
-  [
-   "1063690",
-   "Kněbort Patrik",
-   "LTK Liberec",
+   "1064858",
+   "Kocourek Adam",
+   "TCD Donovalská",
    "H"
   ],
   [
@@ -99200,7 +100865,7 @@
   [
    "1070395",
    "Ekici Aziz Jan",
-   "LTC Domažlice",
+   "TK Slavia Plzeň",
    "H"
   ],
   [
@@ -99243,12 +100908,6 @@
    "1064935",
    "Horáček Sebastian",
    "LTK Bílina",
-   "H"
-  ],
-  [
-   "1068079",
-   "Tenkrát Vojtěch",
-   "CTA Rudná",
    "H"
   ],
   [
@@ -99321,6 +100980,24 @@
    "1059071",
    "Houdek Sebastian",
    "TK Sparta Praha",
+   "O"
+  ],
+  [
+   "1068079",
+   "Tenkrát Vojtěch",
+   "CTA Rudná",
+   "O"
+  ],
+  [
+   "1063690",
+   "Kněbort Patrik",
+   "LTK Liberec",
+   "O"
+  ],
+  [
+   "1063480",
+   "Nejedlý Jonáš",
+   "TK Rochlice Liberec",
    "O"
   ]
  ],
@@ -99511,6 +101188,12 @@
    "1068874",
    "Píštěk David",
    "TC ESO Praha z.s.",
+   "H"
+  ],
+  [
+   "1064858",
+   "Kocourek Adam",
+   "TCD Donovalská",
    "H"
   ],
   [
@@ -99894,6 +101577,12 @@
    "H"
   ],
   [
+   "1064858",
+   "Kocourek Adam",
+   "TCD Donovalská",
+   "H"
+  ],
+  [
    "1072453",
    "Kruliš Václav",
    "SK Tenis Kladno",
@@ -99962,7 +101651,7 @@
   [
    "1070395",
    "Ekici Aziz Jan",
-   "LTC Domažlice",
+   "TK Slavia Plzeň",
    "H"
   ],
   [
@@ -100197,6 +101886,12 @@
   ]
  ],
  "706089": [
+  [
+   "1068529",
+   "Kubík Matyáš",
+   "Tenisklub Cheb",
+   "H"
+  ],
   [
    "1069744",
    "Polák Jan",
@@ -100788,6 +102483,12 @@
    "H"
   ],
   [
+   "1062321",
+   "Košler Daniel",
+   "I.ČLTK Praha",
+   "H"
+  ],
+  [
    "1063516",
    "Holiš Jonáš",
    "TK DEZA Valašské Meziříčí",
@@ -100797,6 +102498,12 @@
    "1058670",
    "Alturban Karel",
    "TK AGROFERT Prostějov",
+   "H"
+  ],
+  [
+   "1061234",
+   "Juránek Kryštof",
+   "TC ESO Praha z.s.",
    "H"
   ],
   [
@@ -101233,6 +102940,12 @@
  ],
  "706097": [
   [
+   "1064858",
+   "Kocourek Adam",
+   "TCD Donovalská",
+   "H"
+  ],
+  [
    "1063690",
    "Kněbort Patrik",
    "LTK Liberec",
@@ -101266,6 +102979,12 @@
    "1068467",
    "Krejza Adam",
    "TCD Donovalská",
+   "H"
+  ],
+  [
+   "1059824",
+   "Endrle Filip",
+   "Tenisový klub Havlíčkův Brod,z.s.",
    "H"
   ],
   [
@@ -101624,6 +103343,12 @@
    "1071161",
    "Ajm Vojtěch",
    "I.ČLTK Praha",
+   "H"
+  ],
+  [
+   "1075923",
+   "Trnka Matyáš",
+   "TK Severní Terasa",
    "H"
   ]
  ],
@@ -102281,6 +104006,12 @@
    "H"
   ],
   [
+   "1061190",
+   "Dušek Filip",
+   "TENIS-CENTRUM DTJ HK",
+   "H"
+  ],
+  [
    "1065474",
    "Kačena Bořek",
    "I.ČLTK Praha",
@@ -102885,6 +104616,12 @@
    "H"
   ],
   [
+   "1074527",
+   "Krejza Marek",
+   "TCD Donovalská",
+   "H"
+  ],
+  [
    "1067561",
    "Matějka Václav",
    "TK Spoje Praha, z.s.",
@@ -103072,12 +104809,6 @@
    "1065695",
    "Trejtnar Tomáš",
    "TK Kvasiny",
-   "H"
-  ],
-  [
-   "1063480",
-   "Nejedlý Jonáš",
-   "TK Rochlice Liberec",
    "H"
   ],
   [
@@ -103276,6 +105007,12 @@
    "1067968",
    "Čermák Jiří",
    "Tenis Dobříš",
+   "O"
+  ],
+  [
+   "1063480",
+   "Nejedlý Jonáš",
+   "TK Rochlice Liberec",
    "O"
   ]
  ],
@@ -103529,6 +105266,12 @@
    "H"
   ],
   [
+   "1058553",
+   "Šída Tomáš",
+   "TC BORS CLUB",
+   "H"
+  ],
+  [
    "1066449",
    "Kobliha Maxim",
    "TK PRECHEZA Přerov o.s.",
@@ -103676,6 +105419,12 @@
    "1077865",
    "Kavalec David",
    "TK TILIA Brno",
+   "H"
+  ],
+  [
+   "1073934",
+   "Kaštánek Marek",
+   "TENIS SLOVÁCKO z.s.",
    "H"
   ],
   [
@@ -104859,7 +106608,7 @@
   [
    "1070395",
    "Ekici Aziz Jan",
-   "LTC Domažlice",
+   "TK Slavia Plzeň",
    "H"
   ],
   [
@@ -105615,6 +107364,12 @@
    "H"
   ],
   [
+   "1070249",
+   "Provazník Jakub",
+   "TC Ostrava Nová Ves",
+   "H"
+  ],
+  [
    "1071423",
    "Galáš Tobias",
    "Tenisová škola SMART",
@@ -105883,12 +107638,6 @@
    "H"
   ],
   [
-   "1063480",
-   "Nejedlý Jonáš",
-   "TK Rochlice Liberec",
-   "H"
-  ],
-  [
    "1066368",
    "Mazač Danny",
    "TENIS-CENTRUM DTJ HK",
@@ -105945,7 +107694,7 @@
   [
    "1070395",
    "Ekici Aziz Jan",
-   "LTC Domažlice",
+   "TK Slavia Plzeň",
    "H"
   ],
   [
@@ -106019,6 +107768,12 @@
    "Hrnčíř Antonín",
    "SK HAMR, z.s.",
    "H"
+  ],
+  [
+   "1063480",
+   "Nejedlý Jonáš",
+   "TK Rochlice Liberec",
+   "O"
   ]
  ],
  "706128": [
@@ -106611,6 +108366,12 @@
    "H"
   ],
   [
+   "1074533",
+   "Diviš Václav",
+   "TCD Donovalská",
+   "H"
+  ],
+  [
    "1067561",
    "Matějka Václav",
    "TK Spoje Praha, z.s.",
@@ -106877,6 +108638,12 @@
    "Gavlík Jakub",
    "HTK Třebíč",
    "H"
+  ],
+  [
+   "1073934",
+   "Kaštánek Marek",
+   "TENIS SLOVÁCKO z.s.",
+   "H"
   ]
  ],
  "706134": [
@@ -106920,6 +108687,12 @@
    "1071891",
    "Nedvídek Jakub",
    "Renáta Voráčová akademie, z.s.",
+   "H"
+  ],
+  [
+   "1058553",
+   "Šída Tomáš",
+   "TC BORS CLUB",
    "H"
   ],
   [
@@ -107011,6 +108784,12 @@
    "Salava Jiří",
    "TK Znojmo",
    "H"
+  ],
+  [
+   "1074204",
+   "Čepka Jerguš (Z)",
+   "I.ČLTK Praha",
+   "H"
   ]
  ],
  "706135": [
@@ -107018,6 +108797,12 @@
    "1074886",
    "Vaculík Jonáš",
    "Tenisový klub Tesla Brno",
+   "H"
+  ],
+  [
+   "1071423",
+   "Galáš Tobias",
+   "Tenisová škola SMART",
    "H"
   ],
   [
@@ -107120,6 +108905,12 @@
    "1071555",
    "Semaník Teodor",
    "TO TJ Svitavy",
+   "H"
+  ],
+  [
+   "1069273",
+   "Žáček Lambert",
+   "Renáta Voráčová akademie, z.s.",
    "H"
   ],
   [
@@ -107707,6 +109498,12 @@
    "H"
   ],
   [
+   "1067894",
+   "Hanák Sebastián",
+   "TENIS SLOVÁCKO z.s.",
+   "H"
+  ],
+  [
    "1072000",
    "Komenda Šimon",
    "TO TJ Tesla Pardubice",
@@ -107843,7 +109640,7 @@
   [
    "1070395",
    "Ekici Aziz Jan",
-   "LTC Domažlice",
+   "TK Slavia Plzeň",
    "H"
   ],
   [
@@ -108381,12 +110178,6 @@
    "H"
   ],
   [
-   "1074056",
-   "Slyvka Volodymyr (Z)",
-   "LTC Hodonín",
-   "H"
-  ],
-  [
    "1072411",
    "Pšurný Jakub",
    "TK Zlín",
@@ -108531,9 +110322,21 @@
    "H"
   ],
   [
+   "1074204",
+   "Čepka Jerguš (Z)",
+   "I.ČLTK Praha",
+   "H"
+  ],
+  [
    "1077865",
    "Kavalec David",
    "TK TILIA Brno",
+   "O"
+  ],
+  [
+   "1074056",
+   "Slyvka Volodymyr (Z)",
+   "LTC Hodonín",
    "O"
   ]
  ],
@@ -108596,6 +110399,12 @@
    "1074492",
    "Paszkiewicz Bartlomiej (Z)",
    "TK Náchod",
+   "H"
+  ],
+  [
+   "1064412",
+   "Sychra Jakub",
+   "TK Kvasiny",
    "H"
   ],
   [
@@ -108925,7 +110734,7 @@
   [
    "1070395",
    "Ekici Aziz Jan",
-   "LTC Domažlice",
+   "TK Slavia Plzeň",
    "H"
   ],
   [
@@ -109364,6 +111173,12 @@
    "1064803",
    "Kučera Daniel",
    "TO TJ Tesla Pardubice",
+   "H"
+  ],
+  [
+   "1064412",
+   "Sychra Jakub",
+   "TK Kvasiny",
    "H"
   ],
   [
@@ -110587,6 +112402,12 @@
    "H"
   ],
   [
+   "1071423",
+   "Galáš Tobias",
+   "Tenisová škola SMART",
+   "H"
+  ],
+  [
    "1064639",
    "Krajča Tobias",
    "Renáta Voráčová akademie, z.s.",
@@ -111107,6 +112928,18 @@
    "H"
   ],
   [
+   "1065793",
+   "Labudek Marek",
+   "TK Havířov, z.s.",
+   "H"
+  ],
+  [
+   "1070249",
+   "Provazník Jakub",
+   "TC Ostrava Nová Ves",
+   "H"
+  ],
+  [
    "1072258",
    "Ševčík Oliver",
    "SK JC Sport Opava",
@@ -111128,12 +112961,6 @@
    "1065718",
    "Černoch Jan",
    "Rožnovský tenisový klub",
-   "H"
-  ],
-  [
-   "1073054",
-   "Stuchlík Vojtěch",
-   "SKT Frýdlant n.O.",
    "H"
   ],
   [
@@ -111207,6 +113034,24 @@
    "Krajča Tobias",
    "Renáta Voráčová akademie, z.s.",
    "H"
+  ],
+  [
+   "1065328",
+   "Neckář Kevin",
+   "TK Slavia Plzeň",
+   "H"
+  ],
+  [
+   "1073934",
+   "Kaštánek Marek",
+   "TENIS SLOVÁCKO z.s.",
+   "H"
+  ],
+  [
+   "1073054",
+   "Stuchlík Vojtěch",
+   "SKT Frýdlant n.O.",
+   "O"
   ]
  ],
  "706166": [
@@ -111927,9 +113772,21 @@
    "H"
   ],
   [
+   "1073054",
+   "Stuchlík Vojtěch",
+   "SKT Frýdlant n.O.",
+   "H"
+  ],
+  [
    "1064151",
    "Tarina Oliver",
    "Tenisová škola SMART",
+   "H"
+  ],
+  [
+   "1072899",
+   "Špetka Jáchym",
+   "TK Vyškov",
    "H"
   ],
   [
@@ -114559,6 +116416,12 @@
    "H"
   ],
   [
+   "1064412",
+   "Sychra Jakub",
+   "TK Kvasiny",
+   "H"
+  ],
+  [
    "1066891",
    "Bilík Tomáš",
    "LTC Vysoké Mýto",
@@ -115515,6 +117378,12 @@
    "Jurášek Tomáš",
    "TC Bajda Kroměříž",
    "H"
+  ],
+  [
+   "1073934",
+   "Kaštánek Marek",
+   "TENIS SLOVÁCKO z.s.",
+   "H"
   ]
  ],
  "706196": [
@@ -116286,6 +118155,12 @@
    "1071264",
    "Bojko Martin",
    "TC Ostrava Nová Ves",
+   "H"
+  ],
+  [
+   "1073934",
+   "Kaštánek Marek",
+   "TENIS SLOVÁCKO z.s.",
    "H"
   ]
  ],
@@ -118329,6 +120204,12 @@
    "H"
   ],
   [
+   "1064412",
+   "Sychra Jakub",
+   "TK Kvasiny",
+   "H"
+  ],
+  [
    "1066891",
    "Bilík Tomáš",
    "LTC Vysoké Mýto",
@@ -119205,7 +121086,7 @@
   [
    "1070395",
    "Ekici Aziz Jan",
-   "LTC Domažlice",
+   "TK Slavia Plzeň",
    "H"
   ],
   [
@@ -119375,6 +121256,12 @@
    "H"
   ],
   [
+   "1061624",
+   "Mlčuch Matěj",
+   "LTC Houštka",
+   "H"
+  ],
+  [
    "1061190",
    "Dušek Filip",
    "TENIS-CENTRUM DTJ HK",
@@ -119402,6 +121289,12 @@
    "1063516",
    "Holiš Jonáš",
    "TK DEZA Valašské Meziříčí",
+   "H"
+  ],
+  [
+   "1058670",
+   "Alturban Karel",
+   "TK AGROFERT Prostějov",
    "H"
   ],
   [
@@ -119477,6 +121370,12 @@
    "H"
   ],
   [
+   "1060458",
+   "Trnka Matyáš",
+   "Lokomotiva Beroun",
+   "H"
+  ],
+  [
    "1064538",
    "Hadrava Erik",
    "CTA Rudná",
@@ -119498,6 +121397,12 @@
    "1068874",
    "Píštěk David",
    "TC ESO Praha z.s.",
+   "H"
+  ],
+  [
+   "1065015",
+   "Janda Jaromír",
+   "TK Zlín",
    "H"
   ],
   [
@@ -119533,7 +121438,7 @@
   [
    "1070395",
    "Ekici Aziz Jan",
-   "LTC Domažlice",
+   "TK Slavia Plzeň",
    "H"
   ],
   [
@@ -119571,12 +121476,6 @@
    "Otava Michal",
    "Prestige tennis club Frýdek-Místek",
    "H"
-  ],
-  [
-   "1060458",
-   "Trnka Matyáš",
-   "Lokomotiva Beroun",
-   "O"
   ]
  ],
  "706800": [
@@ -120534,12 +122433,6 @@
    "H"
   ],
   [
-   "1063480",
-   "Nejedlý Jonáš",
-   "TK Rochlice Liberec",
-   "H"
-  ],
-  [
    "1073796",
    "Rajský Leon",
    "LTK Liberec",
@@ -120651,6 +122544,12 @@
    "1071184",
    "Janů Štěpán",
    "TK Roudnice n.L.",
+   "O"
+  ],
+  [
+   "1063480",
+   "Nejedlý Jonáš",
+   "TK Rochlice Liberec",
    "O"
   ]
  ],
@@ -121202,7 +123101,7 @@
   [
    "1072120",
    "Horňák David",
-   "-",
+   "TK 2000 Luhačovice",
    "H"
   ],
   [
@@ -133084,12 +134983,6 @@
    "H"
   ],
   [
-   "1068242",
-   "Salido Uruchi Chloe (Z)",
-   "ŽLTC Brno",
-   "H"
-  ],
-  [
    "1069521",
    "Ott Viktorie",
    "TCG Karlovy Vary",
@@ -133099,6 +134992,12 @@
    "1067114",
    "Duchečková Nela",
    "TK Sparta Praha",
+   "H"
+  ],
+  [
+   "1068242",
+   "Salido Uruchi Chloe (Z)",
+   "ŽLTC Brno",
    "Q"
   ],
   [
@@ -133189,7 +135088,7 @@
    "1065071",
    "Čoupková Lara",
    "TK AGROFERT Prostějov",
-   "N"
+   "Q"
   ],
   [
    "1063968",
@@ -133446,6 +135345,12 @@
    "H"
   ],
   [
+   "1070721",
+   "Hamplová Elena",
+   "TK SPORTCENTRUM Mladá Boleslav",
+   "H"
+  ],
+  [
    "1063706",
    "Raslová Dorota",
    "LTK Liberec",
@@ -133473,12 +135378,6 @@
    "1067057",
    "Markusík Stella",
    "TC BORS CLUB",
-   "H"
-  ],
-  [
-   "1074932",
-   "Čížková Amálie",
-   "TK Holice",
    "H"
   ],
   [
@@ -133548,15 +135447,15 @@
    "O"
   ],
   [
-   "1061603",
-   "Hanoušková Adriana",
-   "TK SPORTCENTRUM Mladá Boleslav",
-   "O"
-  ],
-  [
    "1063625",
    "Vystrčilová Viktorie",
    "HTK Třebíč",
+   "O"
+  ],
+  [
+   "1061603",
+   "Hanoušková Adriana",
+   "TK SPORTCENTRUM Mladá Boleslav",
    "O"
   ],
   [
@@ -133636,9 +135535,21 @@
    "Kellová Anna",
    "TK Znojmo",
    "O"
+  ],
+  [
+   "1074932",
+   "Čížková Amálie",
+   "TK Holice",
+   "O"
   ]
  ],
  "806048": [
+  [
+   "1061402",
+   "Prusenovská Inna",
+   "TK Zlín",
+   "H"
+  ],
   [
    "1062890",
    "Surovčíková Leontýna",
@@ -133718,12 +135629,6 @@
    "H"
   ],
   [
-   "1070410",
-   "Tůmová Eliška",
-   "TJ Kraví Hora Brno",
-   "H"
-  ],
-  [
    "1074067",
    "Svobodová Karolína",
    "TC-MJ TENIS Líšeň",
@@ -133742,18 +135647,6 @@
    "N"
   ],
   [
-   "1064750",
-   "Bílková Ema",
-   "TK Vyškov",
-   "N"
-  ],
-  [
-   "1061471",
-   "Frelichová Elena",
-   "TK AGROFERT Prostějov",
-   "N"
-  ],
-  [
    "1065430",
    "Lucká Adriana",
    "TK Vyškov",
@@ -133763,18 +135656,6 @@
    "1074200",
    "Blanáriková Karin (Z)",
    "SK Uherský Brod",
-   "N"
-  ],
-  [
-   "1068613",
-   "Kalousková Kristýna",
-   "Start Brno",
-   "N"
-  ],
-  [
-   "1074503",
-   "Pistová Sofia (Z)",
-   "TC-MJ TENIS Líšeň",
    "N"
   ],
   [
@@ -133874,12 +135755,6 @@
    "O"
   ],
   [
-   "1061402",
-   "Prusenovská Inna",
-   "TK Zlín",
-   "O"
-  ],
-  [
    "1065431",
    "Badinová Julie",
    "BLTC Brno",
@@ -133898,27 +135773,27 @@
    "O"
   ],
   [
-   "1065071",
-   "Čoupková Lara",
-   "TK AGROFERT Prostějov",
-   "O"
-  ],
-  [
    "1066531",
    "Kováčová Marie",
    "SK Tenis Tišnov",
    "O"
   ],
   [
-   "1071137",
-   "Miklíková Šarlota",
-   "TK Kunštát",
-   "O"
-  ],
-  [
    "1066501",
    "Stalčíková Johanka",
    "TENIS SLOVÁCKO z.s.",
+   "O"
+  ],
+  [
+   "1065071",
+   "Čoupková Lara",
+   "TK AGROFERT Prostějov",
+   "O"
+  ],
+  [
+   "1071137",
+   "Miklíková Šarlota",
+   "TK Kunštát",
    "O"
   ],
   [
@@ -133985,6 +135860,36 @@
    "1064253",
    "Fejfarová Sára",
    "TC Brno.",
+   "O"
+  ],
+  [
+   "1061471",
+   "Frelichová Elena",
+   "TK AGROFERT Prostějov",
+   "O"
+  ],
+  [
+   "1064750",
+   "Bílková Ema",
+   "TK Vyškov",
+   "O"
+  ],
+  [
+   "1070410",
+   "Tůmová Eliška",
+   "TJ Kraví Hora Brno",
+   "O"
+  ],
+  [
+   "1068613",
+   "Kalousková Kristýna",
+   "Start Brno",
+   "O"
+  ],
+  [
+   "1074503",
+   "Pistová Sofia (Z)",
+   "TC-MJ TENIS Líšeň",
    "O"
   ]
  ],
@@ -134432,75 +136337,81 @@
    "H"
   ],
   [
-   "1064198",
-   "Jelínková Sara",
-   "TK Na Dolině o.s.",
-   "N"
-  ],
-  [
    "1073929",
    "Mikolášová Sofie",
    "Tenis Nový Jičín,z.s.",
-   "N"
+   "H"
   ],
   [
    "1074753",
    "Kučerová Ema",
    "SK Uherský Brod",
-   "N"
+   "H"
   ],
   [
    "1064879",
    "Klimčáková Julie",
    "TK DEZA Valašské Meziříčí",
-   "N"
+   "H"
   ],
   [
    "1071055",
    "Pavlicová Nina",
    "Tennis Hill Havířov o.s.",
-   "N"
+   "H"
   ],
   [
    "1075947",
    "Kačerovská Julie",
    "TJ TO Sokol Stará Bělá",
-   "N"
+   "H"
   ],
   [
    "1067070",
    "Murinová Karolína",
    "TJ Start Ostrava - Poruba, z.s.",
-   "N"
+   "H"
   ],
   [
    "1075736",
    "Cábová Adéla",
    "Rožnovský tenisový klub",
-   "N"
+   "H"
   ],
   [
    "1071323",
    "Dorušková Lada",
    "TK 2000 Luhačovice",
-   "N"
+   "H"
   ],
   [
    "1072189",
    "Pšenicová Vanesa",
    "Rožnovský tenisový klub",
-   "N"
+   "H"
   ],
   [
    "1076033",
    "Zácha Teodora",
    "SK Vítkovice 1926-Ridera, z.s.",
-   "N"
+   "H"
   ],
   [
    "1068575",
    "Janiczková Ela",
    "SK Vitality Slezsko o.s.",
+   "H"
+  ],
+  [
+   "1061471",
+   "Frelichová Elena",
+   "TK AGROFERT Prostějov",
+   "H"
+  ],
+  [
+   "1064198",
+   "Jelínková Sara",
+   "TK Na Dolině o.s.",
    "N"
   ],
   [
@@ -134546,21 +136457,15 @@
    "O"
   ],
   [
-   "1066501",
-   "Stalčíková Johanka",
-   "TENIS SLOVÁCKO z.s.",
-   "O"
-  ],
-  [
    "1067032",
    "Holková Zdeňka",
    "TC Brno.",
    "O"
   ],
   [
-   "1065430",
-   "Lucká Adriana",
-   "TK Vyškov",
+   "1066501",
+   "Stalčíková Johanka",
+   "TENIS SLOVÁCKO z.s.",
    "O"
   ],
   [
@@ -134570,9 +136475,9 @@
    "O"
   ],
   [
-   "1061471",
-   "Frelichová Elena",
-   "TK AGROFERT Prostějov",
+   "1065430",
+   "Lucká Adriana",
+   "TK Vyškov",
    "O"
   ],
   [
@@ -135140,6 +137045,12 @@
  ],
  "806054": [
   [
+   "1061569",
+   "Bannych Vasilisa",
+   "TK Sparta Praha",
+   "H"
+  ],
+  [
    "1058434",
    "Zídková Tereza",
    "SK HAMR, z.s.",
@@ -135173,12 +137084,6 @@
    "1063010",
    "Polívková Valentýna",
    "TK Slavia Plzeň",
-   "H"
-  ],
-  [
-   "1063195",
-   "Kakos Elizabeth",
-   "LTK Liberec",
    "H"
   ],
   [
@@ -135242,15 +137147,15 @@
    "H"
   ],
   [
-   "1071660",
-   "Kupilíková Bibiana",
-   "TK Sparta Praha",
-   "H"
-  ],
-  [
    "1064449",
    "Miláčková Ema",
    "TK Slavia Plzeň",
+   "H"
+  ],
+  [
+   "1068290",
+   "Neuvirthová Emily",
+   "TK Sparta Praha",
    "H"
   ],
   [
@@ -135335,12 +137240,6 @@
    "1066699",
    "Kratochvílová Natálie",
    "Tenisový klub Benátky nad Jizerou",
-   "O"
-  ],
-  [
-   "1061569",
-   "Bannych Vasilisa",
-   "TK Sparta Praha",
    "O"
   ],
   [
@@ -135443,6 +137342,18 @@
    "1067569",
    "Ščeholeva Elizabeth",
    "TSM Sokol Vysočany z.s.",
+   "O"
+  ],
+  [
+   "1063195",
+   "Kakos Elizabeth",
+   "LTK Liberec",
+   "O"
+  ],
+  [
+   "1071660",
+   "Kupilíková Bibiana",
+   "TK Sparta Praha",
    "O"
   ]
  ],
@@ -135547,6 +137458,12 @@
    "1072113",
    "Andresová Adéla",
    "TK Spartak Jihlava",
+   "N"
+  ],
+  [
+   "1066763",
+   "Reiská Lilly Kristýna",
+   "SKT Frýdlant n.O.",
    "N"
   ],
   [
@@ -135717,6 +137634,12 @@
    "1060278",
    "Mottlová Klaudie",
    "TK Slavia Plzeň",
+   "H"
+  ],
+  [
+   "1058272",
+   "Kahounová Sofie",
+   "TK Sparta Praha",
    "H"
   ],
   [
@@ -136064,6 +137987,18 @@
    "H"
   ],
   [
+   "1066699",
+   "Kratochvílová Natálie",
+   "Tenisový klub Benátky nad Jizerou",
+   "H"
+  ],
+  [
+   "1064092",
+   "Fialová Veronika",
+   "TENIS VLAŠIM,z.s.",
+   "H"
+  ],
+  [
    "1072093",
    "Vlčková Adéla",
    "SK Tenis Mýto, z.s.",
@@ -136187,12 +138122,6 @@
    "1070447",
    "Műllerová Elizabet",
    "TK Lokomotiva Plzeň z.s.",
-   "O"
-  ],
-  [
-   "1066699",
-   "Kratochvílová Natálie",
-   "Tenisový klub Benátky nad Jizerou",
    "O"
   ],
   [
@@ -136524,6 +138453,12 @@
    "H"
   ],
   [
+   "1062276",
+   "Mašková Anna",
+   "TK Louny",
+   "H"
+  ],
+  [
    "1074050",
    "Zieglerová Lilly",
    "TCG Karlovy Vary",
@@ -136700,6 +138635,12 @@
    "H"
   ],
   [
+   "1069521",
+   "Ott Viktorie",
+   "TCG Karlovy Vary",
+   "H"
+  ],
+  [
    "1060886",
    "Hotová Veronika",
    "SK HAMR, z.s.",
@@ -136724,9 +138665,9 @@
    "H"
   ],
   [
-   "1068254",
-   "Vonásková Naira Niké",
-   "Tenisová škola Lucie Hradecké z.s.",
+   "1065225",
+   "Gerlichová Agáta",
+   "LTC Rakovník",
    "H"
   ],
   [
@@ -136974,6 +138915,12 @@
    "Trkovská Ema",
    "SK HAMR, z.s.",
    "O"
+  ],
+  [
+   "1068254",
+   "Vonásková Naira Niké",
+   "Tenisová škola Lucie Hradecké z.s.",
+   "O"
   ]
  ],
  "806061": [
@@ -136999,6 +138946,12 @@
    "1060278",
    "Mottlová Klaudie",
    "TK Slavia Plzeň",
+   "H"
+  ],
+  [
+   "1069521",
+   "Ott Viktorie",
+   "TCG Karlovy Vary",
    "H"
   ],
   [
@@ -137035,6 +138988,12 @@
    "1070631",
    "Skoupá Natálie",
    "Pliskova Tennis Academy-Říčany",
+   "H"
+  ],
+  [
+   "1065225",
+   "Gerlichová Agáta",
+   "LTC Rakovník",
    "H"
   ],
   [
@@ -137298,6 +139257,12 @@
    "H"
   ],
   [
+   "1065225",
+   "Gerlichová Agáta",
+   "LTC Rakovník",
+   "H"
+  ],
+  [
    "1063010",
    "Polívková Valentýna",
    "TK Slavia Plzeň",
@@ -137474,6 +139439,18 @@
    "H"
   ],
   [
+   "1065831",
+   "Nezhodová Anežka",
+   "SKT Frýdlant n.O.",
+   "H"
+  ],
+  [
+   "1067113",
+   "Gontková Renáta",
+   "SKT Frýdlant n.O.",
+   "H"
+  ],
+  [
    "1068594",
    "Nádvorníková Lucie",
    "SKT Frýdlant n.O.",
@@ -137579,12 +139556,6 @@
    "1067650",
    "Syrová Anna",
    "TJ Zbrojovka Vsetín",
-   "H"
-  ],
-  [
-   "1066624",
-   "Syptáková Timea",
-   "TK PRECHEZA Přerov o.s.",
    "H"
   ],
   [
@@ -137696,6 +139667,12 @@
    "H"
   ],
   [
+   "1067070",
+   "Murinová Karolína",
+   "TJ Start Ostrava - Poruba, z.s.",
+   "H"
+  ],
+  [
    "1063471",
    "Schreierová Stella",
    "SK JC Sport Opava",
@@ -137705,6 +139682,12 @@
    "1065515",
    "Semelová Ema",
    "TK Milo Olomouc",
+   "O"
+  ],
+  [
+   "1066624",
+   "Syptáková Timea",
+   "TK PRECHEZA Přerov o.s.",
    "O"
   ]
  ],
@@ -137740,12 +139723,6 @@
    "H"
   ],
   [
-   "1068254",
-   "Vonásková Naira Niké",
-   "Tenisová škola Lucie Hradecké z.s.",
-   "H"
-  ],
-  [
    "1066820",
    "Zifčáková Sophie",
    "TK Sparta Praha",
@@ -137755,6 +139732,12 @@
    "1064890",
    "Hůry Sofie",
    "TK Pelhřimov",
+   "H"
+  ],
+  [
+   "1065225",
+   "Gerlichová Agáta",
+   "LTC Rakovník",
    "H"
   ],
   [
@@ -137833,6 +139816,18 @@
    "1067482",
    "Kohoutková Magdaléna",
    "Sokol Smíchov I.",
+   "H"
+  ],
+  [
+   "1067943",
+   "Daniel Mia (Z)",
+   "TKB Hrušovany z.s.",
+   "H"
+  ],
+  [
+   "1070331",
+   "Pospíchalová Katarína (Z)",
+   "TKB Hrušovany z.s.",
    "H"
   ],
   [
@@ -137942,6 +139937,12 @@
    "Bannych Vasilisa",
    "TK Sparta Praha",
    "O"
+  ],
+  [
+   "1068254",
+   "Vonásková Naira Niké",
+   "Tenisová škola Lucie Hradecké z.s.",
+   "O"
   ]
  ],
  "806065": [
@@ -137997,12 +139998,6 @@
    "1061930",
    "Peštálová Natálie",
    "TC Brno.",
-   "H"
-  ],
-  [
-   "1067716",
-   "Opielová Adéla",
-   "SK Aritma Praha",
    "H"
   ],
   [
@@ -138087,6 +140082,18 @@
    "1066709",
    "Hlavsová Miluše",
    "Tenisový klub Benátky nad Jizerou",
+   "H"
+  ],
+  [
+   "1067943",
+   "Daniel Mia (Z)",
+   "TKB Hrušovany z.s.",
+   "H"
+  ],
+  [
+   "1070331",
+   "Pospíchalová Katarína (Z)",
+   "TKB Hrušovany z.s.",
    "H"
   ],
   [
@@ -138186,6 +140193,12 @@
    "H"
   ],
   [
+   "1068290",
+   "Neuvirthová Emily",
+   "TK Sparta Praha",
+   "H"
+  ],
+  [
    "1071603",
    "Uhrinová Emma",
    "TK Slavia Plzeň",
@@ -138213,6 +140226,12 @@
    "1067648",
    "Nousková Laura",
    "LTC Tábor 1903",
+   "O"
+  ],
+  [
+   "1067716",
+   "Opielová Adéla",
+   "SK Aritma Praha",
    "O"
   ]
  ],
@@ -138284,6 +140303,12 @@
    "H"
   ],
   [
+   "1067413",
+   "Kana Sophie Madeleine",
+   "LTC Praha",
+   "H"
+  ],
+  [
    "1070555",
    "Židlická Karolína",
    "Wilson tenis centrum z.s.",
@@ -138317,6 +140342,18 @@
    "1074050",
    "Zieglerová Lilly",
    "TCG Karlovy Vary",
+   "H"
+  ],
+  [
+   "1067943",
+   "Daniel Mia (Z)",
+   "TKB Hrušovany z.s.",
+   "H"
+  ],
+  [
+   "1070331",
+   "Pospíchalová Katarína (Z)",
+   "TKB Hrušovany z.s.",
    "H"
   ],
   [
@@ -138546,6 +140583,12 @@
    "H"
   ],
   [
+   "1067113",
+   "Gontková Renáta",
+   "SKT Frýdlant n.O.",
+   "H"
+  ],
+  [
    "1064558",
    "Abrahamcziková Nina",
    "SPORTOVNÍ KLUB KOUTY z.s.",
@@ -138636,12 +140679,6 @@
    "H"
   ],
   [
-   "1061280",
-   "Šidlová Sofie",
-   "TK PRECHEZA Přerov o.s.",
-   "H"
-  ],
-  [
    "1074480",
    "Škripková Timea (Z)",
    "SK Vitality Slezsko o.s.",
@@ -138684,9 +140721,9 @@
    "H"
   ],
   [
-   "1067943",
-   "Daniel Mia (Z)",
-   "TKB Hrušovany z.s.",
+   "1061669",
+   "Pietroszová Sofie",
+   "TC Třinec",
    "H"
   ],
   [
@@ -138774,12 +140811,6 @@
    "H"
   ],
   [
-   "1074753",
-   "Kučerová Ema",
-   "SK Uherský Brod",
-   "H"
-  ],
-  [
    "1070596",
    "Skřížalová Tereza",
    "Tennis Hill Havířov o.s.",
@@ -138825,6 +140856,24 @@
    "1063471",
    "Schreierová Stella",
    "SK JC Sport Opava",
+   "O"
+  ],
+  [
+   "1061280",
+   "Šidlová Sofie",
+   "TK PRECHEZA Přerov o.s.",
+   "O"
+  ],
+  [
+   "1067943",
+   "Daniel Mia (Z)",
+   "TKB Hrušovany z.s.",
+   "O"
+  ],
+  [
+   "1074753",
+   "Kučerová Ema",
+   "SK Uherský Brod",
    "O"
   ]
  ],
@@ -139090,6 +141139,12 @@
    "H"
   ],
   [
+   "1066699",
+   "Kratochvílová Natálie",
+   "Tenisový klub Benátky nad Jizerou",
+   "H"
+  ],
+  [
    "1060795",
    "Pavlasová Kristýna",
    "SK Týniště nad Orlicí",
@@ -139198,12 +141253,6 @@
    "H"
   ],
   [
-   "1064750",
-   "Bílková Ema",
-   "TK Vyškov",
-   "H"
-  ],
-  [
    "1071137",
    "Miklíková Šarlota",
    "TK Kunštát",
@@ -139273,6 +141322,12 @@
    "1074753",
    "Kučerová Ema",
    "SK Uherský Brod",
+   "O"
+  ],
+  [
+   "1064750",
+   "Bílková Ema",
+   "TK Vyškov",
    "O"
   ]
  ],
@@ -139368,12 +141423,6 @@
    "H"
   ],
   [
-   "1064750",
-   "Bílková Ema",
-   "TK Vyškov",
-   "H"
-  ],
-  [
    "1073929",
    "Mikolášová Sofie",
    "Tenis Nový Jičín,z.s.",
@@ -139431,6 +141480,12 @@
    "1063968",
    "Lázníčková Elvíra",
    "TENIS-CENTRUM DTJ HK",
+   "O"
+  ],
+  [
+   "1064750",
+   "Bílková Ema",
+   "TK Vyškov",
    "O"
   ]
  ],
@@ -139574,12 +141629,6 @@
    "H"
   ],
   [
-   "1064750",
-   "Bílková Ema",
-   "TK Vyškov",
-   "H"
-  ],
-  [
    "1066501",
    "Stalčíková Johanka",
    "TENIS SLOVÁCKO z.s.",
@@ -139662,6 +141711,12 @@
    "Schreierová Stella",
    "SK JC Sport Opava",
    "O"
+  ],
+  [
+   "1064750",
+   "Bílková Ema",
+   "TK Vyškov",
+   "O"
   ]
  ],
  "806073": [
@@ -139696,6 +141751,12 @@
    "H"
   ],
   [
+   "1066699",
+   "Kratochvílová Natálie",
+   "Tenisový klub Benátky nad Jizerou",
+   "H"
+  ],
+  [
    "1066820",
    "Zifčáková Sophie",
    "TK Sparta Praha",
@@ -139711,6 +141772,12 @@
    "1060646",
    "Hrnčířová Barbora",
    "Pliskova Tennis Academy-Říčany",
+   "H"
+  ],
+  [
+   "1065225",
+   "Gerlichová Agáta",
+   "LTC Rakovník",
    "H"
   ],
   [
@@ -139852,6 +141919,12 @@
    "H"
   ],
   [
+   "1069875",
+   "Lattnerová Michaela",
+   "TK Znojmo",
+   "H"
+  ],
+  [
    "1074984",
    "Karasová Alexandra",
    "TC Brno.",
@@ -139899,6 +141972,12 @@
    "1067114",
    "Duchečková Nela",
    "TK Sparta Praha",
+   "H"
+  ],
+  [
+   "1066699",
+   "Kratochvílová Natálie",
+   "Tenisový klub Benátky nad Jizerou",
    "H"
   ],
   [
@@ -140066,6 +142145,12 @@
    "H"
   ],
   [
+   "1066699",
+   "Kratochvílová Natálie",
+   "Tenisový klub Benátky nad Jizerou",
+   "H"
+  ],
+  [
    "1066820",
    "Zifčáková Sophie",
    "TK Sparta Praha",
@@ -140200,12 +142285,6 @@
  ],
  "806076": [
   [
-   "1063968",
-   "Lázníčková Elvíra",
-   "TENIS-CENTRUM DTJ HK",
-   "H"
-  ],
-  [
    "1071107",
    "Šindelářová Johana",
    "TK Milevsko, z.s.",
@@ -140221,6 +142300,12 @@
    "1067114",
    "Duchečková Nela",
    "TK Sparta Praha",
+   "H"
+  ],
+  [
+   "1066699",
+   "Kratochvílová Natálie",
+   "Tenisový klub Benátky nad Jizerou",
    "H"
   ],
   [
@@ -140251,6 +142336,12 @@
    "1070631",
    "Skoupá Natálie",
    "Pliskova Tennis Academy-Říčany",
+   "H"
+  ],
+  [
+   "1065225",
+   "Gerlichová Agáta",
+   "LTC Rakovník",
    "H"
   ],
   [
@@ -140443,6 +142534,12 @@
    "1070784",
    "Hanáková Viktorie",
    "SK HAMR, z.s.",
+   "O"
+  ],
+  [
+   "1063968",
+   "Lázníčková Elvíra",
+   "TENIS-CENTRUM DTJ HK",
    "O"
   ]
  ],
@@ -140920,9 +143017,27 @@
    "H"
   ],
   [
+   "1076913",
+   "Sochorová Anna",
+   "TJ Sokol Bedřichov Jihlava",
+   "H"
+  ],
+  [
    "1072404",
    "Čentéšová Žasmina",
    "SK SPORTCENTRUM Roudná",
+   "H"
+  ],
+  [
+   "1073945",
+   "Kočicová Stela",
+   "TK Vyškov",
+   "H"
+  ],
+  [
+   "1067492",
+   "Růžičková Sabina",
+   "TJ TK Neratovice",
    "H"
   ],
   [
@@ -141121,6 +143236,18 @@
    "1062157",
    "Rieglová Adéla",
    "LTK Bílina",
+   "H"
+  ],
+  [
+   "1067754",
+   "Venclíčková Nela",
+   "ŽLTC Brno",
+   "H"
+  ],
+  [
+   "1072697",
+   "Novotná Natálie",
+   "TENIS-CENTRUM DTJ HK",
    "H"
   ],
   [
@@ -141392,6 +143519,12 @@
    "H"
   ],
   [
+   "1065431",
+   "Badinová Julie",
+   "BLTC Brno",
+   "H"
+  ],
+  [
    "1067217",
    "Mičková Eliška",
    "TK TILIA Brno",
@@ -141455,6 +143588,12 @@
    "1064235",
    "Dvořáková Anna",
    "ŽLTC Brno",
+   "H"
+  ],
+  [
+   "1075300",
+   "Švecová Lujza (Z)",
+   "TKB Hrušovany z.s.",
    "H"
   ],
   [
@@ -142496,6 +144635,18 @@
    "H"
   ],
   [
+   "1060278",
+   "Mottlová Klaudie",
+   "TK Slavia Plzeň",
+   "H"
+  ],
+  [
+   "1062297",
+   "Fröhlichová Emma",
+   "Tenisový klub KONSTRUKTIVA, z.s.",
+   "H"
+  ],
+  [
    "1066820",
    "Zifčáková Sophie",
    "TK Sparta Praha",
@@ -142535,6 +144686,12 @@
    "1067891",
    "Šuláková Emma",
    "LTC VITON České Budějovice,z.s.",
+   "H"
+  ],
+  [
+   "1065608",
+   "Klasová Ema",
+   "Tenis Klub Strakonice, spolek",
    "H"
   ],
   [
@@ -142884,6 +145041,12 @@
    "H"
   ],
   [
+   "1061801",
+   "Strnadová Elin",
+   "TK SPORTCENTRUM Mladá Boleslav",
+   "H"
+  ],
+  [
    "1068024",
    "Mahdal Melanie",
    "Pliskova Tennis Academy-Říčany",
@@ -142959,6 +145122,12 @@
    "1070585",
    "Vocásková Aneta",
    "SK Tenis Rohatsko",
+   "H"
+  ],
+  [
+   "1070721",
+   "Hamplová Elena",
+   "TK SPORTCENTRUM Mladá Boleslav",
    "H"
   ],
   [
@@ -143306,6 +145475,12 @@
    "Rieglová Adéla",
    "LTK Bílina",
    "H"
+  ],
+  [
+   "1068463",
+   "Křesáková Karolína",
+   "TK Most",
+   "H"
   ]
  ],
  "806092": [
@@ -143576,6 +145751,12 @@
  ],
  "806093": [
   [
+   "1062297",
+   "Fröhlichová Emma",
+   "Tenisový klub KONSTRUKTIVA, z.s.",
+   "H"
+  ],
+  [
    "1066820",
    "Zifčáková Sophie",
    "TK Sparta Praha",
@@ -143621,6 +145802,12 @@
    "1074050",
    "Zieglerová Lilly",
    "TCG Karlovy Vary",
+   "H"
+  ],
+  [
+   "1066963",
+   "Pečená Lucie",
+   "SK Aritma Praha",
    "H"
   ],
   [
@@ -143745,6 +145932,12 @@
    "1068242",
    "Salido Uruchi Chloe (Z)",
    "ŽLTC Brno",
+   "H"
+  ],
+  [
+   "1062297",
+   "Fröhlichová Emma",
+   "Tenisový klub KONSTRUKTIVA, z.s.",
    "H"
   ],
   [
@@ -144028,6 +146221,12 @@
    "H"
   ],
   [
+   "1065431",
+   "Badinová Julie",
+   "BLTC Brno",
+   "H"
+  ],
+  [
    "1063625",
    "Vystrčilová Viktorie",
    "HTK Třebíč",
@@ -144076,6 +146275,12 @@
    "H"
   ],
   [
+   "1064253",
+   "Fejfarová Sára",
+   "TC Brno.",
+   "H"
+  ],
+  [
    "1067943",
    "Daniel Mia (Z)",
    "TKB Hrušovany z.s.",
@@ -144091,6 +146296,12 @@
    "1065125",
    "Trojková Ema",
    "LTC Hodonín",
+   "H"
+  ],
+  [
+   "1070331",
+   "Pospíchalová Katarína (Z)",
+   "TKB Hrušovany z.s.",
    "H"
   ],
   [
@@ -144636,6 +146847,12 @@
    "H"
   ],
   [
+   "1068898",
+   "Vaculová Julie",
+   "SLOVAN HRANICE, z.s.",
+   "H"
+  ],
+  [
    "1075419",
    "Vrubel Mirra",
    "Pliskova Tennis Academy-Říčany",
@@ -144962,6 +147179,18 @@
    "Nováková Ema",
    "SK Štětí",
    "H"
+  ],
+  [
+   "1068463",
+   "Křesáková Karolína",
+   "TK Most",
+   "H"
+  ],
+  [
+   "1072697",
+   "Novotná Natálie",
+   "TENIS-CENTRUM DTJ HK",
+   "H"
   ]
  ],
  "806104": [
@@ -145127,6 +147356,12 @@
    "1068024",
    "Mahdal Melanie",
    "Pliskova Tennis Academy-Říčany",
+   "H"
+  ],
+  [
+   "1067941",
+   "Svítoková Sophia",
+   "TP POINT FM",
    "H"
   ],
   [
@@ -145827,6 +148062,12 @@
    "1074700",
    "Slávková Gréta (Z)",
    "TENIS SLOVÁCKO z.s.",
+   "H"
+  ],
+  [
+   "1067943",
+   "Daniel Mia (Z)",
+   "TKB Hrušovany z.s.",
    "H"
   ],
   [
@@ -146675,6 +148916,12 @@
    "1072522",
    "Seilerová Isabela",
    "TCD Donovalská",
+   "H"
+  ],
+  [
+   "1072697",
+   "Novotná Natálie",
+   "TENIS-CENTRUM DTJ HK",
    "H"
   ],
   [
@@ -147529,6 +149776,12 @@
    "1067891",
    "Šuláková Emma",
    "LTC VITON České Budějovice,z.s.",
+   "H"
+  ],
+  [
+   "1065260",
+   "Postulgina Nikol (Z)",
+   "TK Sparta Praha",
    "H"
   ],
   [
@@ -148812,6 +151065,12 @@
    "Hájková Kristýna",
    "TK Sparta Praha",
    "H"
+  ],
+  [
+   "1074753",
+   "Kučerová Ema",
+   "SK Uherský Brod",
+   "O"
   ]
  ],
  "806124": [
@@ -149882,6 +152141,12 @@
    "H"
   ],
   [
+   "1068376",
+   "Hančová Alžběta",
+   "TENIS-CENTRUM DTJ HK",
+   "H"
+  ],
+  [
    "1073757",
    "Skalská Magdaléna",
    "TENIS-CENTRUM DTJ HK",
@@ -150216,6 +152481,12 @@
    "H"
   ],
   [
+   "1065260",
+   "Postulgina Nikol (Z)",
+   "TK Sparta Praha",
+   "H"
+  ],
+  [
    "1061203",
    "Vykydalová Ester",
    "Pála Vízner Tennis z.s.",
@@ -150237,6 +152508,12 @@
    "1071315",
    "Burešová Zuzana",
    "TK Písnice",
+   "H"
+  ],
+  [
+   "1068454",
+   "Procházková Emma",
+   "TK Sport Kolovraty",
    "H"
   ],
   [
@@ -150658,6 +152935,12 @@
    "H"
   ],
   [
+   "1072697",
+   "Novotná Natálie",
+   "TENIS-CENTRUM DTJ HK",
+   "H"
+  ],
+  [
    "1071660",
    "Kupilíková Bibiana",
    "TK Sparta Praha",
@@ -150872,6 +153155,12 @@
    "H"
   ],
   [
+   "1064235",
+   "Dvořáková Anna",
+   "ŽLTC Brno",
+   "H"
+  ],
+  [
    "1067943",
    "Daniel Mia (Z)",
    "TKB Hrušovany z.s.",
@@ -150881,6 +153170,12 @@
    "1064081",
    "Petrželová Claudie",
    "TENIS SLOVÁCKO z.s.",
+   "H"
+  ],
+  [
+   "1074038",
+   "Hanzalová Stella (Z)",
+   "TK Zlín",
    "H"
   ],
   [
@@ -151397,6 +153692,12 @@
    "1067739",
    "Matesová Patrície",
    "TC Brno.",
+   "H"
+  ],
+  [
+   "1070447",
+   "Műllerová Elizabet",
+   "TK Lokomotiva Plzeň z.s.",
    "H"
   ],
   [
@@ -152804,6 +155105,12 @@
    "Johannis Leontýna",
    "TK Most",
    "H"
+  ],
+  [
+   "1068463",
+   "Křesáková Karolína",
+   "TK Most",
+   "H"
   ]
  ],
  "806149": [
@@ -152966,6 +155273,12 @@
    "H"
   ],
   [
+   "1063446",
+   "Záhoříková Eva",
+   "Tenisový klub Eden HK",
+   "H"
+  ],
+  [
    "1060795",
    "Pavlasová Kristýna",
    "SK Týniště nad Orlicí",
@@ -152975,6 +155288,12 @@
    "1072068",
    "Dvořáková Sandra",
    "TC Dvůr Králové, z.s.",
+   "H"
+  ],
+  [
+   "1067941",
+   "Svítoková Sophia",
+   "TP POINT FM",
    "H"
   ],
   [
@@ -154288,6 +156607,12 @@
  ],
  "806160": [
   [
+   "1066820",
+   "Zifčáková Sophie",
+   "TK Sparta Praha",
+   "H"
+  ],
+  [
    "1072093",
    "Vlčková Adéla",
    "SK Tenis Mýto, z.s.",
@@ -154315,6 +156640,12 @@
    "1062420",
    "Kroupová Lucie",
    "LTC Sušice",
+   "H"
+  ],
+  [
+   "1069361",
+   "Klasnová Nikol",
+   "TK Slavia Plzeň",
    "H"
   ],
   [
@@ -154819,9 +157150,9 @@
  ],
  "806165": [
   [
-   "1063471",
-   "Schreierová Stella",
-   "SK JC Sport Opava",
+   "1063968",
+   "Lázníčková Elvíra",
+   "TENIS-CENTRUM DTJ HK",
    "H"
   ],
   [
@@ -154991,6 +157322,18 @@
    "Kačerovská Julie",
    "TJ TO Sokol Stará Bělá",
    "H"
+  ],
+  [
+   "1067070",
+   "Murinová Karolína",
+   "TJ Start Ostrava - Poruba, z.s.",
+   "H"
+  ],
+  [
+   "1063471",
+   "Schreierová Stella",
+   "SK JC Sport Opava",
+   "O"
   ]
  ],
  "806166": [
@@ -155621,6 +157964,12 @@
    "H"
   ],
   [
+   "1074338",
+   "Hudecová Vanesa (Z)",
+   "ČTS - klub",
+   "H"
+  ],
+  [
    "1067879",
    "Matušů Marie",
    "TK Havířov, z.s.",
@@ -155654,6 +158003,12 @@
    "1074700",
    "Slávková Gréta (Z)",
    "TENIS SLOVÁCKO z.s.",
+   "H"
+  ],
+  [
+   "1067943",
+   "Daniel Mia (Z)",
+   "TKB Hrušovany z.s.",
    "H"
   ],
   [
@@ -155726,6 +158081,12 @@
    "1065012",
    "Gregůrková Adéla",
    "Jiskra Otrokovice",
+   "H"
+  ],
+  [
+   "1077905",
+   "Bednáriková Laura (Z)",
+   "TK 2000 Luhačovice",
    "H"
   ],
   [
@@ -156246,6 +158607,12 @@
    "1063968",
    "Lázníčková Elvíra",
    "TENIS-CENTRUM DTJ HK",
+   "H"
+  ],
+  [
+   "1065431",
+   "Badinová Julie",
+   "BLTC Brno",
    "H"
   ],
   [
@@ -157039,6 +159406,12 @@
    "H"
   ],
   [
+   "1067365",
+   "Hájková Sofie",
+   "TJ Solidarita Praha 10",
+   "H"
+  ],
+  [
    "1066820",
    "Zifčáková Sophie",
    "TK Sparta Praha",
@@ -157048,6 +159421,12 @@
    "1068024",
    "Mahdal Melanie",
    "Pliskova Tennis Academy-Říčany",
+   "H"
+  ],
+  [
+   "1067941",
+   "Svítoková Sophia",
+   "TP POINT FM",
    "H"
   ],
   [
@@ -157953,6 +160332,12 @@
    "Kučerová Ema",
    "SK Uherský Brod",
    "H"
+  ],
+  [
+   "1072697",
+   "Novotná Natálie",
+   "TENIS-CENTRUM DTJ HK",
+   "H"
   ]
  ],
  "806186": [
@@ -158600,15 +160985,15 @@
  ],
  "806190": [
   [
-   "1063471",
-   "Schreierová Stella",
-   "SK JC Sport Opava",
-   "H"
-  ],
-  [
    "1067318",
    "Mikesková Vivien",
    "Prime tennis club, z.s.",
+   "H"
+  ],
+  [
+   "1067941",
+   "Svítoková Sophia",
+   "TP POINT FM",
    "H"
   ],
   [
@@ -158639,6 +161024,12 @@
    "1074648",
    "Löfflerová Adela (Z)",
    "ČTS - klub",
+   "H"
+  ],
+  [
+   "1067943",
+   "Daniel Mia (Z)",
+   "TKB Hrušovany z.s.",
    "H"
   ],
   [
@@ -158700,6 +161091,12 @@
    "Nádvorníková Julie",
    "SKT Frýdlant n.O.",
    "H"
+  ],
+  [
+   "1063471",
+   "Schreierová Stella",
+   "SK JC Sport Opava",
+   "O"
   ]
  ],
  "806191": [
@@ -159555,6 +161952,12 @@
    "1068530",
    "Polášková Klaudia",
    "Wilson tenis centrum z.s.",
+   "H"
+  ],
+  [
+   "1068463",
+   "Křesáková Karolína",
+   "TK Most",
    "H"
   ]
  ],
@@ -160916,6 +163319,12 @@
    "H"
   ],
   [
+   "1064253",
+   "Fejfarová Sára",
+   "TC Brno.",
+   "H"
+  ],
+  [
    "1067943",
    "Daniel Mia (Z)",
    "TKB Hrušovany z.s.",
@@ -161111,6 +163520,12 @@
    "1075817",
    "Stejskalová Ella",
    "TC-MJ TENIS Líšeň",
+   "H"
+  ],
+  [
+   "1069875",
+   "Lattnerová Michaela",
+   "TK Znojmo",
    "H"
   ]
  ],
@@ -161585,12 +164000,6 @@
  ],
  "806210": [
   [
-   "1063471",
-   "Schreierová Stella",
-   "SK JC Sport Opava",
-   "H"
-  ],
-  [
    "1064187",
    "Vychodilová Barbora",
    "TC Ostrava Nová Ves",
@@ -161727,6 +164136,18 @@
    "Janiczková Ela",
    "SK Vitality Slezsko o.s.",
    "H"
+  ],
+  [
+   "1067070",
+   "Murinová Karolína",
+   "TJ Start Ostrava - Poruba, z.s.",
+   "H"
+  ],
+  [
+   "1063471",
+   "Schreierová Stella",
+   "SK JC Sport Opava",
+   "O"
   ]
  ],
  "806211": [
@@ -162277,6 +164698,12 @@
    "H"
   ],
   [
+   "1067492",
+   "Růžičková Sabina",
+   "TJ TK Neratovice",
+   "H"
+  ],
+  [
    "1067575",
    "TINAJERO Marta",
    "Sokol Smíchov I.",
@@ -162436,6 +164863,12 @@
    "1072522",
    "Seilerová Isabela",
    "TCD Donovalská",
+   "H"
+  ],
+  [
+   "1072697",
+   "Novotná Natálie",
+   "TENIS-CENTRUM DTJ HK",
    "H"
   ]
  ],
@@ -163294,6 +165727,12 @@
    "1058681",
    "Koulová Stella",
    "TK Sparta Praha",
+   "H"
+  ],
+  [
+   "1067287",
+   "Krainová Kristýna",
+   "SK Vitality Slezsko o.s.",
    "H"
   ],
   [
@@ -167696,33 +170135,15 @@
  ],
  "906024": [
   [
-   "1071529",
-   "Blatská Kateřina",
-   "TK Lokomotiva Plzeň z.s.",
-   "N"
-  ],
-  [
    "1077679",
    "Chalemskij Matvei",
    "I.ČLTK Praha",
    "N"
   ],
   [
-   "1072911",
-   "Ansorge Viktorie",
-   "Pliskova Tennis Academy-Říčany",
-   "N"
-  ],
-  [
    "1077585",
    "Rytíř Robin Samuel",
    "I.ČLTK Praha",
-   "N"
-  ],
-  [
-   "1074259",
-   "Boušková Adéla",
-   "TK Sezimovo Ústí",
    "N"
   ],
   [
@@ -167870,6 +170291,12 @@
    "N"
   ],
   [
+   "1070877",
+   "Samková Laura",
+   "TENIS-CENTRUM DTJ HK",
+   "N"
+  ],
+  [
    "1076609",
    "Vávrová Viola",
    "ČLTK Bižuterie Jablonec n. N., z. s.",
@@ -167891,6 +170318,24 @@
    "1070987",
    "Sochorová Evelýna",
    "TK Lokomotiva Plzeň z.s.",
+   "O"
+  ],
+  [
+   "1071529",
+   "Blatská Kateřina",
+   "TK Lokomotiva Plzeň z.s.",
+   "O"
+  ],
+  [
+   "1072911",
+   "Ansorge Viktorie",
+   "Pliskova Tennis Academy-Říčany",
+   "O"
+  ],
+  [
+   "1074259",
+   "Boušková Adéla",
+   "TK Sezimovo Ústí",
    "O"
   ]
  ],
@@ -168069,16 +170514,22 @@
    "H"
   ],
   [
-   "1070877",
-   "Samková Laura",
-   "TENIS-CENTRUM DTJ HK",
-   "H"
-  ],
-  [
    "1077701",
    "Podlesný Kristian",
    "TENIS-CENTRUM DTJ HK",
    "H"
+  ],
+  [
+   "1075911",
+   "Vejrych Patrik",
+   "Tennis club Litomyšl, z.s.",
+   "H"
+  ],
+  [
+   "1070877",
+   "Samková Laura",
+   "TENIS-CENTRUM DTJ HK",
+   "O"
   ]
  ],
  "906029": [
@@ -168159,6 +170610,12 @@
    "Dolejš Maxim",
    "Tennis Hill Havířov o.s.",
    "H"
+  ],
+  [
+   "1075533",
+   "Procházková Mariana",
+   "Sokol Letovice",
+   "H"
   ]
  ],
  "906031": [
@@ -168184,6 +170641,12 @@
    "1078026",
    "Sofia Nováková",
    "TK Ústí n. Orlicí",
+   "H"
+  ],
+  [
+   "1075911",
+   "Vejrych Patrik",
+   "Tennis club Litomyšl, z.s.",
    "H"
   ]
  ],
@@ -168396,6 +170859,12 @@
    "1077325",
    "Daniel Timotej (Z)",
    "ČTS - klub",
+   "H"
+  ],
+  [
+   "1076065",
+   "Trnecka Frantisek",
+   "TK AGROFERT Prostějov",
    "H"
   ]
  ],
@@ -168661,7 +171130,14 @@
    "H"
   ]
  ],
- "906045": [],
+ "906045": [
+  [
+   "1076065",
+   "Trnecka Frantisek",
+   "TK AGROFERT Prostějov",
+   "H"
+  ]
+ ],
  "906046": [
   [
    "1077144",
@@ -168705,6 +171181,12 @@
    "1074129",
    "Vaidlová Emily",
    "TK Škoda Plzeň z.s.",
+   "H"
+  ],
+  [
+   "1071606",
+   "Študent Michal",
+   "TK Slavia Plzeň",
    "H"
   ]
  ],
@@ -168971,6 +171453,18 @@
    "Adámek Jonáš",
    "TK 2000 Luhačovice",
    "H"
+  ],
+  [
+   "1074843",
+   "Nožička Michal",
+   "TJ Sokol Uherský Brod",
+   "H"
+  ],
+  [
+   "1078115",
+   "Koktavá Laura",
+   "SK Uherský Brod",
+   "H"
   ]
  ],
  "906058": [
@@ -169052,6 +171546,12 @@
    "1077474",
    "Kořán Oliver",
    "Renáta Voráčová akademie, z.s.",
+   "H"
+  ],
+  [
+   "1076065",
+   "Trnecka Frantisek",
+   "TK AGROFERT Prostějov",
    "H"
   ],
   [
@@ -169685,7 +172185,14 @@
    "H"
   ]
  ],
- "906095": [],
+ "906095": [
+  [
+   "1074149",
+   "Žáček Oliver",
+   "Renáta Voráčová akademie, z.s.",
+   "H"
+  ]
+ ],
  "906096": [
   [
    "1071529",
@@ -175438,200 +177945,84 @@
    "O"
   ]
  ],
- "906548": [
-  [
-   "1077509",
-   "Sedláčková Emma",
-   "TK TILIA Brno",
-   "N"
-  ],
-  [
-   "1071106",
-   "Černý Adam",
-   "TC-ŽLTC Brno, z.s.",
-   "N"
-  ],
-  [
-   "1067893",
-   "Hošek Matěj",
-   "TC-ŽLTC Brno, z.s.",
-   "N"
-  ],
-  [
-   "1073821",
-   "Čupr Vojtěch",
-   "LTC Hodonín",
-   "N"
-  ],
-  [
-   "1067358",
-   "Prusenovská Anna",
-   "TK Zlín",
-   "N"
-  ],
-  [
-   "1071120",
-   "Špok Viktor",
-   "TC-ŽLTC Brno, z.s.",
-   "N"
-  ],
-  [
-   "1069272",
-   "Chovancová Tereza",
-   "TENIS SLOVÁCKO z.s.",
-   "N"
-  ],
-  [
-   "1072132",
-   "Mitric Lucas",
-   "TC-ŽLTC Brno, z.s.",
-   "O"
-  ],
-  [
-   "1066406",
-   "Komárek Max",
-   "TC-ŽLTC Brno, z.s.",
-   "O"
-  ],
-  [
-   "1073498",
-   "Švec Hugo (Z)",
-   "TKB Hrušovany z.s.",
-   "O"
-  ],
-  [
-   "1068267",
-   "Migliarini Linda.",
-   "TC BORS CLUB",
-   "O"
-  ],
-  [
-   "1069386",
-   "Juřička David",
-   "TJ Brno-Komín",
-   "O"
-  ],
-  [
-   "1075147",
-   "Vavřík Jáchym",
-   "BLTC Brno",
-   "O"
-  ],
-  [
-   "1074174",
-   "Winklerová Karolína",
-   "TC-ŽLTC Brno, z.s.",
-   "O"
-  ],
-  [
-   "1071159",
-   "Ondráček Tobias",
-   "TK AGROFERT Prostějov",
-   "O"
-  ],
-  [
-   "1074289",
-   "Oliver Rezek",
-   "TC-ŽLTC Brno, z.s.",
-   "O"
-  ],
-  [
-   "1070667",
-   "Nježićová Soňa",
-   "TC BORS CLUB",
-   "O"
-  ],
-  [
-   "1069271",
-   "Hegr Erik",
-   "TENIS SLOVÁCKO z.s.",
-   "O"
-  ],
-  [
-   "1077804",
-   "Bílá Karolína",
-   "BLTC Brno",
-   "O"
-  ]
- ],
  "906549": [
   [
    "1074309",
    "Karlická Emma",
    "SKT Frýdlant n.O.",
-   "N"
+   "H"
   ],
   [
    "1070860",
    "Leidolfová Anna",
    "TJ Sokol Dolní Lhota",
-   "N"
+   "H"
   ],
   [
    "1073834",
    "Stuchlík Alex",
    "TJ Start Ostrava - Poruba, z.s.",
-   "N"
+   "H"
   ],
   [
    "1074228",
    "Smejkal Mikoláš",
    "TK Bílovec",
-   "N"
+   "H"
   ],
   [
    "1077495",
    "Mičkal Tadeáš",
    "TJ Start Ostrava - Poruba, z.s.",
-   "N"
+   "H"
   ],
   [
    "1074729",
    "Chytrošová Victorie",
    "TJ Start Ostrava - Poruba, z.s.",
-   "N"
+   "H"
   ],
   [
    "1072442",
    "Padušáková Beáta",
    "TK Bílovec",
-   "N"
+   "H"
   ],
   [
    "1072011",
    "Čepková Agáta",
    "TK Na Dolině o.s.",
-   "N"
+   "H"
   ],
   [
    "1077362",
    "Lebedová Anežka",
    "SLOVAN HRANICE, z.s.",
-   "N"
+   "H"
   ],
   [
    "1070781",
    "Vychytilová Gabriela",
    "TK Zlín",
-   "N"
+   "H"
   ],
   [
    "1074718",
    "Petrová Silvie",
    "TK Na Dolině o.s.",
-   "N"
+   "H"
   ],
   [
    "1070371",
    "Hoďáková Gabriela",
    "TK Na Dolině o.s.",
-   "N"
+   "H"
   ],
   [
    "1077560",
    "Šuster Viktorie",
    "TK G. Navrátilová Stonava, z.s.",
-   "N"
+   "H"
   ],
   [
    "1071484",
@@ -175789,7 +178180,13 @@
    "1070508",
    "Melecký Alex",
    "TK Bílovec",
-   "N"
+   "H"
+  ],
+  [
+   "1073754",
+   "Hynková Sofie",
+   "TENIS-CENTRUM DTJ HK",
+   "H"
   ],
   [
    "1071123",
@@ -175821,25 +178218,25 @@
    "1074976",
    "Daněček Ondřej",
    "Sokol Dolní Počernice z.s.",
-   "N"
+   "H"
   ],
   [
    "1075281",
    "Bartoníčková Sofie",
    "Sokol Dolní Počernice z.s.",
-   "N"
+   "H"
   ],
   [
    "1078059",
    "Machová Rozálie",
    "Sokol Dolní Počernice z.s.",
-   "N"
+   "H"
   ],
   [
    "1075296",
    "Harrer Jakub",
    "Sokol Dolní Počernice z.s.",
-   "N"
+   "H"
   ],
   [
    "1070725",
@@ -175970,12 +178367,6 @@
    "N"
   ],
   [
-   "1072564",
-   "Sotníková Milana",
-   "ČLTK Bižuterie Jablonec n. N., z. s.",
-   "N"
-  ],
-  [
    "1067177",
    "Žitný Max",
    "TK Sparta Praha",
@@ -176000,6 +178391,18 @@
    "N"
   ],
   [
+   "1065370",
+   "Mrzena Theodor",
+   "SK HAMR, z.s.",
+   "N"
+  ],
+  [
+   "1061179",
+   "Zídek Jiří",
+   "SK HAMR, z.s.",
+   "N"
+  ],
+  [
    "1068477",
    "Csesznok Vojtěch",
    "TK Most",
@@ -176009,6 +178412,12 @@
    "1072118",
    "Kočiš Max Noel",
    "HTK Třebíč",
+   "O"
+  ],
+  [
+   "1072564",
+   "Sotníková Milana",
+   "ČLTK Bižuterie Jablonec n. N., z. s.",
    "O"
   ]
  ],
@@ -176041,12 +178450,6 @@
    "1067131",
    "Pešková Elfrída Inge",
    "Sportovní klub LTC Modřany 2005 z.s.",
-   "N"
-  ],
-  [
-   "1069738",
-   "Hůlková Elen",
-   "TK Česká Třebová, z.s.",
    "N"
   ],
   [
@@ -176095,12 +178498,6 @@
    "1074641",
    "Matafu Francesca (Z)",
    "TK Sparta Praha",
-   "N"
-  ],
-  [
-   "1067652",
-   "Všianská Viktorie",
-   "TK AGROFERT Prostějov",
    "N"
   ],
   [
@@ -176240,6 +178637,18 @@
    "Orlov Luka",
    "I.ČLTK Praha",
    "O"
+  ],
+  [
+   "1069738",
+   "Hůlková Elen",
+   "TK Česká Třebová, z.s.",
+   "O"
+  ],
+  [
+   "1067652",
+   "Všianská Viktorie",
+   "TK AGROFERT Prostějov",
+   "O"
   ]
  ],
  "906554": [
@@ -176373,6 +178782,18 @@
    "1074495",
    "Soukalová Natálie",
    "TC-ŽLTC Brno, z.s.",
+   "H"
+  ],
+  [
+   "1076934",
+   "Kolštrom Vojtěch",
+   "TK Znojmo",
+   "N"
+  ],
+  [
+   "1074324",
+   "Poslušný Petr",
+   "TC-ŽLTC Brno, z.s.",
    "N"
   ],
   [
@@ -176494,6 +178915,12 @@
    "Dragič Nicolas Theodor",
    "TK AGROFERT Prostějov",
    "O"
+  ],
+  [
+   "1067893",
+   "Hošek Matěj",
+   "TC-ŽLTC Brno, z.s.",
+   "O"
   ]
  ],
  "906555": [
@@ -176556,12 +178983,6 @@
    "H"
   ],
   [
-   "1068143",
-   "Špánek Kristián",
-   "LTK Liberec",
-   "H"
-  ],
-  [
    "1070708",
    "Němeček Vít",
    "LTK Liberec",
@@ -176589,12 +179010,6 @@
    "1070731",
    "Třešňák Tobiáš",
    "LTK Liberec",
-   "H"
-  ],
-  [
-   "1066966",
-   "Procházka Cyprián",
-   "ČLTK Bižuterie Jablonec n. N., z. s.",
    "H"
   ],
   [
@@ -176646,12 +179061,6 @@
    "H"
   ],
   [
-   "1075894",
-   "Jungová Magdaléna",
-   "TCEN Hrádek nad Nisou",
-   "H"
-  ],
-  [
    "1072588",
    "Novotný Albert",
    "I.ČLTK Praha",
@@ -176676,6 +179085,12 @@
    "H"
   ],
   [
+   "1072560",
+   "Divišová Sára",
+   "ČLTK Bižuterie Jablonec n. N., z. s.",
+   "H"
+  ],
+  [
    "1076924",
    "Pavlíčková Magdaléna",
    "SK Matchball Česká Lípa",
@@ -176694,27 +179109,33 @@
    "H"
   ],
   [
-   "1067403",
-   "Tvrzník Matěj",
-   "LTK Liberec",
-   "N"
+   "1075067",
+   "Pravda Patrick",
+   "TK Mnichovo Hradiště",
+   "H"
+  ],
+  [
+   "1071238",
+   "Markovičová Linda",
+   "TK Rochlice Liberec",
+   "H"
+  ],
+  [
+   "1074423",
+   "Janků Dominika",
+   "TK Rochlice Liberec",
+   "H"
+  ],
+  [
+   "1072564",
+   "Sotníková Milana",
+   "ČLTK Bižuterie Jablonec n. N., z. s.",
+   "H"
   ],
   [
    "1067405",
    "Šoukalová Lucie",
    "LTK Liberec",
-   "N"
-  ],
-  [
-   "1067402",
-   "Karpíšek Ondřej",
-   "LTK Liberec",
-   "N"
-  ],
-  [
-   "1072560",
-   "Divišová Sára",
-   "ČLTK Bižuterie Jablonec n. N., z. s.",
    "N"
   ],
   [
@@ -176877,6 +179298,36 @@
    "1075921",
    "Vrabcová Lilien",
    "TCEN Hrádek nad Nisou",
+   "O"
+  ],
+  [
+   "1068143",
+   "Špánek Kristián",
+   "LTK Liberec",
+   "O"
+  ],
+  [
+   "1067403",
+   "Tvrzník Matěj",
+   "LTK Liberec",
+   "O"
+  ],
+  [
+   "1075894",
+   "Jungová Magdaléna",
+   "TCEN Hrádek nad Nisou",
+   "O"
+  ],
+  [
+   "1066966",
+   "Procházka Cyprián",
+   "ČLTK Bižuterie Jablonec n. N., z. s.",
+   "O"
+  ],
+  [
+   "1067402",
+   "Karpíšek Ondřej",
+   "LTK Liberec",
    "O"
   ]
  ],
@@ -177166,6 +179617,24 @@
    "N"
   ],
   [
+   "1073205",
+   "Hájková Aneta Anna",
+   "SK Tenis Mýto, z.s.",
+   "N"
+  ],
+  [
+   "1072078",
+   "Veselá Madlen",
+   "TK Škoda Plzeň z.s.",
+   "N"
+  ],
+  [
+   "1073857",
+   "Bakesova Silvie",
+   "SK Tenis Kladno",
+   "N"
+  ],
+  [
    "1070529",
    "Rulcová Tereza",
    "TK Sparta Praha",
@@ -177195,12 +179664,6 @@
    "1070732",
    "Kuba Nico (Z)",
    "TK Zlín",
-   "H"
-  ],
-  [
-   "1072384",
-   "Mikettová Laura",
-   "TC-MJ TENIS Líšeň",
    "H"
   ],
   [
@@ -177264,12 +179727,6 @@
    "H"
   ],
   [
-   "1074510",
-   "Šesták Oliver",
-   "TK PRECHEZA Přerov o.s.",
-   "H"
-  ],
-  [
    "1077357",
    "Springer Kristián",
    "TJ Slavoj Velké Pavlovice",
@@ -177291,12 +179748,6 @@
    "1068315",
    "Ciprysová Barbora",
    "Sokol Lanžhot",
-   "H"
-  ],
-  [
-   "1074317",
-   "Barla Alexandra (Z)",
-   "TJ Jiskra Strážnice",
    "H"
   ],
   [
@@ -177354,21 +179805,39 @@
    "H"
   ],
   [
+   "1074677",
+   "Vokáčová Adéla",
+   "Rožnovský tenisový klub",
+   "H"
+  ],
+  [
    "1070672",
    "Mahdal Matyáš",
    "TC-ŽLTC Brno, z.s.",
    "H"
   ],
   [
-   "1074677",
-   "Vokáčová Adéla",
-   "Rožnovský tenisový klub",
-   "N"
-  ],
-  [
    "1072118",
    "Kočiš Max Noel",
    "HTK Třebíč",
+   "H"
+  ],
+  [
+   "1077509",
+   "Sedláčková Emma",
+   "TK TILIA Brno",
+   "H"
+  ],
+  [
+   "1067893",
+   "Hošek Matěj",
+   "TC-ŽLTC Brno, z.s.",
+   "N"
+  ],
+  [
+   "1067652",
+   "Všianská Viktorie",
+   "TK AGROFERT Prostějov",
    "N"
   ],
   [
@@ -177417,6 +179886,24 @@
    "1074495",
    "Soukalová Natálie",
    "TC-ŽLTC Brno, z.s.",
+   "O"
+  ],
+  [
+   "1074317",
+   "Barla Alexandra (Z)",
+   "TJ Jiskra Strážnice",
+   "O"
+  ],
+  [
+   "1074510",
+   "Šesták Oliver",
+   "TK PRECHEZA Přerov o.s.",
+   "O"
+  ],
+  [
+   "1072384",
+   "Mikettová Laura",
+   "TC-MJ TENIS Líšeň",
    "O"
   ]
  ],
@@ -177532,12 +180019,6 @@
    "N"
   ],
   [
-   "1074599",
-   "Poulová Elen",
-   "TJ Žďár nad Sázavou",
-   "N"
-  ],
-  [
    "1074054",
    "Cibula Eduard",
    "TK Sparta Praha",
@@ -177592,6 +180073,12 @@
    "N"
   ],
   [
+   "1069363",
+   "Podlahová Anežka",
+   "LTC Praha",
+   "N"
+  ],
+  [
    "1074261",
    "Golovina Irina",
    "TK Sparta Praha",
@@ -177619,6 +180106,12 @@
    "1071605",
    "Študentová Eliška",
    "TK Slavia Plzeň",
+   "O"
+  ],
+  [
+   "1074599",
+   "Poulová Elen",
+   "TJ Žďár nad Sázavou",
    "O"
   ]
  ],
@@ -177794,6 +180287,12 @@
    "H"
   ],
   [
+   "1073498",
+   "Švec Hugo (Z)",
+   "TKB Hrušovany z.s.",
+   "H"
+  ],
+  [
    "1073017",
    "Müller Patricie",
    "TJ Spartak Polička",
@@ -177860,12 +180359,6 @@
    "N"
   ],
   [
-   "1073498",
-   "Švec Hugo (Z)",
-   "TKB Hrušovany z.s.",
-   "N"
-  ],
-  [
    "1068668",
    "Turkova Trisha",
    "TK Letohrad",
@@ -177892,6 +180385,12 @@
   [
    "1067243",
    "Báča Alex",
+   "TK Sparta Praha",
+   "N"
+  ],
+  [
+   "1070532",
+   "Pešková Adriana",
    "TK Sparta Praha",
    "N"
   ],
@@ -178086,6 +180585,12 @@
    "H"
   ],
   [
+   "1073669",
+   "Gasperoni Eva (Z)",
+   "I.ČLTK Praha",
+   "H"
+  ],
+  [
    "1077278",
    "Urbánek Marek",
    "TC-ŽLTC Brno, z.s.",
@@ -178146,6 +180651,12 @@
    "Černá Natálie",
    "TENIS VLAŠIM,z.s.",
    "H"
+  ],
+  [
+   "1072799",
+   "Jan Jonáš",
+   "Slavoj Třešť",
+   "H"
   ]
  ],
  "906568": [
@@ -178171,12 +180682,6 @@
    "1072442",
    "Padušáková Beáta",
    "TK Bílovec",
-   "H"
-  ],
-  [
-   "1072799",
-   "Jan Jonáš",
-   "Slavoj Třešť",
    "H"
   ],
   [
@@ -178252,6 +180757,12 @@
    "H"
   ],
   [
+   "1072868",
+   "Radová Elena",
+   "TK Znojmo",
+   "H"
+  ],
+  [
    "1070667",
    "Nježićová Soňa",
    "TC BORS CLUB",
@@ -178273,6 +180784,12 @@
    "1068260",
    "Rybková Kristýna",
    "TK Milo Olomouc",
+   "O"
+  ],
+  [
+   "1072799",
+   "Jan Jonáš",
+   "Slavoj Třešť",
    "O"
   ]
  ],
@@ -178509,12 +181026,6 @@
    "H"
   ],
   [
-   "1074495",
-   "Soukalová Natálie",
-   "TC-ŽLTC Brno, z.s.",
-   "H"
-  ],
-  [
    "1071533",
    "Sedláková Vanda",
    "TJ Žďár nad Sázavou",
@@ -178553,6 +181064,12 @@
   [
    "1071207",
    "Stloukalová Viktorie",
+   "TC-ŽLTC Brno, z.s.",
+   "O"
+  ],
+  [
+   "1074495",
+   "Soukalová Natálie",
    "TC-ŽLTC Brno, z.s.",
    "O"
   ]
@@ -178666,6 +181183,12 @@
    "1073923",
    "Zeman Sára",
    "TK Sparta Praha",
+   "H"
+  ],
+  [
+   "1074699",
+   "Samek Lukáš",
+   "TK Kvasiny",
    "H"
   ],
   [
@@ -178919,12 +181442,6 @@
    "H"
   ],
   [
-   "1076997",
-   "Křen Mikuláš",
-   "Wilson tenis centrum z.s.",
-   "H"
-  ],
-  [
    "1070529",
    "Rulcová Tereza",
    "TK Sparta Praha",
@@ -179060,6 +181577,12 @@
    "1070937",
    "Davidová Marie",
    "TC Dvůr Králové, z.s.",
+   "O"
+  ],
+  [
+   "1076997",
+   "Křen Mikuláš",
+   "Wilson tenis centrum z.s.",
    "O"
   ]
  ],
@@ -179275,6 +181798,12 @@
    "Christensen Natálie",
    "I.ČLTK Praha",
    "H"
+  ],
+  [
+   "1076997",
+   "Křen Mikuláš",
+   "Wilson tenis centrum z.s.",
+   "H"
   ]
  ],
  "906578": [
@@ -179355,6 +181884,12 @@
   [
    "1074360",
    "Černý Marek",
+   "TK Škoda Plzeň z.s.",
+   "H"
+  ],
+  [
+   "1075183",
+   "Borovičová Agáta",
    "TK Škoda Plzeň z.s.",
    "H"
   ],
@@ -179566,6 +182101,12 @@
    "1066860",
    "Praveček Eduard",
    "LTC Řevnice",
+   "H"
+  ],
+  [
+   "1075189",
+   "Strachová Ema",
+   "TK Sparta Praha",
    "H"
   ],
   [
@@ -179951,12 +182492,6 @@
    "H"
   ],
   [
-   "1070529",
-   "Rulcová Tereza",
-   "TK Sparta Praha",
-   "H"
-  ],
-  [
    "1074475",
    "Ulich Rebecca",
    "I.ČLTK Praha",
@@ -179990,6 +182525,12 @@
    "1072588",
    "Novotný Albert",
    "I.ČLTK Praha",
+   "O"
+  ],
+  [
+   "1070529",
+   "Rulcová Tereza",
+   "TK Sparta Praha",
    "O"
   ]
  ],
@@ -182382,6 +184923,12 @@
    "Došek Radim",
    "TJ Žďár nad Sázavou",
    "H"
+  ],
+  [
+   "1073759",
+   "Glaserová Evelyn",
+   "LTC VITON České Budějovice,z.s.",
+   "H"
   ]
  ],
  "906626": [
@@ -182466,12 +185013,6 @@
    "H"
   ],
   [
-   "1072799",
-   "Jan Jonáš",
-   "Slavoj Třešť",
-   "H"
-  ],
-  [
    "1067963",
    "Puebla Charlotte Martina",
    "TC-ŽLTC Brno, z.s.",
@@ -182523,6 +185064,12 @@
    "1071159",
    "Ondráček Tobias",
    "TK AGROFERT Prostějov",
+   "O"
+  ],
+  [
+   "1072799",
+   "Jan Jonáš",
+   "Slavoj Třešť",
    "O"
   ]
  ],
@@ -182605,6 +185152,12 @@
    "1071422",
    "Málek Daniel",
    "Tělovýchovná jednota CHS Chotěboř, z.s.",
+   "H"
+  ],
+  [
+   "1072799",
+   "Jan Jonáš",
+   "Slavoj Třešť",
    "H"
   ]
  ],
@@ -184121,6 +186674,18 @@
    "Urbánek Marek",
    "TC-ŽLTC Brno, z.s.",
    "H"
+  ],
+  [
+   "1077321",
+   "Smrček Adam",
+   "TK Kyjov",
+   "H"
+  ],
+  [
+   "1077986",
+   "Matějíčková Alena",
+   "TC-ŽLTC Brno, z.s.",
+   "H"
   ]
  ],
  "906651": [
@@ -184514,6 +187079,18 @@
    "Jeřábková Thea",
    "TENIS-CENTRUM DTJ HK",
    "H"
+  ],
+  [
+   "1068086",
+   "Vrbová Veronika",
+   "Sokol Libčice n.Vl.",
+   "H"
+  ],
+  [
+   "1075189",
+   "Strachová Ema",
+   "TK Sparta Praha",
+   "H"
   ]
  ],
  "906656": [
@@ -184529,6 +187106,12 @@
    "1076997",
    "Křen Mikuláš",
    "Wilson tenis centrum z.s.",
+   "H"
+  ],
+  [
+   "1070878",
+   "Turková Thea",
+   "TK Sport Kolovraty",
    "H"
   ]
  ],
@@ -184593,6 +187176,48 @@
    "1071759",
    "Krtek Tobiáš",
    "TK Pelhřimov",
+   "H"
+  ],
+  [
+   "1075215",
+   "Švejdová Karolína",
+   "TENIS VLAŠIM,z.s.",
+   "H"
+  ],
+  [
+   "1075222",
+   "Kröhn Samuel",
+   "TENIS VLAŠIM,z.s.",
+   "H"
+  ],
+  [
+   "1078011",
+   "Klement Matěj",
+   "Tenisový klub Havlíčkův Brod,z.s.",
+   "H"
+  ],
+  [
+   "1068978",
+   "Němec Ondřej",
+   "LTC Humpolec",
+   "H"
+  ],
+  [
+   "1068052",
+   "Došek Radim",
+   "TJ Žďár nad Sázavou",
+   "H"
+  ],
+  [
+   "1072799",
+   "Jan Jonáš",
+   "Slavoj Třešť",
+   "H"
+  ],
+  [
+   "1076766",
+   "Černá Natálie",
+   "TENIS VLAŠIM,z.s.",
    "H"
   ],
   [
@@ -186170,6 +188795,12 @@
    "Krtek Tobiáš",
    "TK Pelhřimov",
    "H"
+  ],
+  [
+   "1072868",
+   "Radová Elena",
+   "TK Znojmo",
+   "H"
   ]
  ],
  "906696": [
@@ -186839,6 +189470,12 @@
    "Sedláková Vanda",
    "TJ Žďár nad Sázavou",
    "H"
+  ],
+  [
+   "1068052",
+   "Došek Radim",
+   "TJ Žďár nad Sázavou",
+   "H"
   ]
  ],
  "906711": [
@@ -186990,6 +189627,12 @@
   [
    "1076421",
    "Tenkrát Eliáš",
+   "CTA Rudná",
+   "H"
+  ],
+  [
+   "1074136",
+   "Loumanová Klaudie",
    "CTA Rudná",
    "H"
   ]
@@ -187680,6 +190323,12 @@
    "Straka Lukáš",
    "LTK Klatovy",
    "H"
+  ],
+  [
+   "1071637",
+   "Dobrá Anna",
+   "TK Lokomotiva Plzeň z.s.",
+   "H"
   ]
  ],
  "906736": [
@@ -187880,6 +190529,12 @@
   [
    "1067363",
    "Jarolímek Jan",
+   "TK SPORTCENTRUM Mladá Boleslav",
+   "H"
+  ],
+  [
+   "1072786",
+   "Hampl Jiří",
    "TK SPORTCENTRUM Mladá Boleslav",
    "H"
   ]
@@ -188210,6 +190865,12 @@
    "Stloukalová Viktorie",
    "TC-ŽLTC Brno, z.s.",
    "H"
+  ],
+  [
+   "1072868",
+   "Radová Elena",
+   "TK Znojmo",
+   "H"
   ]
  ],
  "906746": [
@@ -188323,10 +190984,16 @@
    "H"
   ],
   [
+   "1066860",
+   "Praveček Eduard",
+   "LTC Řevnice",
+   "H"
+  ],
+  [
    "1075641",
    "Vlnová Anna Marie",
    "TK Písnice",
-   "H"
+   "O"
   ]
  ],
  "906751": [
@@ -188477,6 +191144,12 @@
    "13817",
    "Čapková Lucie",
    "Tenisová škola Lucie Hradecké z.s.",
+   "H"
+  ],
+  [
+   "1024419",
+   "Morawská Nikol",
+   "Sparta Kutná Hora",
    "H"
   ],
   [
@@ -188902,6 +191575,12 @@
    "H"
   ],
   [
+   "1056786",
+   "Rázga Jakub",
+   "TJ Solidarita Praha 10",
+   "H"
+  ],
+  [
    "1054027",
    "Buchner Robert",
    "TK Františkovy Lázně",
@@ -188917,6 +191596,12 @@
    "1055188",
    "Boček Matyáš",
    "Pliskova Tennis Academy-Říčany",
+   "H"
+  ],
+  [
+   "1056787",
+   "Rázga Lukáš",
+   "TJ Solidarita Praha 10",
    "H"
   ],
   [
@@ -189540,12 +192225,6 @@
    "H"
   ],
   [
-   "1056444",
-   "Šimková Viktorie",
-   "Pliskova Tennis Academy-Říčany",
-   "H"
-  ],
-  [
    "1056602",
    "Benčová Stella",
    "Tenis Újezd nad Lesy, z.s.",
@@ -189645,6 +192324,12 @@
    "1069250",
    "Halamová Josefina",
    "TK Doksy",
+   "O"
+  ],
+  [
+   "1056444",
+   "Šimková Viktorie",
+   "Pliskova Tennis Academy-Říčany",
    "O"
   ]
  ],
@@ -189859,6 +192544,12 @@
    "1057493",
    "Pávková Marie Anna",
    "LTC Český Krumlov",
+   "H"
+  ],
+  [
+   "1055607",
+   "Sudková Dorota",
+   "Sportovní klub LTC Modřany 2005 z.s.",
    "H"
   ],
   [
@@ -190269,9 +192960,45 @@
  ],
  "506169": [
   [
+   "1058958",
+   "Aujezdský Michal",
+   "SK Aritma Praha",
+   "H"
+  ],
+  [
+   "1062651",
+   "Salák Petr",
+   "Pliskova Tennis Academy-Říčany",
+   "H"
+  ],
+  [
+   "1066584",
+   "Kotas Jiří",
+   "TENIS-CENTRUM DTJ HK",
+   "H"
+  ],
+  [
+   "1058951",
+   "Holomek Aleš",
+   "Sokol Lanžhot",
+   "H"
+  ],
+  [
+   "1057891",
+   "Rezek Jan",
+   "TK Spartak Jihlava",
+   "H"
+  ],
+  [
    "1067604",
    "Hána Sebastian",
    "Tenis Újezd nad Lesy, z.s.",
+   "H"
+  ],
+  [
+   "1055966",
+   "Hampl Eduard",
+   "TK Sparta Praha",
    "H"
   ],
   [
@@ -190287,9 +193014,15 @@
    "H"
   ],
   [
-   "1067390",
-   "Raška Luděk",
-   "Pašťa tenis, z.s.",
+   "1056877",
+   "Fraenkl Max",
+   "LTK Liberec",
+   "H"
+  ],
+  [
+   "1067944",
+   "Německý Zbyněk",
+   "LTC Praha",
    "H"
   ],
   [
@@ -190359,21 +193092,9 @@
    "O"
   ],
   [
-   "1055966",
-   "Hampl Eduard",
-   "TK Sparta Praha",
-   "O"
-  ],
-  [
    "1065110",
    "Vaško Filip",
    "LTC Velešín z.s.",
-   "O"
-  ],
-  [
-   "1058958",
-   "Aujezdský Michal",
-   "SK Aritma Praha",
    "O"
   ],
   [
@@ -190392,6 +193113,12 @@
    "1064982",
    "Bottereau Alexander",
    "Tenisová škola Lucie Hradecké z.s.",
+   "O"
+  ],
+  [
+   "1067390",
+   "Raška Luděk",
+   "Pašťa tenis, z.s.",
    "O"
   ]
  ],
@@ -190837,6 +193564,18 @@
    "Sörensen Nicklas",
    "TK EMA o.s.",
    "H"
+  ],
+  [
+   "1073533",
+   "Čermák Jakub",
+   "TJ Radlice z.s.",
+   "H"
+  ],
+  [
+   "1074946",
+   "Medovič Oliver",
+   "CTA Rudná",
+   "O"
   ]
  ],
  "506176": [
@@ -191255,6 +193994,12 @@
    "H"
   ],
   [
+   "1067730",
+   "Vedralová Klaudie",
+   "TK Sezimovo Ústí",
+   "H"
+  ],
+  [
    "1071694",
    "Zahnitkovska Daria (Z)",
    "TK Slavia Plzeň",
@@ -191267,21 +194012,9 @@
    "H"
   ],
   [
-   "1067730",
-   "Vedralová Klaudie",
-   "TK Sezimovo Ústí",
-   "N"
-  ],
-  [
    "1069930",
    "Kučerová Natálie",
    "TC ESO Praha z.s.",
-   "N"
-  ],
-  [
-   "1068384",
-   "Pinkasová Bára",
-   "Sportovní klub Třebechovice pod Orebem,z.s.",
    "N"
   ],
   [
@@ -191300,6 +194033,12 @@
    "1065455",
    "Formánková Justýna",
    "TK Lokomotiva Plzeň z.s.",
+   "N"
+  ],
+  [
+   "1062789",
+   "Lehnerová Nikol",
+   "TJ Radlice z.s.",
    "N"
   ],
   [
@@ -191351,13 +194090,19 @@
    "O"
   ],
   [
-   "1062789",
-   "Lehnerová Nikol",
-   "TJ Radlice z.s.",
+   "1068384",
+   "Pinkasová Bára",
+   "Sportovní klub Třebechovice pod Orebem,z.s.",
    "O"
   ]
  ],
  "606181": [
+  [
+   "1067809",
+   "Baginská Isabela",
+   "TJ Slavoj Tesla Hloubětín, z.s.",
+   "H"
+  ],
   [
    "1061076",
    "Vrbatova Lilian",
@@ -191380,6 +194125,12 @@
    "1056878",
    "Hrušková Magdaléna",
    "LTK Liberec",
+   "H"
+  ],
+  [
+   "1070177",
+   "Molová Jessika",
+   "TK Turnov",
    "H"
   ],
   [
@@ -191437,12 +194188,6 @@
    "H"
   ],
   [
-   "1070246",
-   "Charbaková Jasmína",
-   "TK Náchod",
-   "H"
-  ],
-  [
    "1068051",
    "Jeníčková Eliška",
    "Tenisová škola Lucie Hradecké z.s.",
@@ -191452,6 +194197,12 @@
    "1064264",
    "Králíčková Nikola",
    "TJ Žďár nad Sázavou",
+   "H"
+  ],
+  [
+   "1073715",
+   "Paulová Emma",
+   "Tenisová škola Lucie Hradecké z.s.",
    "H"
   ],
   [
@@ -191506,6 +194257,12 @@
    "1071881",
    "Churá Daniela",
    "Tenisová škola Lucie Hradecké z.s.",
+   "O"
+  ],
+  [
+   "1070246",
+   "Charbaková Jasmína",
+   "TK Náchod",
    "O"
   ]
  ],
@@ -191585,6 +194342,12 @@
    "H"
   ],
   [
+   "1073715",
+   "Paulová Emma",
+   "Tenisová škola Lucie Hradecké z.s.",
+   "H"
+  ],
+  [
    "1062789",
    "Lehnerová Nikol",
    "TJ Radlice z.s.",
@@ -191633,12 +194396,6 @@
    "H"
   ],
   [
-   "1067635",
-   "Ježková Tereza",
-   "TK Ruzyně Praha",
-   "H"
-  ],
-  [
    "1062420",
    "Kroupová Lucie",
    "LTC Sušice",
@@ -191684,6 +194441,12 @@
    "1066369",
    "Střítecká Amélie",
    "LTC VITON České Budějovice,z.s.",
+   "O"
+  ],
+  [
+   "1067635",
+   "Ježková Tereza",
+   "TK Ruzyně Praha",
    "O"
   ]
  ],
@@ -192700,6 +195463,12 @@
    "H"
   ],
   [
+   "1064858",
+   "Kocourek Adam",
+   "TCD Donovalská",
+   "H"
+  ],
+  [
    "1063690",
    "Kněbort Patrik",
    "LTK Liberec",
@@ -192826,12 +195595,6 @@
    "H"
   ],
   [
-   "1074380",
-   "Hrnčíř Antonín",
-   "SK HAMR, z.s.",
-   "H"
-  ],
-  [
    "1068212",
    "Nenadovič Petr",
    "TK Škoda Plzeň z.s.",
@@ -192859,6 +195622,12 @@
    "1070818",
    "Zetík Samuel",
    "Tenisová škola Lucie Hradecké z.s.",
+   "O"
+  ],
+  [
+   "1074380",
+   "Hrnčíř Antonín",
+   "SK HAMR, z.s.",
    "O"
   ]
  ],
@@ -193352,6 +196121,12 @@
    "H"
   ],
   [
+   "1066970",
+   "Praveček Antonín",
+   "LTC Řevnice",
+   "H"
+  ],
+  [
    "1075495",
    "Raiser Matyáš",
    "LTC Domažlice",
@@ -193361,6 +196136,12 @@
    "1075759",
    "Wertheim Benjamin",
    "TK Písnice",
+   "H"
+  ],
+  [
+   "1076014",
+   "Kovařík Vojtěch",
+   "TC Tachlovice",
    "H"
   ],
   [
@@ -193439,6 +196220,18 @@
    "1073651",
    "Sojka Alex",
    "Sportclub Řevnice, z.s.",
+   "H"
+  ],
+  [
+   "1065328",
+   "Neckář Kevin",
+   "TK Slavia Plzeň",
+   "H"
+  ],
+  [
+   "1074533",
+   "Diviš Václav",
+   "TCD Donovalská",
    "H"
   ]
  ],
@@ -194636,6 +197429,12 @@
    "H"
   ],
   [
+   "1067492",
+   "Růžičková Sabina",
+   "TJ TK Neratovice",
+   "H"
+  ],
+  [
    "1071113",
    "Kasková Tereza",
    "LTC VITON České Budějovice,z.s.",
@@ -194771,6 +197570,24 @@
    "1067178",
    "Kubátová Ela",
    "TK Sparta Praha",
+   "H"
+  ],
+  [
+   "1067647",
+   "Nousková Ella",
+   "LTC Tábor 1903",
+   "H"
+  ],
+  [
+   "1072697",
+   "Novotná Natálie",
+   "TENIS-CENTRUM DTJ HK",
+   "H"
+  ],
+  [
+   "1077984",
+   "Bogdanová Dorota",
+   "TK Hořovice",
    "H"
   ]
  ],
@@ -195009,6 +197826,12 @@
    "1067178",
    "Kubátová Ela",
    "TK Sparta Praha",
+   "H"
+  ],
+  [
+   "1072697",
+   "Novotná Natálie",
+   "TENIS-CENTRUM DTJ HK",
    "H"
   ],
   [
@@ -195254,6 +198077,12 @@
    "Kačerovská Julie",
    "TJ TO Sokol Stará Bělá",
    "H"
+  ],
+  [
+   "1072697",
+   "Novotná Natálie",
+   "TENIS-CENTRUM DTJ HK",
+   "H"
   ]
  ],
  "806228": [
@@ -195336,12 +198165,6 @@
    "H"
   ],
   [
-   "1074753",
-   "Kučerová Ema",
-   "SK Uherský Brod",
-   "H"
-  ],
-  [
    "1067744",
    "Linhartová Emma",
    "LTC Tábor 1903",
@@ -195376,6 +198199,24 @@
    "Novotna Anna",
    "RAPID PLZEŇ TENIS z.s.",
    "H"
+  ],
+  [
+   "1070447",
+   "Műllerová Elizabet",
+   "TK Lokomotiva Plzeň z.s.",
+   "H"
+  ],
+  [
+   "1072697",
+   "Novotná Natálie",
+   "TENIS-CENTRUM DTJ HK",
+   "H"
+  ],
+  [
+   "1074753",
+   "Kučerová Ema",
+   "SK Uherský Brod",
+   "O"
   ]
  ],
  "806229": [
@@ -195466,6 +198307,12 @@
    "H"
   ],
   [
+   "1067492",
+   "Růžičková Sabina",
+   "TJ TK Neratovice",
+   "H"
+  ],
+  [
    "1067575",
    "TINAJERO Marta",
    "Sokol Smíchov I.",
@@ -195481,6 +198328,12 @@
    "1071837",
    "Krišťáková Ema",
    "TK Pernštýn 1897 Pardubice",
+   "H"
+  ],
+  [
+   "1067712",
+   "Kašparová Marie",
+   "Tenisový klub KONSTRUKTIVA, z.s.",
    "H"
   ],
   [
@@ -195559,6 +198412,18 @@
    "1075947",
    "Kačerovská Julie",
    "TJ TO Sokol Stará Bělá",
+   "H"
+  ],
+  [
+   "1070447",
+   "Műllerová Elizabet",
+   "TK Lokomotiva Plzeň z.s.",
+   "H"
+  ],
+  [
+   "1072697",
+   "Novotná Natálie",
+   "TENIS-CENTRUM DTJ HK",
    "H"
   ]
  ],
@@ -196022,6 +198887,18 @@
    "H"
   ],
   [
+   "1068242",
+   "Salido Uruchi Chloe (Z)",
+   "ŽLTC Brno",
+   "H"
+  ],
+  [
+   "1067365",
+   "Hájková Sofie",
+   "TJ Solidarita Praha 10",
+   "H"
+  ],
+  [
    "1068254",
    "Vonásková Naira Niké",
    "Tenisová škola Lucie Hradecké z.s.",
@@ -196324,6 +199201,12 @@
   [
    "1075646",
    "Poláková Rozálie",
+   "TK TOLA",
+   "N"
+  ],
+  [
+   "1078199",
+   "Marel Adam",
    "TK TOLA",
    "N"
   ]
@@ -196898,12 +199781,6 @@
    "H"
   ],
   [
-   "1052794",
-   "Vostřel Jan",
-   "SK Újezd Praha 4, z.s.",
-   "H"
-  ],
-  [
    "1040077",
    "Bešík Dominik",
    "TK Severní Terasa",
@@ -196952,6 +199829,12 @@
    "N"
   ],
   [
+   "1075040",
+   "Hauba Šimon",
+   "Wilson tenis centrum z.s.",
+   "N"
+  ],
+  [
    "15333",
    "Ambrož Jan",
    "Tennis club Hýskov",
@@ -196991,6 +199874,12 @@
    "1034010",
    "Kozel Aleš",
    "Tenisový klub Eden HK",
+   "O"
+  ],
+  [
+   "1052794",
+   "Vostřel Jan",
+   "SK Újezd Praha 4, z.s.",
    "O"
   ]
  ],
@@ -197227,12 +200116,6 @@
    "H"
   ],
   [
-   "1071711",
-   "Polanský Albert",
-   "TO Bohemians Praha",
-   "H"
-  ],
-  [
    "1055780",
    "Varvařovský Kamil",
    "TK Spoje Praha, z.s.",
@@ -197248,6 +200131,12 @@
    "1069640",
    "Kožuský Jakub",
    "I.ČLTK Praha",
+   "H"
+  ],
+  [
+   "1070273",
+   "Hanáček Oliver",
+   "Tenis Újezd nad Lesy, z.s.",
    "H"
   ],
   [
@@ -197315,6 +200204,12 @@
    "Schiller Albert",
    "Pála Vízner Tennis z.s.",
    "O"
+  ],
+  [
+   "1071711",
+   "Polanský Albert",
+   "TO Bohemians Praha",
+   "O"
   ]
  ],
  "806237": [
@@ -197331,9 +200226,21 @@
    "H"
   ],
   [
+   "1061531",
+   "Pleskotová Zuzana",
+   "Sokol Smíchov I.",
+   "H"
+  ],
+  [
    "1061310",
    "Hlaváčová Julie",
    "TK Havířov, z.s.",
+   "H"
+  ],
+  [
+   "1073820",
+   "Německá Michaela",
+   "LTC Praha",
    "H"
   ],
   [
@@ -198051,6 +200958,12 @@
    "H"
   ],
   [
+   "1052802",
+   "Kandráč Pavel",
+   "TK Mnichovo Hradiště",
+   "H"
+  ],
+  [
    "31177",
    "Nejedlý Petr",
    "Slovan Liberec",
@@ -198194,6 +201107,18 @@
  ],
  "206085": [],
  "306183": [
+  [
+   "1039041",
+   "Svoboda Josef",
+   "TK Slavia Plzeň",
+   "H"
+  ],
+  [
+   "1069647",
+   "Svitlak Yelizar (Z)",
+   "Sportovní klub LTC Modřany 2005 z.s.",
+   "H"
+  ],
   [
    "1039252",
    "Novák Tobiáš",
@@ -199757,6 +202682,24 @@
    "H"
   ],
   [
+   "1076461",
+   "František Pinkava",
+   "TK Březnice",
+   "N"
+  ],
+  [
+   "1074524",
+   "Janků Jan",
+   "TK Březnice",
+   "N"
+  ],
+  [
+   "1078189",
+   "Volf Eliot",
+   "TK Březnice",
+   "N"
+  ],
+  [
    "1074514",
    "Melounová Amálie",
    "Sportovní klub LTC Modřany 2005 z.s.",
@@ -199834,6 +202777,12 @@
   [
    "1075994",
    "Kirovová Berenika",
+   "LTC Litvínov",
+   "H"
+  ],
+  [
+   "1040522",
+   "Hüblová Karolína",
    "LTC Litvínov",
    "H"
   ]
@@ -200027,12 +202976,6 @@
    "H"
   ],
   [
-   "1053182",
-   "Cunniffe Mia Caroline",
-   "TJ Slavoj Chodová Planá",
-   "H"
-  ],
-  [
    "1059408",
    "Nová Veronika",
    "TCF Schicht Mariánské Lázně,z.s.",
@@ -200090,6 +203033,12 @@
    "1058267",
    "Holanová Sofie",
    "Pliskova Tennis Academy-Říčany",
+   "O"
+  ],
+  [
+   "1053182",
+   "Cunniffe Mia Caroline",
+   "TJ Slavoj Chodová Planá",
    "O"
   ]
  ],
@@ -200164,6 +203113,12 @@
    "1064751",
    "Horáková Nela",
    "LTC Domažlice",
+   "H"
+  ],
+  [
+   "1062622",
+   "Holejšovská Julie",
+   "I.ČLTK Praha",
    "H"
   ]
  ],
@@ -200919,6 +203874,12 @@
    "H"
   ],
   [
+   "1075231",
+   "Šimeček Ondřej",
+   "TK Milevsko, z.s.",
+   "H"
+  ],
+  [
    "1066955",
    "Drahota Jakub",
    "Tenis klub Jindřichův Hradec z.s.",
@@ -201110,6 +204071,12 @@
    "1073980",
    "Berka Milan",
    "LTC Litvínov",
+   "H"
+  ],
+  [
+   "1077782",
+   "Csesznoková Michaela",
+   "TK Most",
    "H"
   ]
  ],
@@ -201446,6 +204413,12 @@
    "H"
   ],
   [
+   "1060135",
+   "Kačena Vojtěch",
+   "TK Start Praha-Topolka",
+   "H"
+  ],
+  [
    "1047300",
    "Krisman Vojtěch",
    "TK Lokomotiva Plzeň z.s.",
@@ -201508,6 +204481,18 @@
  ],
  "406183": [
   [
+   "1054172",
+   "Hanzíková Aneta",
+   "TK Start Praha-Topolka",
+   "H"
+  ],
+  [
+   "1050126",
+   "Stará Nina",
+   "TK Most",
+   "H"
+  ],
+  [
    "1054649",
    "Drašarová Eliška",
    "Tenisová škola Lucie Hradecké z.s.",
@@ -201517,6 +204502,12 @@
    "1048930",
    "Sedláková Denisa",
    "TK Znojmo",
+   "H"
+  ],
+  [
+   "1057920",
+   "Ihnaťuková Karina",
+   "SK Aritma Praha",
    "H"
   ],
   [
@@ -201534,6 +204525,12 @@
   [
    "1046503",
    "Beštová Barbora",
+   "TK Start Praha-Topolka",
+   "H"
+  ],
+  [
+   "1061896",
+   "Nováková Eliška",
    "TK Start Praha-Topolka",
    "H"
   ],
@@ -201618,9 +204615,21 @@
    "H"
   ],
   [
+   "1064427",
+   "Bičík Tobiáš Josef",
+   "Tenisový klub KONSTRUKTIVA, z.s.",
+   "H"
+  ],
+  [
    "1073199",
    "Ledvina Stanislav",
    "Tenisový klub Štěchovice 2024 z.s.",
+   "H"
+  ],
+  [
+   "1074696",
+   "Chlup Patrik",
+   "Tenisový klub KONSTRUKTIVA, z.s.",
    "H"
   ],
   [
@@ -201778,8 +204787,8 @@
    "H"
   ],
   [
-   "1074075",
-   "Kordík Jakub",
+   "1074100",
+   "Grice Oliver",
    "LTK Liberec",
    "H"
   ],
@@ -201808,6 +204817,12 @@
    "H"
   ],
   [
+   "1076609",
+   "Vávrová Viola",
+   "ČLTK Bižuterie Jablonec n. N., z. s.",
+   "H"
+  ],
+  [
    "1077237",
    "Vaňková Magdaléna",
    "TK Břízky Jablonec n.Nis.",
@@ -201822,12 +204837,6 @@
   [
    "1076926",
    "Bačkovská Nela",
-   "SK Matchball Česká Lípa",
-   "H"
-  ],
-  [
-   "1076927",
-   "Prokůpek Tomáš",
    "SK Matchball Česká Lípa",
    "H"
   ],
@@ -201854,12 +204863,6 @@
    "Vrabcová Lilien",
    "TCEN Hrádek nad Nisou",
    "H"
-  ],
-  [
-   "1074100",
-   "Grice Oliver",
-   "LTK Liberec",
-   "N"
   ],
   [
    "1077747",
@@ -201892,22 +204895,28 @@
    "N"
   ],
   [
-   "1071203",
-   "Posádová Patricie",
-   "TK Rochlice Liberec",
-   "N"
-  ],
-  [
    "1076647",
    "Vlhová Žofie",
    "TK Rochlice Liberec",
    "N"
   ],
   [
-   "1076609",
-   "Vávrová Viola",
-   "ČLTK Bižuterie Jablonec n. N., z. s.",
-   "N"
+   "1071203",
+   "Posádová Patricie",
+   "TK Rochlice Liberec",
+   "O"
+  ],
+  [
+   "1074075",
+   "Kordík Jakub",
+   "LTK Liberec",
+   "O"
+  ],
+  [
+   "1076927",
+   "Prokůpek Tomáš",
+   "SK Matchball Česká Lípa",
+   "O"
   ]
  ],
  "906540": [

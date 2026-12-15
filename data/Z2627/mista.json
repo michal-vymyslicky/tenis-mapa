@@ -25,6 +25,19 @@
   "osm_vzdalenost_km": null,
   "geokod": "RÚIAN: U stadionu 1970/4, 66434 Kuřim"
  },
+ "klub:bltc brno": {
+  "klic": "klub:bltc brno",
+  "poradatel": "BLTC Brno",
+  "adresa": "Lužánecká 7, Brno",
+  "zdroj": "adresar",
+  "region": "Jihomoravský",
+  "lat": 49.205658,
+  "lon": 16.611204,
+  "presnost": "areal",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": 0.03,
+  "geokod": "RÚIAN: Lužánecká 2016/7, Černá Pole, 60200 Brno"
+ },
  "klub:bltc brno|luzanecka 7 brno": {
   "klic": "klub:bltc brno|luzanecka 7 brno",
   "poradatel": "BLTC Brno",
@@ -1754,6 +1767,19 @@
   "nazev_mista": "tenis",
   "osm_vzdalenost_km": 0.04,
   "geokod": "RÚIAN: Husova 22, Parník, 56002 Česká Třebová"
+ },
+ "klub:tk chocen": {
+  "klic": "klub:tk chocen",
+  "poradatel": "TK Choceň",
+  "adresa": "U Hřiště 1524, Choceň",
+  "zdroj": "adresar",
+  "region": "Východočeský",
+  "lat": 50.000723,
+  "lon": 16.217336,
+  "presnost": "areal",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": 0.05,
+  "geokod": "RÚIAN: U Hřiště 1524, 56501 Choceň"
  },
  "klub:tk chocen|u hriste 1524 chocen": {
   "klic": "klub:tk chocen|u hriste 1524 chocen",

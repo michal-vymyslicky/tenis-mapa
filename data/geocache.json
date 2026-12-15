@@ -33709,5 +33709,42 @@
   }
  ],
  "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=si&format=jsonv2&limit=1&q=TK+BRANIK%2C+MARIBOR": [],
- "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=si&format=jsonv2&limit=1&q=TK+BRANIK": []
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=si&format=jsonv2&limit=1&q=TK+BRANIK": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=es&format=jsonv2&limit=1&q=CENTRE+INTERNACIONAL+DE+TENNIS+CORNELLA%2C+Cornella-Barcelona": [
+  {
+   "name": "Centre Internacional de Tennis de Cornellà",
+   "display_name": "Centre Internacional de Tennis de Cornellà, Camí del Rugbi, Riera, Cornellà de Llobregat, Baix Llobregat, Barcelona, Katalánsko, 08940, Španělsko",
+   "lat": "41.3494215",
+   "lon": "2.0685203",
+   "category": "leisure",
+   "type": "sports_centre",
+   "addresstype": "leisure"
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=gr&format=jsonv2&limit=1&q=ILIOUPOLI+TENNS+CLUB%2C+ILIOUPOLI": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=gr&format=jsonv2&limit=1&q=ILIOUPOLI+TENNS+CLUB": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=gr&format=jsonv2&limit=1&q=ILIOUPOLI": [
+  {
+   "name": "Ηλιούπολη",
+   "display_name": "Ηλιούπολη, Δήμος Ηλιούπολης, Περιφερειακή Ενότητα Κεντρικού Τομέα Αθηνών, Περιφέρεια Αττικής, Αποκεντρωμένη Διοίκηση Αττικής, 163 42, Řecko",
+   "lat": "37.9321047",
+   "lon": "23.7559673",
+   "category": "place",
+   "type": "suburb",
+   "addresstype": "suburb"
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=gr&format=jsonv2&limit=1&q=tennis+ILIOUPOLI": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=de&format=jsonv2&limit=1&q=TC+Espenhain%2C+R%C3%B6tha": [
+  {
+   "name": "Espenhain",
+   "display_name": "Espenhain, Rötha, Landkreis Leipzig, Sasko, 04571, Německo",
+   "lat": "51.1922016",
+   "lon": "12.4649981",
+   "category": "boundary",
+   "type": "administrative",
+   "addresstype": "village"
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=de&format=jsonv2&limit=1&q=tennis+R%C3%B6tha": []
 }

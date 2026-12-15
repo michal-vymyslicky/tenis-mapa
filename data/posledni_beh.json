@@ -1,9 +1,18 @@
 {
- "cas": "2026-12-14T16:17+01:00",
+ "cas": "2026-12-15T21:23+01:00",
  "sezony": [
   "Z2627",
   "L27"
  ],
  "chyby": [],
- "omezeni": {}
+ "omezeni": {},
+ "vysledky": {
+  "cas": "2026-12-15T21:23",
+  "souhrn": {
+   "neoficialni": 1,
+   "oficialni": 1
+  },
+  "naplanovano": 2,
+  "zbyva": 0
+ }
 }
