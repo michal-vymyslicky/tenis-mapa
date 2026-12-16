@@ -1476,6 +1476,19 @@
   "osm_vzdalenost_km": 0.04,
   "geokod": "RÚIAN: Budovatelská 858, Butovice, 74213 Studénka"
  },
+ "klub:tennis hill havirov o s": {
+  "klic": "klub:tennis hill havirov o s",
+  "poradatel": "Tennis Hill Havířov o.s.",
+  "adresa": "Padlých hrdinů 401/10a, Havířov - Životice",
+  "zdroj": "adresar",
+  "region": "Severomoravský",
+  "lat": 49.764717,
+  "lon": 18.470503,
+  "presnost": "areal",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": 0.02,
+  "geokod": "RÚIAN: Padlých hrdinů 401/10a, Životice, 73601 Havířov"
+ },
  "klub:tennis hill havirov o s|padlych hrdinu 401 10a havirov zivotice": {
   "klic": "klub:tennis hill havirov o s|padlych hrdinu 401 10a havirov zivotice",
   "poradatel": "Tennis Hill Havířov o.s.",
@@ -1514,6 +1527,19 @@
   "nazev_mista": "Nafukovací tenisová hala",
   "osm_vzdalenost_km": 0.24,
   "geokod": "RÚIAN: Bzenecká 1538, 69662 Strážnice"
+ },
+ "klub:tj jiskra zruc n saz": {
+  "klic": "klub:tj jiskra zruc n saz",
+  "poradatel": "TJ Jiskra Zruč n.Sáz.",
+  "adresa": "Dvouletky 1031, Zruč nad Sázavou",
+  "zdroj": "adresar",
+  "region": "Středočeský",
+  "lat": 49.747156,
+  "lon": 15.089317,
+  "presnost": "areal",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": 0.03,
+  "geokod": "RÚIAN: Dvouletky 1031, 28522 Zruč nad Sázavou"
  },
  "klub:tj jiskra zruc n saz|dvouletky 1031 zruc nad sazavou": {
   "klic": "klub:tj jiskra zruc n saz|dvouletky 1031 zruc nad sazavou",
@@ -1898,6 +1924,19 @@
   "nazev_mista": "",
   "osm_vzdalenost_km": 0.05,
   "geokod": "RÚIAN: Opletalova 1218/8b, Šumbark, 73601 Havířov"
+ },
+ "klub:tk hlinsko": {
+  "klic": "klub:tk hlinsko",
+  "poradatel": "TK Hlinsko",
+  "adresa": "Olšinky 1063, Hlinsko",
+  "zdroj": "adresar",
+  "region": "Východočeský",
+  "lat": 49.758836,
+  "lon": 15.910884,
+  "presnost": "areal",
+  "nazev_mista": "Sportovní areál Olšinky",
+  "osm_vzdalenost_km": 0.17,
+  "geokod": "RÚIAN: Olšinky 1063, 53901 Hlinsko"
  },
  "klub:tk hlinsko|olsinky 1063 hlinsko": {
   "klic": "klub:tk hlinsko|olsinky 1063 hlinsko",
@@ -2656,6 +2695,19 @@
   "nazev_mista": "",
   "osm_vzdalenost_km": 0.02,
   "geokod": "RÚIAN: Skautská 3763, Frýdek, 73801 Frýdek-Místek"
+ },
+ "klub:trend sport z s": {
+  "klic": "klub:trend sport z s",
+  "poradatel": "TREND SPORT, z.s.",
+  "adresa": "Slezská 2255/5, Krnov",
+  "zdroj": "adresar",
+  "region": "Severomoravský",
+  "lat": 50.092745,
+  "lon": 17.712556,
+  "presnost": "adresa",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": null,
+  "geokod": "RÚIAN: Slezská 2255/5, Pod Bezručovým vrchem, 79401 Krnov"
  },
  "klub:trend sport z s|slezska 2255 5 krnov": {
   "klic": "klub:trend sport z s|slezska 2255 5 krnov",
