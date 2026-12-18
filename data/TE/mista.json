@@ -4042,5 +4042,45 @@
   "v2": 1,
   "osm3": 1,
   "poznamka": "areál podle OpenStreetMap: Tennisleistungszentrum Espenhain"
+ },
+ "AUT|tc jufa furstenfeld|furstenfeld": {
+  "poradatel": "TC JUFA Fürstenfeld",
+  "adresa": "Fürstenfeld, Austria",
+  "zdroj": "te",
+  "region": "Austria",
+  "lat": 47.071535,
+  "lon": 16.068178,
+  "presnost": "areal_obec",
+  "nazev_mista": "TC JUFA Fürstenfeld",
+  "zeme": "at",
+  "poznamka": "tenisový areál v obci podle OSM: Tennishütte",
+  "v2": 1,
+  "osm3": 1
+ },
+ "GRE|tennis club rafina s a r|rafina": {
+  "poradatel": "Tennis Club Rafina (S.A.R.)",
+  "adresa": "Rafina, Greece",
+  "zdroj": "te",
+  "region": "Greece",
+  "lat": 38.026177,
+  "lon": 23.95817,
+  "presnost": "areal_obec",
+  "nazev_mista": "Tennis Club Rafina (S.A.R.)",
+  "zeme": "gr",
+  "poznamka": "tenisový areál v obci podle OSM: tennis court",
+  "v2": 1,
+  "osm3": 1
+ },
+ "LUX|tennis club steinfort|steinfort": {
+  "poradatel": "Tennis Club Steinfort",
+  "adresa": "Steinfort, Luxembourg",
+  "zdroj": "te",
+  "region": "Luxembourg",
+  "lat": 49.666159,
+  "lon": 5.915629,
+  "presnost": "areal",
+  "nazev_mista": "Tennis Club Steinfort",
+  "zeme": "lu",
+  "v2": 1
  }
 }

@@ -33746,5 +33746,42 @@
    "addresstype": "village"
   }
  ],
- "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=de&format=jsonv2&limit=1&q=tennis+R%C3%B6tha": []
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=de&format=jsonv2&limit=1&q=tennis+R%C3%B6tha": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=at&format=jsonv2&limit=1&q=TC+JUFA+F%C3%BCrstenfeld%2C+F%C3%BCrstenfeld": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=at&format=jsonv2&limit=1&q=TC+JUFA+F%C3%BCrstenfeld": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=at&format=jsonv2&limit=1&q=F%C3%BCrstenfeld": [
+  {
+   "name": "Fürstenfeld",
+   "display_name": "Fürstenfeld, Bezirk Hartberg-Fürstenfeld, Štýrsko, Rakousko",
+   "lat": "47.0499925",
+   "lon": "16.0816815",
+   "category": "boundary",
+   "type": "administrative",
+   "addresstype": "town"
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=at&format=jsonv2&limit=1&q=tennis+F%C3%BCrstenfeld": [
+  {
+   "name": "Tennishütte",
+   "display_name": "Tennishütte, 74, Katastralgemeinde Speltenbach, Speltenbach, Fürstenfeld, Bezirk Hartberg-Fürstenfeld, Štýrsko, 8280, Rakousko",
+   "lat": "47.0715351",
+   "lon": "16.0681778",
+   "category": "building",
+   "type": "house",
+   "addresstype": "building"
+  }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=gr&format=jsonv2&limit=1&q=Tennis+Club+Rafina+%28S.A.R.%29%2C+Rafina": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=gr&format=jsonv2&limit=1&q=Tennis+Club+Rafina+%28S.A.R.%29": [],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&countrycodes=lu&format=jsonv2&limit=1&q=Tennis+Club+Steinfort%2C+Steinfort": [
+  {
+   "name": "Tennis Club Steinfort",
+   "display_name": "Tennis Club Steinfort, Cité de l'Usine, Steinfort, Canton Capellen, 8450, Lucembursko",
+   "lat": "49.6661585",
+   "lon": "5.9156291",
+   "category": "leisure",
+   "type": "sports_centre",
+   "addresstype": "leisure"
+  }
+ ]
 }

@@ -3014,22 +3014,6 @@
   "entry": false
  },
  {
-  "id": "6FF7D82B-0158-4CC7-BAF6-7DCA8FD81194",
-  "nz": "Sobota Cup 2027",
-  "venue": "Centrum Tenisowe Sobota",
-  "city": "Sobota/Rokietnica",
-  "country": "Poland",
-  "iso3": "POL",
-  "od": "2027-02-22",
-  "do": "2027-02-28",
-  "pov": "Acryllic",
-  "tags": [
-   "Category 3",
-   "14&U"
-  ],
-  "entry": false
- },
- {
   "id": "42BE4EB9-D71E-46A8-A0E9-88C30AA3CBC5",
   "nz": "Tim Essonne",
   "venue": "Comité Essonne Tennis",
@@ -3054,6 +3038,22 @@
   "iso3": "ARM",
   "od": "2027-02-22",
   "do": "2027-02-28",
+  "pov": "Acryllic",
+  "tags": [
+   "Category 3",
+   "14&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "6FF7D82B-0158-4CC7-BAF6-7DCA8FD81194",
+  "nz": "Sobota Cup 2027",
+  "venue": "Centrum Tenisowe Sobota",
+  "city": "Sobota/Rokietnica",
+  "country": "Poland",
+  "iso3": "POL",
+  "od": "2027-02-23",
+  "do": "2027-02-27",
   "pov": "Acryllic",
   "tags": [
    "Category 3",
@@ -4573,7 +4573,7 @@
  },
  {
   "id": "32F9A34E-EB04-421F-982B-7DE2238BCDEE",
-  "nz": "Laagri Open U16",
+  "nz": "Laagri Open U16 - Main Draw RR to Elimination",
   "venue": "Laagri Tennisekeskus",
   "city": "Laagri",
   "country": "Estonia",
@@ -6162,6 +6162,22 @@
   "entry": false
  },
  {
+  "id": "B797AA05-511C-4BE0-B758-25FD4CCD8296",
+  "nz": "JUFA 2027 EUROPE JUNIOR TOUR",
+  "venue": "TC JUFA Fürstenfeld",
+  "city": "Fürstenfeld",
+  "country": "Austria",
+  "iso3": "AUT",
+  "od": "2027-07-12",
+  "do": "2027-07-18",
+  "pov": "Artificial Clay",
+  "tags": [
+   "Category 2",
+   "14&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "B52A77D2-C4C4-4C3F-B8E0-684716A3B9FD",
   "nz": "MERIDIANA OPEN 2027",
   "venue": "TENNIS CLUB MERIDIANA",
@@ -6203,6 +6219,22 @@
   "od": "2027-07-12",
   "do": "2027-07-18",
   "pov": "Clay",
+  "tags": [
+   "Category 3",
+   "14&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "BE5CB68A-149D-497E-B1CD-10762534D3BB",
+  "nz": "Rafina Junior",
+  "venue": "Tennis Club Rafina (S.A.R.)",
+  "city": "Rafina",
+  "country": "Greece",
+  "iso3": "GRE",
+  "od": "2027-07-12",
+  "do": "2027-07-18",
+  "pov": "Other",
   "tags": [
    "Category 3",
    "14&U"
@@ -6317,6 +6349,22 @@
   "pov": "Other",
   "tags": [
    "Category 2",
+   "14&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "7C8B94FC-1F39-4B0F-A625-A2A791A940AC",
+  "nz": "STEINFORT TENNIS EUROPE JUNIOR OPEN U14",
+  "venue": "Tennis Club Steinfort",
+  "city": "Steinfort",
+  "country": "Luxembourg",
+  "iso3": "LUX",
+  "od": "2027-07-19",
+  "do": "2027-07-25",
+  "pov": "Clay",
+  "tags": [
+   "Category 3",
    "14&U"
   ],
   "entry": false

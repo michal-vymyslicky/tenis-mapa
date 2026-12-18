@@ -1175,6 +1175,19 @@
   "osm_vzdalenost_km": 0.34,
   "geokod": "RÚIAN: Táborská 1071, 39101 Sezimovo Ústí"
  },
+ "klub:tenis centrum dtj hk": {
+  "klic": "klub:tenis centrum dtj hk",
+  "poradatel": "TENIS-CENTRUM DTJ HK",
+  "adresa": "U Labe 427, Hradec Králové",
+  "zdroj": "adresar",
+  "region": "Východočeský",
+  "lat": 50.201393,
+  "lon": 15.821763,
+  "presnost": "areal",
+  "nazev_mista": "Tenis centrum",
+  "osm_vzdalenost_km": 0.09,
+  "geokod": "RÚIAN: U Labe 427/1, 50002 Hradec Králové"
+ },
  "klub:tenis centrum dtj hk|u labe 427 hradec kralove": {
   "klic": "klub:tenis centrum dtj hk|u labe 427 hradec kralove",
   "poradatel": "TENIS-CENTRUM DTJ HK",
