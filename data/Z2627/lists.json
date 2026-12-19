@@ -3226,9 +3226,9 @@
    "kod_m": "306032",
    "obs_m": "*/-",
    "kod_z": "406030",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "19.-21. 12. 2026 D 800 Kč TK Sokol Horní Počernice,p.s. */- -/-"
+   "radek": "19.-21. 12. 2026 D 800 Kč TK Sokol Horní Počernice,p.s. */- */-"
   },
   {
    "datum": "19.-21. 12. 2026",
@@ -3250,9 +3250,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "406029",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "19.-21. 12. 2026 D 800 Kč Sokol Smíchov I. -/- -/-"
+   "radek": "19.-21. 12. 2026 D 800 Kč Sokol Smíchov I. -/- */-"
   },
   {
    "datum": "27.-30. 12. 2026",
@@ -6442,11 +6442,11 @@
    "vklad": "800 Kč",
    "poradatel": "LTC Vysoké Mýto",
    "kod_m": "506034",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "19.-20. 12. 2026 C 800 Kč LTC Vysoké Mýto -/- -/-"
+   "radek": "19.-20. 12. 2026 C 800 Kč LTC Vysoké Mýto */- -/-"
   },
   {
    "datum": "19.-21. 12. 2026",
@@ -6454,11 +6454,11 @@
    "vklad": "800 Kč",
    "poradatel": "TK Havířov, z.s.",
    "kod_m": "506033",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "19.-21. 12. 2026 C 800 Kč TK Havířov, z.s. -/- -/-"
+   "radek": "19.-21. 12. 2026 C 800 Kč TK Havířov, z.s. */- -/-"
   },
   {
    "datum": "19.-21. 12. 2026",
@@ -6480,9 +6480,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "606036",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "19.-21. 12. 2026 C 800 Kč TK SC OSTRAVA -/- -/-"
+   "radek": "19.-21. 12. 2026 C 800 Kč TK SC OSTRAVA -/- */-"
   },
   {
    "datum": "19.-21. 12. 2026",
@@ -6562,11 +6562,11 @@
    "vklad": "800 Kč",
    "poradatel": "Tenis Újezd nad Lesy, z.s.",
    "kod_m": "506169",
-   "obs_m": "-/-",
+   "obs_m": "*/*",
    "kod_z": "606179",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "19.-20. 12. 2026 C 800 Kč Tenis Újezd nad Lesy, z.s. -/- -/-"
+   "radek": "19.-20. 12. 2026 C 800 Kč Tenis Újezd nad Lesy, z.s. */* */-"
   },
   {
    "datum": "19.-21. 12. 2026",
@@ -6588,9 +6588,9 @@
    "kod_m": "",
    "obs_m": "ZRUŠENO",
    "kod_z": "606043",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "19.-21. 12. 2026 C 800 Kč TJ Slavoj Tesla Hloubětín, z.s. ZRUŠENO -/-"
+   "radek": "19.-21. 12. 2026 C 800 Kč TJ Slavoj Tesla Hloubětín, z.s. ZRUŠENO */-"
   },
   {
    "datum": "19.-21. 12. 2026",
@@ -10106,9 +10106,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806046",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "18.-22. 12. 2026 A 1000 Kč SK Tenis Tišnov -/- -/-"
+   "radek": "18.-22. 12. 2026 A 1000 Kč SK Tenis Tišnov -/- */-"
   },
   {
    "datum": "18.-22. 12. 2026",
@@ -10116,11 +10116,11 @@
    "vklad": "1000 Kč",
    "poradatel": "TK DEZA Valašské Meziříčí",
    "kod_m": "706041",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "18.-22. 12. 2026 A 1000 Kč TK DEZA Valašské Meziříčí -/- -/-"
+   "radek": "18.-22. 12. 2026 A 1000 Kč TK DEZA Valašské Meziříčí */- -/-"
   },
   {
    "datum": "19.-20. 12. 2026",
@@ -10142,9 +10142,9 @@
    "kod_m": "706048",
    "obs_m": "*/-",
    "kod_z": "806052",
-   "obs_z": "*/-",
+   "obs_z": "*/*",
    "mix": false,
-   "radek": "19.-21. 12. 2026 D 800 Kč 1. Vestecká sportovní o.s. */- */-"
+   "radek": "19.-21. 12. 2026 D 800 Kč 1. Vestecká sportovní o.s. */- */*"
   },
   {
    "datum": "19.-21. 12. 2026",
@@ -10188,11 +10188,11 @@
    "vklad": "800 Kč",
    "poradatel": "Tenis Cibulka",
    "kod_m": "706049",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "806054",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "19.-21. 12. 2026 C 800 Kč Tenis Cibulka -/- -/-"
+   "radek": "19.-21. 12. 2026 C 800 Kč Tenis Cibulka */- */-"
   },
   {
    "datum": "19.-21. 12. 2026",
@@ -10298,9 +10298,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806047",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "19.-21. 12. 2026 C 800 Kč SK HIT Hradec Králové z.s. -/- -/-"
+   "radek": "19.-21. 12. 2026 C 800 Kč SK HIT Hradec Králové z.s. -/- */-"
   },
   {
    "datum": "19.-20. 12. 2026",
@@ -10382,9 +10382,9 @@
    "kod_m": "",
    "obs_m": "ZRUŠENO",
    "kod_z": "806050",
-   "obs_z": "*/-",
+   "obs_z": "*/*",
    "mix": false,
-   "radek": "19.-21. 12. 2026 C 800 Kč TK DOMYNO P4, z.s. ZRUŠENO */-"
+   "radek": "19.-21. 12. 2026 C 800 Kč TK DOMYNO P4, z.s. ZRUŠENO */*"
   },
   {
    "datum": "19.-21. 12. 2026",
@@ -11389,22 +11389,22 @@
    "poradatel": "Pliskova Tennis Academy-Říčany",
    "kod_m": "",
    "obs_m": "-/-",
-   "kod_z": "806108",
-   "obs_z": "-/-",
+   "kod_z": "",
+   "obs_z": "ZRUŠENO",
    "mix": false,
-   "radek": "23.-25. 1. 2027 C 800 Kč Pliskova Tennis Academy-Říčany -/- -/-"
+   "radek": "23.-25. 1. 2027 C 800 Kč Pliskova Tennis Academy-Říčany -/- ZRUŠENO"
   },
   {
    "datum": "23.-25. 1. 2027",
    "trida": "C",
    "vklad": "800 Kč",
    "poradatel": "Pliskova Tennis Academy-Říčany",
-   "kod_m": "706101",
-   "obs_m": "-/-",
+   "kod_m": "",
+   "obs_m": "ZRUŠENO",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "23.-25. 1. 2027 C 800 Kč Pliskova Tennis Academy-Říčany -/- -/-"
+   "radek": "23.-25. 1. 2027 C 800 Kč Pliskova Tennis Academy-Říčany ZRUŠENO -/-"
   },
   {
    "datum": "23.-24. 1. 2027",

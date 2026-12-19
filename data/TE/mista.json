@@ -4082,5 +4082,17 @@
   "nazev_mista": "Tennis Club Steinfort",
   "zeme": "lu",
   "v2": 1
+ },
+ "POL|tenis kozerki|grodzisk mazowiecki": {
+  "poradatel": "Tenis Kozerki",
+  "adresa": "Grodzisk Mazowiecki, Poland",
+  "zdroj": "te",
+  "region": "Poland",
+  "lat": 52.077737,
+  "lon": 20.579459,
+  "presnost": "areal",
+  "nazev_mista": "Tenis Kozerki",
+  "zeme": "pl",
+  "v2": 1
  }
 }

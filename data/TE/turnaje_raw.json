@@ -2773,22 +2773,6 @@
   "entry": false
  },
  {
-  "id": "7116A689-4B46-4F8A-AA0F-C8567BA8A9DE",
-  "nz": "Kozerki Cup by Hotel Kozerki",
-  "venue": "Akademia Tenisowa Tenis Kozerki",
-  "city": "Grodzisk Mazowiecki",
-  "country": "Poland",
-  "iso3": "POL",
-  "od": "2027-02-15",
-  "do": "2027-02-21",
-  "pov": "Acryllic",
-  "tags": [
-   "Category 2",
-   "12&U"
-  ],
-  "entry": false
- },
- {
   "id": "2944D59B-E31C-4C04-A827-AA143F2296E9",
   "nz": "Olimpija Open",
   "venue": "Teniski klub Olimpija Osijek 1984",
@@ -2881,6 +2865,22 @@
   "tags": [
    "Category 3",
    "14&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "7116A689-4B46-4F8A-AA0F-C8567BA8A9DE",
+  "nz": "Kozerki Cup by Hotel Kozerki",
+  "venue": "Tenis Kozerki",
+  "city": "Grodzisk Mazowiecki",
+  "country": "Poland",
+  "iso3": "POL",
+  "od": "2027-02-16",
+  "do": "2027-02-21",
+  "pov": "Acryllic",
+  "tags": [
+   "Category 2",
+   "12&U"
   ],
   "entry": false
  },
