@@ -2533,22 +2533,6 @@
   "entry": false
  },
  {
-  "id": "F19F8B85-1936-4968-88A5-263610E87C2B",
-  "nz": "Aizkraukle 01",
-  "venue": "Vilar TK",
-  "city": "Aizkraukle",
-  "country": "Latvia",
-  "iso3": "LAT",
-  "od": "2027-01-18",
-  "do": "2027-01-24",
-  "pov": "Carpet",
-  "tags": [
-   "Category 3",
-   "14&U"
-  ],
-  "entry": false
- },
- {
   "id": "66E24E10-C4E4-4841-9BAD-396B8C9EC3D5",
   "nz": "TE 12 Frydek Mistek",
   "venue": "Prestige tennis park",
@@ -2577,6 +2561,22 @@
   "tags": [
    "Category 3",
    "16&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "F19F8B85-1936-4968-88A5-263610E87C2B",
+  "nz": "Vilar Cup",
+  "venue": "Vilar TK",
+  "city": "Aizkraukle",
+  "country": "Latvia",
+  "iso3": "LAT",
+  "od": "2027-01-18",
+  "do": "2027-01-24",
+  "pov": "Carpet",
+  "tags": [
+   "Category 3",
+   "14&U"
   ],
   "entry": false
  },
@@ -3799,6 +3799,22 @@
   "entry": false
  },
  {
+  "id": "37FCE825-43BE-4D00-83C4-BA1471ECC267",
+  "nz": "ILIOUPOLI CUP",
+  "venue": "ILIOUPOLI TENNS CLUB",
+  "city": "ILIOUPOLI",
+  "country": "Greece",
+  "iso3": "GRE",
+  "od": "2027-04-12",
+  "do": "2027-04-17",
+  "pov": "Clay",
+  "tags": [
+   "Category 3",
+   "14&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "0386E94F-2897-4431-BBE5-60399492CDAA",
   "nz": "12&U Tennis Europe Tournament Devoted to the Memory of Heydar Aliyev",
   "venue": "Baku Tennis Academy",
@@ -3842,22 +3858,6 @@
   "pov": "Clay",
   "tags": [
    "Category 2",
-   "14&U"
-  ],
-  "entry": false
- },
- {
-  "id": "37FCE825-43BE-4D00-83C4-BA1471ECC267",
-  "nz": "ILIOUPOLI CUP",
-  "venue": "ILIOUPOLI TENNS CLUB",
-  "city": "ILIOUPOLI",
-  "country": "Greece",
-  "iso3": "GRE",
-  "od": "2027-04-12",
-  "do": "2027-04-18",
-  "pov": "Clay",
-  "tags": [
-   "Category 3",
    "14&U"
   ],
   "entry": false

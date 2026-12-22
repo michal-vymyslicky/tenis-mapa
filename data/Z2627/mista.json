@@ -51,6 +51,19 @@
   "osm_vzdalenost_km": 0.03,
   "geokod": "RÚIAN: Lužánecká 2016/7, Černá Pole, 60200 Brno"
  },
+ "klub:cltk bizuterie jablonec n n z s": {
+  "klic": "klub:cltk bizuterie jablonec n n z s",
+  "poradatel": "ČLTK Bižuterie Jablonec n. N., z. s.",
+  "adresa": "U Tenisu 3859/214, Jablonec n.N.",
+  "zdroj": "adresar",
+  "region": "Severočeský",
+  "lat": 50.728764,
+  "lon": 15.145083,
+  "presnost": "areal",
+  "nazev_mista": "Tenisová hala",
+  "osm_vzdalenost_km": 0.05,
+  "geokod": "RÚIAN: U Tenisu 3859/214, Proseč nad Nisou, 46804 Jablonec nad Nisou"
+ },
  "klub:cltk bizuterie jablonec n n z s|u tenisu 3859 214 jablonec n n": {
   "klic": "klub:cltk bizuterie jablonec n n z s|u tenisu 3859 214 jablonec n n",
   "poradatel": "ČLTK Bižuterie Jablonec n. N., z. s.",
