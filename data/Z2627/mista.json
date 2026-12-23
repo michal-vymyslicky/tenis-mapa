@@ -623,6 +623,19 @@
   "osm_vzdalenost_km": 0.08,
   "geokod": "RÚIAN: Na Studánkách 2590, Rakovník II, 26901 Rakovník"
  },
+ "klub:sk tenis myto z s": {
+  "klic": "klub:sk tenis myto z s",
+  "poradatel": "SK Tenis Mýto, z.s.",
+  "adresa": "Dlouhá třída 17, Mýto",
+  "zdroj": "adresar",
+  "region": "Západočeský",
+  "lat": 49.786584,
+  "lon": 13.732359,
+  "presnost": "areal",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": 0.15,
+  "geokod": "RÚIAN: Dlouhá třída 17, 33805 Mýto"
+ },
  "klub:sk tenis myto z s|dlouha trida 17 myto": {
   "klic": "klub:sk tenis myto z s|dlouha trida 17 myto",
   "poradatel": "SK Tenis Mýto, z.s.",

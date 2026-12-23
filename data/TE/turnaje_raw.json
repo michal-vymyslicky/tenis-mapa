@@ -2581,6 +2581,22 @@
   "entry": false
  },
  {
+  "id": "4E7B4634-3C28-44ED-9568-12EA24279575",
+  "nz": "Vilar Junior Trophy",
+  "venue": "Vilar TK",
+  "city": "Aizkraukle",
+  "country": "Latvia",
+  "iso3": "LAT",
+  "od": "2027-01-25",
+  "do": "2027-01-30",
+  "pov": "Carpet",
+  "tags": [
+   "Category 2",
+   "16&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "C694D9F4-430E-4B97-B3C0-95BBA717AD8D",
   "nz": "45e PETITS AS - Le Mondial Wilson",
   "venue": "Tarbes Expo Pyrénées Congrès",
@@ -2593,22 +2609,6 @@
   "tags": [
    "Super Category",
    "14&U"
-  ],
-  "entry": false
- },
- {
-  "id": "4E7B4634-3C28-44ED-9568-12EA24279575",
-  "nz": "Aizkraukle 02",
-  "venue": "Vilar TK",
-  "city": "Aizkraukle",
-  "country": "Latvia",
-  "iso3": "LAT",
-  "od": "2027-01-25",
-  "do": "2027-01-31",
-  "pov": "Carpet",
-  "tags": [
-   "Category 2",
-   "16&U"
   ],
   "entry": false
  },
