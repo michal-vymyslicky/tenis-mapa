@@ -1002,11 +1002,11 @@
    "vklad": "800 Kč",
    "poradatel": "Tenis Cibulka",
    "kod_m": "106054",
-   "obs_m": "*/*",
+   "obs_m": "2/2",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "21.-23. 12. 2026 D 800 Kč Tenis Cibulka */* -/-"
+   "radek": "21.-23. 12. 2026 D 800 Kč Tenis Cibulka 2/2 -/-"
   },
   {
    "datum": "26.-28. 12. 2026",
@@ -1015,10 +1015,10 @@
    "poradatel": "TK Sport Kolovraty",
    "kod_m": "106055",
    "obs_m": "-/-",
-   "kod_z": "206028",
-   "obs_z": "-/-",
+   "kod_z": "",
+   "obs_z": "ZRUŠENO",
    "mix": false,
-   "radek": "26.-28. 12. 2026 C 800 Kč TK Sport Kolovraty -/- -/-"
+   "radek": "26.-28. 12. 2026 C 800 Kč TK Sport Kolovraty -/- ZRUŠENO"
   },
   {
    "datum": "26.-27. 12. 2026",
@@ -3188,11 +3188,11 @@
    "vklad": "800 Kč",
    "poradatel": "TK Sokol Horní Počernice,p.s.",
    "kod_m": "306032",
-   "obs_m": "*/*",
+   "obs_m": "2/2",
    "kod_z": "406030",
    "obs_z": "2/2",
    "mix": false,
-   "radek": "19.-21. 12. 2026 D 800 Kč TK Sokol Horní Počernice,p.s. */* 2/2"
+   "radek": "19.-21. 12. 2026 D 800 Kč TK Sokol Horní Počernice,p.s. 2/2 2/2"
   },
   {
    "datum": "19.-21. 12. 2026",
@@ -6609,12 +6609,12 @@
    "trida": "C",
    "vklad": "800 Kč",
    "poradatel": "Tenis Cibulka",
-   "kod_m": "506041",
-   "obs_m": "-/-",
+   "kod_m": "",
+   "obs_m": "ZRUŠENO",
    "kod_z": "606045",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "26.-28. 12. 2026 C 800 Kč Tenis Cibulka -/- -/-"
+   "radek": "26.-28. 12. 2026 C 800 Kč Tenis Cibulka ZRUŠENO -/-"
   },
   {
    "datum": "26.-28. 12. 2026",
@@ -10296,11 +10296,11 @@
    "vklad": "800 Kč",
    "poradatel": "Tenis Cibulka",
    "kod_m": "706049",
-   "obs_m": "*/5",
+   "obs_m": "6/5",
    "kod_z": "806054",
    "obs_z": "6/5",
    "mix": false,
-   "radek": "19.-21. 12. 2026 C 800 Kč Tenis Cibulka */5 6/5"
+   "radek": "19.-21. 12. 2026 C 800 Kč Tenis Cibulka 6/5 6/5"
   },
   {
    "datum": "19.-21. 12. 2026",
@@ -10358,9 +10358,9 @@
    "kod_m": "706234",
    "obs_m": "7/7",
    "kod_z": "806237",
-   "obs_z": "*/*",
+   "obs_z": "5/4",
    "mix": false,
-   "radek": "19.-21. 12. 2026 C 800 Kč TK Spoje Praha, z.s. 7/7 */*"
+   "radek": "19.-21. 12. 2026 C 800 Kč TK Spoje Praha, z.s. 7/7 5/4"
   },
   {
    "datum": "19.-21. 12. 2026",
@@ -10416,11 +10416,11 @@
    "vklad": "800 Kč",
    "poradatel": "TCD Donovalská",
    "kod_m": "706056",
-   "obs_m": "*/*",
+   "obs_m": "6/5",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "21.-23. 12. 2026 C 800 Kč TCD Donovalská */* -/-"
+   "radek": "21.-23. 12. 2026 C 800 Kč TCD Donovalská 6/5 -/-"
   },
   {
    "datum": "26.-28. 12. 2026",
