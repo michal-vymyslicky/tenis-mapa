@@ -1014,11 +1014,11 @@
    "vklad": "800 Kč",
    "poradatel": "TK Sport Kolovraty",
    "kod_m": "106055",
-   "obs_m": "*/-",
+   "obs_m": "*/*",
    "kod_z": "",
    "obs_z": "ZRUŠENO",
    "mix": false,
-   "radek": "26.-28. 12. 2026 C 800 Kč TK Sport Kolovraty */- ZRUŠENO"
+   "radek": "26.-28. 12. 2026 C 800 Kč TK Sport Kolovraty */* ZRUŠENO"
   },
   {
    "datum": "26.-27. 12. 2026",
@@ -1026,11 +1026,11 @@
    "vklad": "800 Kč",
    "poradatel": "TK Benešov",
    "kod_m": "106149",
-   "obs_m": "*/-",
+   "obs_m": "*/*",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "26.-27. 12. 2026 C 800 Kč TK Benešov */- -/-"
+   "radek": "26.-27. 12. 2026 C 800 Kč TK Benešov */* -/-"
   },
   {
    "datum": "27.-28. 12. 2026",
@@ -1062,11 +1062,11 @@
    "vklad": "800 Kč",
    "poradatel": "TK Horní Měcholupy",
    "kod_m": "106057",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "206030",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "28.-30. 12. 2026 C 800 Kč TK Horní Měcholupy -/- -/-"
+   "radek": "28.-30. 12. 2026 C 800 Kč TK Horní Měcholupy */- */-"
   },
   {
    "datum": "28.-29. 12. 2026",
@@ -1074,11 +1074,11 @@
    "vklad": "900 Kč",
    "poradatel": "RAPID PLZEŇ TENIS z.s.",
    "kod_m": "106058",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "28.-29. 12. 2026 C 900 Kč RAPID PLZEŇ TENIS z.s. -/- -/-"
+   "radek": "28.-29. 12. 2026 C 900 Kč RAPID PLZEŇ TENIS z.s. */- -/-"
   },
   {
    "datum": "28.-30. 12. 2026",
@@ -1086,11 +1086,11 @@
    "vklad": "800 Kč",
    "poradatel": "Tennis Hill Havířov o.s.",
    "kod_m": "106059",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "ZRUŠENO",
    "mix": false,
-   "radek": "28.-30. 12. 2026 C 800 Kč Tennis Hill Havířov o.s. -/- ZRUŠENO"
+   "radek": "28.-30. 12. 2026 C 800 Kč Tennis Hill Havířov o.s. */- ZRUŠENO"
   },
   {
    "datum": "30.-31. 12. 2026",
@@ -3382,9 +3382,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "406041",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "28.-29. 12. 2026 C 800 Kč ACE Team -/- -/-"
+   "radek": "28.-29. 12. 2026 C 800 Kč ACE Team -/- */-"
   },
   {
    "datum": "28.-29. 12. 2026",
@@ -3392,11 +3392,11 @@
    "vklad": "800 Kč",
    "poradatel": "ACE Team",
    "kod_m": "306046",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "28.-29. 12. 2026 D 800 Kč ACE Team -/- -/-"
+   "radek": "28.-29. 12. 2026 D 800 Kč ACE Team */- -/-"
   },
   {
    "datum": "28.-30. 12. 2026",
@@ -3418,21 +3418,21 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "406039",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "28.-30. 12. 2026 C 800 Kč Tenisklub7 -/- -/-"
+   "radek": "28.-30. 12. 2026 C 800 Kč Tenisklub7 -/- */-"
   },
   {
    "datum": "29.-31. 12. 2026",
    "trida": "C",
    "vklad": "800 Kč",
    "poradatel": "DTJ Tenis Vřesina",
-   "kod_m": "306047",
-   "obs_m": "-/-",
+   "kod_m": "",
+   "obs_m": "ZRUŠENO",
    "kod_z": "406042",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "29.-31. 12. 2026 C 800 Kč DTJ Tenis Vřesina -/- -/-"
+   "radek": "29.-31. 12. 2026 C 800 Kč DTJ Tenis Vřesina ZRUŠENO -/-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -6612,9 +6612,9 @@
    "kod_m": "",
    "obs_m": "ZRUŠENO",
    "kod_z": "606045",
-   "obs_z": "*/-",
+   "obs_z": "*/*",
    "mix": false,
-   "radek": "26.-28. 12. 2026 C 800 Kč Tenis Cibulka ZRUŠENO */-"
+   "radek": "26.-28. 12. 2026 C 800 Kč Tenis Cibulka ZRUŠENO */*"
   },
   {
    "datum": "26.-28. 12. 2026",
@@ -6622,11 +6622,11 @@
    "vklad": "800 Kč",
    "poradatel": "SK HAMR, z.s.",
    "kod_m": "506040",
-   "obs_m": "*/-",
+   "obs_m": "*/*",
    "kod_z": "606044",
-   "obs_z": "*/-",
+   "obs_z": "*/*",
    "mix": false,
-   "radek": "26.-28. 12. 2026 C 800 Kč SK HAMR, z.s. */- */-"
+   "radek": "26.-28. 12. 2026 C 800 Kč SK HAMR, z.s. */* */*"
   },
   {
    "datum": "27.-29. 12. 2026",
@@ -10428,11 +10428,11 @@
    "vklad": "800 Kč",
    "poradatel": "SK HAMR, z.s.",
    "kod_m": "706057",
-   "obs_m": "*/-",
+   "obs_m": "*/*",
    "kod_z": "806060",
-   "obs_z": "*/-",
+   "obs_z": "*/*",
    "mix": false,
-   "radek": "26.-28. 12. 2026 C 800 Kč SK HAMR, z.s. */- */-"
+   "radek": "26.-28. 12. 2026 C 800 Kč SK HAMR, z.s. */* */*"
   },
   {
    "datum": "27.-29. 12. 2026",
@@ -10452,11 +10452,11 @@
    "vklad": "800 Kč",
    "poradatel": "LTC Houštka",
    "kod_m": "706059",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "806062",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "27.-29. 12. 2026 C 800 Kč LTC Houštka -/- -/-"
+   "radek": "27.-29. 12. 2026 C 800 Kč LTC Houštka */- */-"
   },
   {
    "datum": "27.-29. 12. 2026",
@@ -10464,11 +10464,11 @@
    "vklad": "800 Kč",
    "poradatel": "TK Havířov, z.s.",
    "kod_m": "706058",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "27.-29. 12. 2026 C 800 Kč TK Havířov, z.s. -/- -/-"
+   "radek": "27.-29. 12. 2026 C 800 Kč TK Havířov, z.s. */- -/-"
   },
   {
    "datum": "27.-29. 12. 2026",
@@ -10488,11 +10488,11 @@
    "vklad": "800 Kč",
    "poradatel": "TK Horní Měcholupy",
    "kod_m": "706060",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "806065",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "28.-30. 12. 2026 C 800 Kč TK Horní Měcholupy -/- -/-"
+   "radek": "28.-30. 12. 2026 C 800 Kč TK Horní Měcholupy */- */-"
   },
   {
    "datum": "28.-30. 12. 2026",
@@ -10502,9 +10502,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806066",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "28.-30. 12. 2026 C 800 Kč TCD Donovalská -/- -/-"
+   "radek": "28.-30. 12. 2026 C 800 Kč TCD Donovalská -/- */-"
   },
   {
    "datum": "28.-29. 12. 2026",
@@ -10526,9 +10526,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806064",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "28.-30. 12. 2026 C 800 Kč Sokol Smíchov I. -/- -/-"
+   "radek": "28.-30. 12. 2026 C 800 Kč Sokol Smíchov I. -/- */-"
   },
   {
    "datum": "29.-31. 12. 2026",
