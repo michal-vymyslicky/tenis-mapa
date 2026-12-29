@@ -2016,6 +2016,19 @@
   "osm_vzdalenost_km": 0.05,
   "geokod": "RÚIAN: Hornoměcholupská 564/105, Horní Měcholupy, 10900 Praha 10"
  },
+ "klub:tk kadan": {
+  "klic": "klub:tk kadan",
+  "poradatel": "TK Kadaň",
+  "adresa": "U stadionu 1860, Kadaň",
+  "zdroj": "adresar",
+  "region": "Severočeský",
+  "lat": 50.387374,
+  "lon": 13.275783,
+  "presnost": "areal_obec",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": 0.37,
+  "geokod": "OSM: U Stadionu, Kadaň, okres Chomutov, Ústecký kraj, 432 01, Česko"
+ },
  "klub:tk kadan|u stadionu 1860 kadan": {
   "klic": "klub:tk kadan|u stadionu 1860 kadan",
   "poradatel": "TK Kadaň",

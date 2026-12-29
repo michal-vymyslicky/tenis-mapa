@@ -3334,6 +3334,22 @@
   "entry": false
  },
  {
+  "id": "F61E6B22-C1C4-45D3-8E8C-8891C8F71D2A",
+  "nz": "CATALONIA OPEN BPTA",
+  "venue": "CENTRE INTERNACIONAL DE TENNIS CORNELLA",
+  "city": "Cornella-Barcelona",
+  "country": "Spain",
+  "iso3": "ESP",
+  "od": "2027-03-22",
+  "do": "2027-03-27",
+  "pov": "Other",
+  "tags": [
+   "Category 2",
+   "16&U"
+  ],
+  "entry": false
+ },
+ {
   "id": "13B8B5E6-7B03-409C-B227-DA59A3151B44",
   "nz": "Adriatic Cup",
   "venue": "Teniski klub Lošinj Jadranka",
@@ -3362,22 +3378,6 @@
   "tags": [
    "Category 2",
    "14&U"
-  ],
-  "entry": false
- },
- {
-  "id": "F61E6B22-C1C4-45D3-8E8C-8891C8F71D2A",
-  "nz": "CATALONIA OPEN BPTA",
-  "venue": "CENTRE INTERNACIONAL DE TENNIS CORNELLA",
-  "city": "Cornella-Barcelona",
-  "country": "Spain",
-  "iso3": "ESP",
-  "od": "2027-03-22",
-  "do": "2027-03-28",
-  "pov": "Other",
-  "tags": [
-   "Category 2",
-   "16&U"
   ],
   "entry": false
  },
