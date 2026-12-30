@@ -4094,5 +4094,17 @@
   "nazev_mista": "Tenis Kozerki",
   "zeme": "pl",
   "v2": 1
+ },
+ "ROM|pescariu sports spa|bucharest": {
+  "poradatel": "Pescariu Sports & SPA",
+  "adresa": "Bucharest, Romania",
+  "zdroj": "te",
+  "region": "Romania",
+  "lat": 44.47195,
+  "lon": 26.110802,
+  "presnost": "areal",
+  "nazev_mista": "Pescariu Sports & SPA",
+  "zeme": "",
+  "v2": 1
  }
 }

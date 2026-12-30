@@ -2757,22 +2757,6 @@
   "entry": false
  },
  {
-  "id": "63B0A3C8-151C-47DE-849E-CAF71041C4F5",
-  "nz": "International Championships of Romania U14",
-  "venue": "Tenis Club Bucuresti",
-  "city": "Bucharest",
-  "country": "Romania",
-  "iso3": "ROM",
-  "od": "2027-02-15",
-  "do": "2027-02-21",
-  "pov": "Clay",
-  "tags": [
-   "Category 2",
-   "14&U"
-  ],
-  "entry": false
- },
- {
   "id": "2944D59B-E31C-4C04-A827-AA143F2296E9",
   "nz": "Olimpija Open",
   "venue": "Teniski klub Olimpija Osijek 1984",
@@ -2864,6 +2848,22 @@
   "pov": "Acryllic",
   "tags": [
    "Category 3",
+   "14&U"
+  ],
+  "entry": false
+ },
+ {
+  "id": "63B0A3C8-151C-47DE-849E-CAF71041C4F5",
+  "nz": "International Championships of Romania U14",
+  "venue": "Pescariu Sports & SPA",
+  "city": "Bucharest",
+  "country": "Romania",
+  "iso3": "ROM",
+  "od": "2027-02-16",
+  "do": "2027-02-21",
+  "pov": "Clay",
+  "tags": [
+   "Category 2",
    "14&U"
   ],
   "entry": false

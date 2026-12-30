@@ -33794,5 +33794,16 @@
    "type": "sports_centre",
    "addresstype": "leisure"
   }
+ ],
+ "https://nominatim.openstreetmap.org/search?addressdetails=0&format=jsonv2&limit=1&q=Pescariu+Sports+%26+SPA%2C+Bucharest": [
+  {
+   "name": "Pescariu Sports & Spa",
+   "display_name": "Pescariu Sports & Spa, 1-3, Strada Glodeni, Tei - Toboc, Tei, Sector 2, Bukurešť, 023824, Rumunsko",
+   "lat": "44.4719502",
+   "lon": "26.1108019",
+   "category": "leisure",
+   "type": "sports_centre",
+   "addresstype": "leisure"
+  }
  ]
 }
