@@ -2422,11 +2422,11 @@
   "pokusu": 1
  },
  "106149": {
-  "stav": "neoficialni",
+  "stav": "oficialni",
   "konec": "2026-12-27",
-  "stazeno": "2026-12-29T09:10",
-  "otisk": "1f09ff01f8dd7f9c",
-  "pokusu": 1
+  "stazeno": "2026-12-31T08:38",
+  "otisk": "b3e1f80cbfa4a1ba",
+  "pokusu": 2
  },
  "306041": {
   "stav": "neoficialni",
@@ -2461,6 +2461,34 @@
   "konec": "2026-12-28",
   "stazeno": "2026-12-30T08:35",
   "otisk": "c51c1c032571d172",
+  "pokusu": 1
+ },
+ "106055": {
+  "stav": "oficialni",
+  "konec": "2026-12-28",
+  "stazeno": "2026-12-31T08:38",
+  "otisk": "c9fc03ae42cb34dd",
+  "pokusu": 1
+ },
+ "106056": {
+  "stav": "oficialni",
+  "konec": "2026-12-28",
+  "stazeno": "2026-12-31T08:38",
+  "otisk": "7ac3698f4210e3c3",
+  "pokusu": 1
+ },
+ "506040": {
+  "stav": "oficialni",
+  "konec": "2026-12-28",
+  "stazeno": "2026-12-31T08:38",
+  "otisk": "8a60ecee17e767bd",
+  "pokusu": 1
+ },
+ "106058": {
+  "stav": "oficialni",
+  "konec": "2026-12-29",
+  "stazeno": "2026-12-31T08:38",
+  "otisk": "57a636c81dd53348",
   "pokusu": 1
  }
 }

@@ -103,6 +103,19 @@
   "osm_vzdalenost_km": 0.02,
   "geokod": "OSM: 1130/5, Hořelické náměstí, Hořelice, Rudná, okres Praha-západ, Středočeský kraj, 252 19, Česko"
  },
+ "klub:dtj tenis vresina": {
+  "klic": "klub:dtj tenis vresina",
+  "poradatel": "DTJ Tenis Vřesina",
+  "adresa": "Osvobození 524, Vřesina okres Ostrava-Město",
+  "zdroj": "adresar",
+  "region": "Severomoravský",
+  "lat": 49.829098,
+  "lon": 18.121396,
+  "presnost": "areal",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": 0.29,
+  "geokod": "OSM: 524, Osvobození, Nová Plzeň, Vřesina, okres Ostrava-město, Moravskoslezský kraj, 742 85, Česko"
+ },
  "klub:dtj tenis vresina|osvobozeni 524 vresina okres ostrava mesto": {
   "klic": "klub:dtj tenis vresina|osvobozeni 524 vresina okres ostrava mesto",
   "poradatel": "DTJ Tenis Vřesina",
