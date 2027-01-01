@@ -1124,9 +1124,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "206034",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-5. 1. 2027 B 900 Kč Tenis Arena Tábor z.s. -/- -/-"
+   "radek": "2.-5. 1. 2027 B 900 Kč Tenis Arena Tábor z.s. -/- */-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -1134,11 +1134,11 @@
    "vklad": "800 Kč",
    "poradatel": "TJ Slavoj Tesla Hloubětín, z.s.",
    "kod_m": "106066",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 800 Kč TJ Slavoj Tesla Hloubětín, z.s. -/- -/-"
+   "radek": "2.-4. 1. 2027 C 800 Kč TJ Slavoj Tesla Hloubětín, z.s. */- -/-"
   },
   {
    "datum": "2.-3. 1. 2027",
@@ -1146,11 +1146,11 @@
    "vklad": "800 Kč",
    "poradatel": "TJ Sokol Královice, z.s.",
    "kod_m": "106065",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "2.-3. 1. 2027 C 800 Kč TJ Sokol Královice, z.s. -/- -/-"
+   "radek": "2.-3. 1. 2027 C 800 Kč TJ Sokol Královice, z.s. */- -/-"
   },
   {
    "datum": "2.-5. 1. 2027",
@@ -1158,11 +1158,11 @@
    "vklad": "1000 Kč",
    "poradatel": "TCEN Hrádek nad Nisou",
    "kod_m": "106064",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "2.-5. 1. 2027 B 1000 Kč TCEN Hrádek nad Nisou -/- -/-"
+   "radek": "2.-5. 1. 2027 B 1000 Kč TCEN Hrádek nad Nisou */- -/-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -1170,11 +1170,11 @@
    "vklad": "600 Kč",
    "poradatel": "DTJ Tenis Vřesina",
    "kod_m": "106063",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 600 Kč DTJ Tenis Vřesina -/- -/-"
+   "radek": "2.-4. 1. 2027 C 600 Kč DTJ Tenis Vřesina */- -/-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -1182,11 +1182,11 @@
    "vklad": "800 Kč",
    "poradatel": "SK HIT Hradec Králové z.s.",
    "kod_m": "106061",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 800 Kč SK HIT Hradec Králové z.s. -/- -/-"
+   "radek": "2.-4. 1. 2027 C 800 Kč SK HIT Hradec Králové z.s. */- -/-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -1196,9 +1196,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "206033",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 800 Kč SK HIT Hradec Králové z.s. -/- -/-"
+   "radek": "2.-4. 1. 2027 C 800 Kč SK HIT Hradec Králové z.s. -/- */-"
   },
   {
    "datum": "2.-5. 1. 2027",
@@ -1206,11 +1206,11 @@
    "vklad": "800 Kč",
    "poradatel": "TK Pelhřimov",
    "kod_m": "106062",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "2.-5. 1. 2027 B 800 Kč TK Pelhřimov -/- -/-"
+   "radek": "2.-5. 1. 2027 B 800 Kč TK Pelhřimov */- -/-"
   },
   {
    "datum": "2.-3. 1. 2027",
@@ -1232,9 +1232,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "206035",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-5. 1. 2027 B 900 Kč TK Most -/- -/-"
+   "radek": "2.-5. 1. 2027 B 900 Kč TK Most -/- */-"
   },
   {
    "datum": "8.-12. 1. 2027",
@@ -2402,6 +2402,18 @@
   },
   {
    "datum": "20.-21. 3. 2027",
+   "trida": "D",
+   "vklad": "800 Kč",
+   "poradatel": "LTK TEPLICE o.s.",
+   "kod_m": "106161",
+   "obs_m": "-/-",
+   "kod_z": "",
+   "obs_z": "-/-",
+   "mix": false,
+   "radek": "20.-21. 3. 2027 D 800 Kč LTK TEPLICE o.s. -/- -/-"
+  },
+  {
+   "datum": "20.-21. 3. 2027",
    "trida": "C",
    "vklad": "700 Kč",
    "poradatel": "TK Mnichovo Hradiště",
@@ -3356,11 +3368,11 @@
    "vklad": "800 Kč",
    "poradatel": "TK Pelhřimov",
    "kod_m": "306040",
-   "obs_m": "*/*",
+   "obs_m": "8/8",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "27.-30. 12. 2026 B 800 Kč TK Pelhřimov */* -/-"
+   "radek": "27.-30. 12. 2026 B 800 Kč TK Pelhřimov 8/8 -/-"
   },
   {
    "datum": "27.-30. 12. 2026",
@@ -3430,9 +3442,9 @@
    "kod_m": "",
    "obs_m": "ZRUŠENO",
    "kod_z": "406042",
-   "obs_z": "*/*",
+   "obs_z": "4/4",
    "mix": false,
-   "radek": "29.-31. 12. 2026 C 800 Kč DTJ Tenis Vřesina ZRUŠENO */*"
+   "radek": "29.-31. 12. 2026 C 800 Kč DTJ Tenis Vřesina ZRUŠENO 4/4"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -3440,11 +3452,11 @@
    "vklad": "800 Kč",
    "poradatel": "CTA Rudná",
    "kod_m": "306053",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 D 800 Kč CTA Rudná -/- -/-"
+   "radek": "2.-4. 1. 2027 D 800 Kč CTA Rudná */- -/-"
   },
   {
    "datum": "2.-3. 1. 2027",
@@ -3452,11 +3464,11 @@
    "vklad": "800 Kč",
    "poradatel": "TENIS-CENTRUM DTJ HK",
    "kod_m": "306050",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "ZRUŠENO",
    "mix": false,
-   "radek": "2.-3. 1. 2027 C 800 Kč TENIS-CENTRUM DTJ HK -/- ZRUŠENO"
+   "radek": "2.-3. 1. 2027 C 800 Kč TENIS-CENTRUM DTJ HK */- ZRUŠENO"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -3466,9 +3478,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "406044",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 800 Kč TK Havířov, z.s. -/- -/-"
+   "radek": "2.-4. 1. 2027 C 800 Kč TK Havířov, z.s. -/- */-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -3490,9 +3502,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "406046",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 800 Kč Pliskova Tennis Academy-Říčany -/- -/-"
+   "radek": "2.-4. 1. 2027 C 800 Kč Pliskova Tennis Academy-Říčany -/- */-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -3500,11 +3512,11 @@
    "vklad": "800 Kč",
    "poradatel": "TJ Sokol Dolní Lhota",
    "kod_m": "306049",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 800 Kč TJ Sokol Dolní Lhota -/- -/-"
+   "radek": "2.-4. 1. 2027 C 800 Kč TJ Sokol Dolní Lhota */- -/-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -3514,9 +3526,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "406049",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 800 Kč TK Česká Třebová, z.s. -/- -/-"
+   "radek": "2.-4. 1. 2027 C 800 Kč TK Česká Třebová, z.s. -/- */-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -3524,11 +3536,11 @@
    "vklad": "800 Kč",
    "poradatel": "SK Tenis Tišnov",
    "kod_m": "306048",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "406043",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 800 Kč SK Tenis Tišnov -/- -/-"
+   "radek": "2.-4. 1. 2027 C 800 Kč SK Tenis Tišnov */- */-"
   },
   {
    "datum": "2.-3. 1. 2027",
@@ -3536,11 +3548,11 @@
    "vklad": "800 Kč",
    "poradatel": "Sokol Čimice",
    "kod_m": "306051",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "2.-3. 1. 2027 D 800 Kč Sokol Čimice -/- -/-"
+   "radek": "2.-3. 1. 2027 D 800 Kč Sokol Čimice */- -/-"
   },
   {
    "datum": "2.-3. 1. 2027",
@@ -3550,9 +3562,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "406047",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-3. 1. 2027 D 800 Kč Sokol Čimice -/- -/-"
+   "radek": "2.-3. 1. 2027 D 800 Kč Sokol Čimice -/- */-"
   },
   {
    "datum": "9.-10. 1. 2027",
@@ -4587,6 +4599,30 @@
    "radek": "6.-7. 2. 2027 P 600 Kč Tsport Votice o.s. -/- -/-"
   },
   {
+   "datum": "6.-7. 2. 2027",
+   "trida": "C",
+   "vklad": "800 Kč",
+   "poradatel": "LTK TEPLICE o.s.",
+   "kod_m": "306190",
+   "obs_m": "-/-",
+   "kod_z": "",
+   "obs_z": "-/-",
+   "mix": false,
+   "radek": "6.-7. 2. 2027 C 800 Kč LTK TEPLICE o.s. -/- -/-"
+  },
+  {
+   "datum": "6.-8. 2. 2027",
+   "trida": "D",
+   "vklad": "800 Kč",
+   "poradatel": "TK DOMYNO P4, z.s.",
+   "kod_m": "306191",
+   "obs_m": "-/-",
+   "kod_z": "",
+   "obs_z": "-/-",
+   "mix": false,
+   "radek": "6.-8. 2. 2027 D 800 Kč TK DOMYNO P4, z.s. -/- -/-"
+  },
+  {
    "datum": "13.-15. 2. 2027",
    "trida": "C",
    "vklad": "800 Kč",
@@ -4765,6 +4801,18 @@
    "obs_z": "-/-",
    "mix": false,
    "radek": "13.-14. 2. 2027 C 800 Kč TJ Jiskra Strážnice -/- -/-"
+  },
+  {
+   "datum": "13.-14. 2. 2027",
+   "trida": "C",
+   "vklad": "800 Kč",
+   "poradatel": "TK Evženie Klášterec n/O",
+   "kod_m": "",
+   "obs_m": "-/-",
+   "kod_z": "406184",
+   "obs_z": "-/-",
+   "mix": false,
+   "radek": "13.-14. 2. 2027 C 800 Kč TK Evženie Klášterec n/O -/- -/-"
   },
   {
    "datum": "13.-15. 2. 2027",
@@ -5319,6 +5367,18 @@
    "radek": "6.-7. 3. 2027 C 600 Kč TC Jičín -/- -/-"
   },
   {
+   "datum": "6.-8. 3. 2027",
+   "trida": "D",
+   "vklad": "800 Kč",
+   "poradatel": "TK DOMYNO P4, z.s.",
+   "kod_m": "306192",
+   "obs_m": "-/-",
+   "kod_z": "",
+   "obs_z": "-/-",
+   "mix": false,
+   "radek": "6.-8. 3. 2027 D 800 Kč TK DOMYNO P4, z.s. -/- -/-"
+  },
+  {
    "datum": "13.-14. 3. 2027",
    "trida": "E",
    "vklad": "",
@@ -5545,6 +5605,18 @@
    "obs_z": "-/-",
    "mix": false,
    "radek": "13.-14. 3. 2027 C 800 Kč HTK Třebíč -/- -/-"
+  },
+  {
+   "datum": "13.-14. 3. 2027",
+   "trida": "C",
+   "vklad": "800 Kč",
+   "poradatel": "SK Matchball Česká Lípa",
+   "kod_m": "306193",
+   "obs_m": "-/-",
+   "kod_z": "406185",
+   "obs_z": "-/-",
+   "mix": false,
+   "radek": "13.-14. 3. 2027 C 800 Kč SK Matchball Česká Lípa -/- -/-"
   },
   {
    "datum": "20.-23. 3. 2027",
@@ -6682,11 +6754,11 @@
    "vklad": "800 Kč",
    "poradatel": "TSM Sokol Vysočany z.s.",
    "kod_m": "506044",
-   "obs_m": "*/*",
+   "obs_m": "7/7",
    "kod_z": "606049",
-   "obs_z": "*/*",
+   "obs_z": "6/6",
    "mix": false,
-   "radek": "29.-31. 12. 2026 C 800 Kč TSM Sokol Vysočany z.s. */* */*"
+   "radek": "29.-31. 12. 2026 C 800 Kč TSM Sokol Vysočany z.s. 7/7 6/6"
   },
   {
    "datum": "2.-3. 1. 2027",
@@ -6694,11 +6766,11 @@
    "vklad": "600 Kč",
    "poradatel": "Tenisový klub Havlíčkův Brod,z.s.",
    "kod_m": "506046",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "606053",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-3. 1. 2027 C 600 Kč Tenisový klub Havlíčkův Brod,z.s. -/- -/-"
+   "radek": "2.-3. 1. 2027 C 600 Kč Tenisový klub Havlíčkův Brod,z.s. */- */-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -6718,11 +6790,11 @@
    "vklad": "800 Kč",
    "poradatel": "CTA Rudná",
    "kod_m": "506049",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 800 Kč CTA Rudná -/- -/-"
+   "radek": "2.-4. 1. 2027 C 800 Kč CTA Rudná */- -/-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -6732,9 +6804,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "606050",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 800 Kč SK Vitality Slezsko o.s. -/- -/-"
+   "radek": "2.-4. 1. 2027 C 800 Kč SK Vitality Slezsko o.s. -/- */-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -6742,11 +6814,11 @@
    "vklad": "800 Kč",
    "poradatel": "TK Kunštát",
    "kod_m": "506045",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "606051",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 800 Kč TK Kunštát -/- -/-"
+   "radek": "2.-4. 1. 2027 C 800 Kč TK Kunštát */- */-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -6754,11 +6826,11 @@
    "vklad": "800 Kč",
    "poradatel": "LOB S.A. Bohnice, z.s.",
    "kod_m": "506048",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "606054",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 800 Kč LOB S.A. Bohnice, z.s. -/- -/-"
+   "radek": "2.-4. 1. 2027 C 800 Kč LOB S.A. Bohnice, z.s. */- */-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -6768,9 +6840,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "606052",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 800 Kč Sokol Smíchov I. -/- -/-"
+   "radek": "2.-4. 1. 2027 C 800 Kč Sokol Smíchov I. -/- */-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -6903,6 +6975,18 @@
    "obs_z": "-/-",
    "mix": false,
    "radek": "9.-10. 1. 2027 C 800 Kč TJ Žďár nad Sázavou -/- -/-"
+  },
+  {
+   "datum": "9.-10. 1. 2027",
+   "trida": "C",
+   "vklad": "800 Kč",
+   "poradatel": "TK Evženie Klášterec n/O",
+   "kod_m": "",
+   "obs_m": "-/-",
+   "kod_z": "606196",
+   "obs_z": "-/-",
+   "mix": false,
+   "radek": "9.-10. 1. 2027 C 800 Kč TK Evženie Klášterec n/O -/- -/-"
   },
   {
    "datum": "9.-11. 1. 2027",
@@ -7155,6 +7239,18 @@
    "obs_z": "-/-",
    "mix": false,
    "radek": "16.-18. 1. 2027 C 800 Kč Tempo Praha -/- -/-"
+  },
+  {
+   "datum": "16.-17. 1. 2027",
+   "trida": "D",
+   "vklad": "800 Kč",
+   "poradatel": "LTK TEPLICE o.s.",
+   "kod_m": "506184",
+   "obs_m": "-/-",
+   "kod_z": "",
+   "obs_z": "-/-",
+   "mix": false,
+   "radek": "16.-17. 1. 2027 D 800 Kč LTK TEPLICE o.s. -/- -/-"
   },
   {
    "datum": "16.-17. 1. 2027",
@@ -8403,6 +8499,18 @@
    "obs_z": "-/-",
    "mix": false,
    "radek": "27. 2.-1. 3. 2027 C 800 Kč TK Třebíč -/- -/-"
+  },
+  {
+   "datum": "27.-28. 2. 2027",
+   "trida": "D",
+   "vklad": "800 Kč",
+   "poradatel": "SK Matchball Česká Lípa",
+   "kod_m": "506185",
+   "obs_m": "-/-",
+   "kod_z": "606197",
+   "obs_z": "-/-",
+   "mix": false,
+   "radek": "27.-28. 2. 2027 D 800 Kč SK Matchball Česká Lípa -/- -/-"
   },
   {
    "datum": "27. 2.-1. 3. 2027",
@@ -10584,11 +10692,11 @@
    "vklad": "",
    "poradatel": "severočeský",
    "kod_m": "706900",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 P severočeský -/- -/-"
+   "radek": "2.-4. 1. 2027 P severočeský */- -/-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -10598,9 +10706,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806900",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 P severočeský -/- -/-"
+   "radek": "2.-4. 1. 2027 P severočeský -/- */-"
   },
   {
    "datum": "2.-3. 1. 2027",
@@ -10610,9 +10718,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806075",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-3. 1. 2027 C 800 Kč TC VITALITY Březnice -/- -/-"
+   "radek": "2.-3. 1. 2027 C 800 Kč TC VITALITY Březnice -/- */-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -10620,11 +10728,11 @@
    "vklad": "800 Kč",
    "poradatel": "Pliskova Tennis Academy-Říčany",
    "kod_m": "706067",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 800 Kč Pliskova Tennis Academy-Říčany -/- -/-"
+   "radek": "2.-4. 1. 2027 C 800 Kč Pliskova Tennis Academy-Říčany */- -/-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -10632,11 +10740,11 @@
    "vklad": "500 Kč",
    "poradatel": "západočeský",
    "kod_m": "706880",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "806880",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 P 500 Kč západočeský -/- -/-"
+   "radek": "2.-4. 1. 2027 P 500 Kč západočeský */- */-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -10644,11 +10752,11 @@
    "vklad": "800 Kč",
    "poradatel": "Rožnovský tenisový klub",
    "kod_m": "706065",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "806072",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 800 Kč Rožnovský tenisový klub -/- -/-"
+   "radek": "2.-4. 1. 2027 C 800 Kč Rožnovský tenisový klub */- */-"
   },
   {
    "datum": "2.-3. 1. 2027",
@@ -10656,11 +10764,11 @@
    "vklad": "800 Kč",
    "poradatel": "TK Choceň",
    "kod_m": "706063",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "2.-3. 1. 2027 C 800 Kč TK Choceň -/- -/-"
+   "radek": "2.-3. 1. 2027 C 800 Kč TK Choceň */- -/-"
   },
   {
    "datum": "2.-3. 1. 2027",
@@ -10680,11 +10788,11 @@
    "vklad": "800 Kč",
    "poradatel": "Tenis Cibulka",
    "kod_m": "706066",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "806073",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 800 Kč Tenis Cibulka -/- -/-"
+   "radek": "2.-4. 1. 2027 C 800 Kč Tenis Cibulka */- */-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -10692,11 +10800,11 @@
    "vklad": "800 Kč",
    "poradatel": "LOB S.A. Bohnice, z.s.",
    "kod_m": "706068",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "806074",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 800 Kč LOB S.A. Bohnice, z.s. -/- -/-"
+   "radek": "2.-4. 1. 2027 C 800 Kč LOB S.A. Bohnice, z.s. */- */-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -13217,6 +13325,18 @@
    "obs_z": "-/-",
    "mix": false,
    "radek": "13.-15. 3. 2027 C 800 Kč TK PRECHEZA Přerov o.s. -/- -/-"
+  },
+  {
+   "datum": "13.-14. 3. 2027",
+   "trida": "C",
+   "vklad": "800 Kč",
+   "poradatel": "TK Evženie Klášterec n/O",
+   "kod_m": "706242",
+   "obs_m": "-/-",
+   "kod_z": "",
+   "obs_z": "-/-",
+   "mix": false,
+   "radek": "13.-14. 3. 2027 C 800 Kč TK Evženie Klášterec n/O -/- -/-"
   },
   {
    "datum": "20.-22. 3. 2027",
@@ -17357,12 +17477,12 @@
    "trida": "",
    "vklad": "400 Kč",
    "poradatel": "TO SK Žamberk",
-   "kod_m": "906031",
-   "obs_m": "-/-",
+   "kod_m": "",
+   "obs_m": "ZRUŠENO",
    "kod_z": "",
    "obs_z": "",
    "mix": true,
-   "radek": "3. 1. 2027 400 Kč TO SK Žamberk -/-"
+   "radek": "3. 1. 2027 400 Kč TO SK Žamberk ZRUŠENO"
   },
   {
    "datum": "9. 1. 2027",

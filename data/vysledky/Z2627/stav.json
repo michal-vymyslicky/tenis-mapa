@@ -2429,11 +2429,11 @@
   "pokusu": 2
  },
  "306041": {
-  "stav": "neoficialni",
+  "stav": "oficialni",
   "konec": "2026-12-28",
-  "stazeno": "2026-12-30T08:35",
-  "otisk": "99d9430f8e4d3af2",
-  "pokusu": 1
+  "stazeno": "2027-01-01T09:09",
+  "otisk": "5298753c894ab7aa",
+  "pokusu": 2
  },
  "606044": {
   "stav": "oficialni",
@@ -2489,6 +2489,195 @@
   "konec": "2026-12-29",
   "stazeno": "2026-12-31T08:38",
   "otisk": "57a636c81dd53348",
+  "pokusu": 1
+ },
+ "206029": {
+  "stav": "oficialni",
+  "konec": "2026-12-29",
+  "stazeno": "2027-01-01T09:09",
+  "otisk": "ace3115b51584c54",
+  "pokusu": 1
+ },
+ "306038": {
+  "stav": "oficialni",
+  "konec": "2026-12-29",
+  "stazeno": "2027-01-01T09:09",
+  "otisk": "b67032c0a43f34a7",
+  "pokusu": 1
+ },
+ "306039": {
+  "stav": "oficialni",
+  "konec": "2026-12-29",
+  "stazeno": "2027-01-01T09:09",
+  "otisk": "c91d1133e7d2d3b0",
+  "pokusu": 1
+ },
+ "306043": {
+  "stav": "neoficialni",
+  "konec": "2026-12-29",
+  "stazeno": "2027-01-01T09:09",
+  "otisk": "386d3218e79907e8",
+  "pokusu": 1
+ },
+ "306046": {
+  "stav": "oficialni",
+  "konec": "2026-12-29",
+  "stazeno": "2027-01-01T09:09",
+  "otisk": "a8dba8203e33f6e7",
+  "pokusu": 1
+ },
+ "406041": {
+  "stav": "oficialni",
+  "konec": "2026-12-29",
+  "stazeno": "2027-01-01T09:09",
+  "otisk": "d4dc68121f12c375",
+  "pokusu": 1
+ },
+ "606047": {
+  "stav": "oficialni",
+  "konec": "2026-12-29",
+  "stazeno": "2027-01-01T09:09",
+  "otisk": "89543ed899370bde",
+  "pokusu": 1
+ },
+ "706058": {
+  "stav": "oficialni",
+  "konec": "2026-12-29",
+  "stazeno": "2027-01-01T09:10",
+  "otisk": "98c09b286f174292",
+  "pokusu": 1
+ },
+ "706059": {
+  "stav": "oficialni",
+  "konec": "2026-12-29",
+  "stazeno": "2027-01-01T09:10",
+  "otisk": "29b429fc50936bef",
+  "pokusu": 1
+ },
+ "806061": {
+  "stav": "oficialni",
+  "konec": "2026-12-29",
+  "stazeno": "2027-01-01T09:10",
+  "otisk": "df60cf311bbfcd68",
+  "pokusu": 1
+ },
+ "806062": {
+  "stav": "oficialni",
+  "konec": "2026-12-29",
+  "stazeno": "2027-01-01T09:10",
+  "otisk": "c3586ce607b15733",
+  "pokusu": 1
+ },
+ "806063": {
+  "stav": "oficialni",
+  "konec": "2026-12-29",
+  "stazeno": "2027-01-01T09:10",
+  "otisk": "1dba3c46332af4f2",
+  "pokusu": 1
+ },
+ "206030": {
+  "stav": "oficialni",
+  "konec": "2026-12-30",
+  "stazeno": "2027-01-01T09:10",
+  "otisk": "1a6ef2344d3fdbae",
+  "pokusu": 1
+ },
+ "306040": {
+  "stav": "oficialni",
+  "konec": "2026-12-30",
+  "stazeno": "2027-01-01T09:10",
+  "otisk": "f70c2143b9eb045a",
+  "pokusu": 1
+ },
+ "306044": {
+  "stav": "oficialni",
+  "konec": "2026-12-30",
+  "stazeno": "2027-01-01T09:10",
+  "otisk": "f4066146a499b5bb",
+  "pokusu": 1
+ },
+ "406035": {
+  "stav": "oficialni",
+  "konec": "2026-12-30",
+  "stazeno": "2027-01-01T09:10",
+  "otisk": "3ed8fe440b6ad5cc",
+  "pokusu": 1
+ },
+ "406037": {
+  "stav": "oficialni",
+  "konec": "2026-12-30",
+  "stazeno": "2027-01-01T09:10",
+  "otisk": "53a57c8171a5121b",
+  "pokusu": 1
+ },
+ "406039": {
+  "stav": "oficialni",
+  "konec": "2026-12-30",
+  "stazeno": "2027-01-01T09:10",
+  "otisk": "e742cc16411d05a6",
+  "pokusu": 1
+ },
+ "406040": {
+  "stav": "neoficialni",
+  "konec": "2026-12-30",
+  "stazeno": "2027-01-01T09:10",
+  "otisk": "ef3219b4da9e72aa",
+  "pokusu": 1
+ },
+ "606046": {
+  "stav": "oficialni",
+  "konec": "2026-12-30",
+  "stazeno": "2027-01-01T09:11",
+  "otisk": "ac413a59e11e9174",
+  "pokusu": 1
+ },
+ "606048": {
+  "stav": "oficialni",
+  "konec": "2026-12-30",
+  "stazeno": "2027-01-01T09:11",
+  "otisk": "41d2708712df1440",
+  "pokusu": 1
+ },
+ "706060": {
+  "stav": "neoficialni",
+  "konec": "2026-12-30",
+  "stazeno": "2027-01-01T09:11",
+  "otisk": "ee68e96cde163665",
+  "pokusu": 1
+ },
+ "706062": {
+  "stav": "neoficialni",
+  "konec": "2026-12-30",
+  "stazeno": "2027-01-01T09:11",
+  "otisk": "3a87826d6c5fcfce",
+  "pokusu": 1
+ },
+ "806064": {
+  "stav": "neoficialni",
+  "konec": "2026-12-30",
+  "stazeno": "2027-01-01T09:11",
+  "otisk": "eb3e3b34ba3c1e71",
+  "pokusu": 1
+ },
+ "806065": {
+  "stav": "neoficialni",
+  "konec": "2026-12-30",
+  "stazeno": "2027-01-01T09:11",
+  "otisk": "6788231cd5b2e6b0",
+  "pokusu": 1
+ },
+ "806066": {
+  "stav": "neoficialni",
+  "konec": "2026-12-30",
+  "stazeno": "2027-01-01T09:11",
+  "otisk": "1436091c762b4d1c",
+  "pokusu": 1
+ },
+ "806069": {
+  "stav": "neoficialni",
+  "konec": "2026-12-30",
+  "stazeno": "2027-01-01T09:11",
+  "otisk": "82da7f3be45fd037",
   "pokusu": 1
  }
 }

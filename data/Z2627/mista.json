@@ -389,6 +389,19 @@
   "osm_vzdalenost_km": 0.03,
   "geokod": "RÚIAN: Fibichova 1377/8, Liberec I-Staré Město, 46001 Liberec"
  },
+ "klub:ltk teplice o s|na letne 412 7 teplice": {
+  "klic": "klub:ltk teplice o s|na letne 412 7 teplice",
+  "poradatel": "LTK TEPLICE o.s.",
+  "adresa": "Na letné 412/7, Teplice",
+  "zdroj": "detail",
+  "region": "Severočeský",
+  "lat": 50.638083,
+  "lon": 13.833268,
+  "presnost": "areal",
+  "nazev_mista": "",
+  "osm_vzdalenost_km": 0.05,
+  "geokod": "RÚIAN: Na Letné 412/7, 41501 Teplice"
+ },
  "klub:panorama sport frydlant nad ostravici|sportovni 1530 frydlant n o": {
   "klic": "klub:panorama sport frydlant nad ostravici|sportovni 1530 frydlant n o",
   "poradatel": "PANORAMA Sport Frýdlant nad Ostravicí",
@@ -583,6 +596,19 @@
   "nazev_mista": "",
   "osm_vzdalenost_km": 0.05,
   "geokod": "RÚIAN: Gudrichova 762, 74741 Hradec nad Moravicí"
+ },
+ "klub:sk matchball ceska lipa|bozeny nemcove 3129 ceska lipa": {
+  "klic": "klub:sk matchball ceska lipa|bozeny nemcove 3129 ceska lipa",
+  "poradatel": "SK Matchball Česká Lípa",
+  "adresa": "Boženy Němcové 3129, Česká Lípa",
+  "zdroj": "detail",
+  "region": "Severočeský",
+  "lat": 50.683485,
+  "lon": 14.533094,
+  "presnost": "areal",
+  "nazev_mista": "tenisová hala",
+  "osm_vzdalenost_km": 0.05,
+  "geokod": "RÚIAN: Boženy Němcové 3129, 47001 Česká Lípa"
  },
  "klub:sk oaza praha": {
   "klic": "klub:sk oaza praha",
@@ -1955,7 +1981,7 @@
   "klic": "klub:tk evzenie klasterec n o|kyselka 105 klasterec n ohr",
   "poradatel": "TK Evženie Klášterec n/O",
   "adresa": "Kyselka 105, Klášterec n.Ohř.",
-  "zdroj": "adresar",
+  "zdroj": "detail",
   "region": "Severočeský",
   "lat": 50.379281,
   "lon": 13.169704,
@@ -3884,15 +3910,14 @@
   "klic": "svaz:stredocesky:806830",
   "poradatel": "středočeský",
   "adresa": "Bezděčín 90, Mladá Boleslav",
-  "zdroj": "svaz_rozpis",
+  "zdroj": "detail",
   "region": "Středočeský",
   "lat": 50.383322,
   "lon": 14.894967,
-  "presnost": "odhad",
+  "presnost": "areal",
   "nazev_mista": "",
   "osm_vzdalenost_km": 0.21,
-  "geokod": "RÚIAN: Bezděčín 90, 29301 Mladá Boleslav",
-  "poznamka": "odhad podle kontaktní osoby turnaje: TK SPORTCENTRUM Mladá Boleslav"
+  "geokod": "RÚIAN: Bezděčín 90, 29301 Mladá Boleslav"
  },
  "svaz:stredocesky:906072": {
   "klic": "svaz:stredocesky:906072",
