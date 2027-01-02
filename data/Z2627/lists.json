@@ -1062,11 +1062,11 @@
    "vklad": "800 Kč",
    "poradatel": "TK Horní Měcholupy",
    "kod_m": "106057",
-   "obs_m": "*/*",
+   "obs_m": "3/4",
    "kod_z": "206030",
    "obs_z": "5/5",
    "mix": false,
-   "radek": "28.-30. 12. 2026 C 800 Kč TK Horní Měcholupy */* 5/5"
+   "radek": "28.-30. 12. 2026 C 800 Kč TK Horní Měcholupy 3/4 5/5"
   },
   {
    "datum": "28.-29. 12. 2026",
@@ -1086,11 +1086,11 @@
    "vklad": "800 Kč",
    "poradatel": "Tennis Hill Havířov o.s.",
    "kod_m": "106059",
-   "obs_m": "*/*",
+   "obs_m": "5/5",
    "kod_z": "",
    "obs_z": "ZRUŠENO",
    "mix": false,
-   "radek": "28.-30. 12. 2026 C 800 Kč Tennis Hill Havířov o.s. */* ZRUŠENO"
+   "radek": "28.-30. 12. 2026 C 800 Kč Tennis Hill Havířov o.s. 5/5 ZRUŠENO"
   },
   {
    "datum": "30.-31. 12. 2026",
@@ -1100,9 +1100,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "206032",
-   "obs_z": "*/*",
+   "obs_z": "4/*",
    "mix": false,
-   "radek": "30.-31. 12. 2026 C 900 Kč ACE Team -/- */*"
+   "radek": "30.-31. 12. 2026 C 900 Kč ACE Team -/- 4/*"
   },
   {
    "datum": "30.-31. 12. 2026",
@@ -1110,11 +1110,11 @@
    "vklad": "900 Kč",
    "poradatel": "ACE Team",
    "kod_m": "106060",
-   "obs_m": "*/*",
+   "obs_m": "2/2",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "30.-31. 12. 2026 D 900 Kč ACE Team */* -/-"
+   "radek": "30.-31. 12. 2026 D 900 Kč ACE Team 2/2 -/-"
   },
   {
    "datum": "2.-5. 1. 2027",
@@ -3488,11 +3488,11 @@
    "vklad": "800 Kč",
    "poradatel": "TK Horní Měcholupy",
    "kod_m": "306052",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "406048",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 800 Kč TK Horní Měcholupy -/- -/-"
+   "radek": "2.-4. 1. 2027 C 800 Kč TK Horní Měcholupy */- */-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -6850,11 +6850,11 @@
    "vklad": "800 Kč",
    "poradatel": "Tempo Praha",
    "kod_m": "506050",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 800 Kč Tempo Praha -/- -/-"
+   "radek": "2.-4. 1. 2027 C 800 Kč Tempo Praha */- -/-"
   },
   {
    "datum": "9.-11. 1. 2027",
@@ -8457,12 +8457,12 @@
    "trida": "C",
    "vklad": "800 Kč",
    "poradatel": "TK Litvínov z.s.",
-   "kod_m": "506177",
-   "obs_m": "-/-",
+   "kod_m": "",
+   "obs_m": "ZRUŠENO",
    "kod_z": "606190",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "27.-28. 2. 2027 C 800 Kč TK Litvínov z.s. -/- -/-"
+   "radek": "27.-28. 2. 2027 C 800 Kč TK Litvínov z.s. ZRUŠENO -/-"
   },
   {
    "datum": "27.-28. 2. 2027",
@@ -10596,11 +10596,11 @@
    "vklad": "800 Kč",
    "poradatel": "TK Horní Měcholupy",
    "kod_m": "706060",
-   "obs_m": "*/*",
+   "obs_m": "6/6",
    "kod_z": "806065",
-   "obs_z": "*/*",
+   "obs_z": "6/6",
    "mix": false,
-   "radek": "28.-30. 12. 2026 C 800 Kč TK Horní Měcholupy */* */*"
+   "radek": "28.-30. 12. 2026 C 800 Kč TK Horní Měcholupy 6/6 6/6"
   },
   {
    "datum": "28.-30. 12. 2026",
@@ -10610,9 +10610,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806066",
-   "obs_z": "*/*",
+   "obs_z": "5/4",
    "mix": false,
-   "radek": "28.-30. 12. 2026 C 800 Kč TCD Donovalská -/- */*"
+   "radek": "28.-30. 12. 2026 C 800 Kč TCD Donovalská -/- 5/4"
   },
   {
    "datum": "28.-29. 12. 2026",
@@ -10634,9 +10634,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806064",
-   "obs_z": "*/*",
+   "obs_z": "6/6",
    "mix": false,
-   "radek": "28.-30. 12. 2026 C 800 Kč Sokol Smíchov I. -/- */*"
+   "radek": "28.-30. 12. 2026 C 800 Kč Sokol Smíchov I. -/- 6/6"
   },
   {
    "datum": "29.-31. 12. 2026",
@@ -10644,11 +10644,11 @@
    "vklad": "800 Kč",
    "poradatel": "SK Vítkovice 1926-Ridera, z.s.",
    "kod_m": "706061",
-   "obs_m": "*/*",
+   "obs_m": "6/6",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "29.-31. 12. 2026 C 800 Kč SK Vítkovice 1926-Ridera, z.s. */* -/-"
+   "radek": "29.-31. 12. 2026 C 800 Kč SK Vítkovice 1926-Ridera, z.s. 6/6 -/-"
   },
   {
    "datum": "29.-31. 12. 2026",
@@ -10658,9 +10658,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806068",
-   "obs_z": "*/*",
+   "obs_z": "7/7",
    "mix": false,
-   "radek": "29.-31. 12. 2026 C 800 Kč TK Havířov, z.s. -/- */*"
+   "radek": "29.-31. 12. 2026 C 800 Kč TK Havířov, z.s. -/- 7/7"
   },
   {
    "datum": "29.-30. 12. 2026",
@@ -10670,9 +10670,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806069",
-   "obs_z": "*/*",
+   "obs_z": "2/2",
    "mix": false,
-   "radek": "29.-30. 12. 2026 D 800 Kč Sokol Čimice -/- */*"
+   "radek": "29.-30. 12. 2026 D 800 Kč Sokol Čimice -/- 2/2"
   },
   {
    "datum": "29.-30. 12. 2026",
@@ -10680,11 +10680,11 @@
    "vklad": "800 Kč",
    "poradatel": "Sokol Čimice",
    "kod_m": "706062",
-   "obs_m": "*/*",
+   "obs_m": "2/2",
    "kod_z": "",
    "obs_z": "-/-",
    "mix": false,
-   "radek": "29.-30. 12. 2026 D 800 Kč Sokol Čimice */* -/-"
+   "radek": "29.-30. 12. 2026 D 800 Kč Sokol Čimice 2/2 -/-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -10778,9 +10778,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806070",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-3. 1. 2027 C 800 Kč LTC Vysoké Mýto -/- -/-"
+   "radek": "2.-3. 1. 2027 C 800 Kč LTC Vysoké Mýto -/- */-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -10812,11 +10812,11 @@
    "vklad": "800 Kč",
    "poradatel": "Tenisklub7",
    "kod_m": "706064",
-   "obs_m": "-/-",
+   "obs_m": "*/-",
    "kod_z": "806071",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 800 Kč Tenisklub7 -/- -/-"
+   "radek": "2.-4. 1. 2027 C 800 Kč Tenisklub7 */- */-"
   },
   {
    "datum": "2.-4. 1. 2027",
@@ -10826,9 +10826,9 @@
    "kod_m": "",
    "obs_m": "-/-",
    "kod_z": "806076",
-   "obs_z": "-/-",
+   "obs_z": "*/-",
    "mix": false,
-   "radek": "2.-4. 1. 2027 C 800 Kč Tempo Praha -/- -/-"
+   "radek": "2.-4. 1. 2027 C 800 Kč Tempo Praha -/- */-"
   },
   {
    "datum": "9.-11. 1. 2027",
@@ -15553,12 +15553,12 @@
    "trida": "",
    "vklad": "500 Kč",
    "poradatel": "TK Severní Terasa",
-   "kod_m": "906668",
-   "obs_m": "-/-",
+   "kod_m": "",
+   "obs_m": "ZRUŠENO",
    "kod_z": "",
    "obs_z": "",
    "mix": true,
-   "radek": "20. 2. 2027 500 Kč TK Severní Terasa -/-"
+   "radek": "20. 2. 2027 500 Kč TK Severní Terasa ZRUŠENO"
   },
   {
    "datum": "20. 2. 2027",
